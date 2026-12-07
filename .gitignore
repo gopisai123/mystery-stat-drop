@@ -1,0 +1,22 @@
+# Dependencies
+/node_modules/
+/backend/node_modules/
+/frontend/node_modules/
+
+# Compiled and framework output
+/backend/dist/
+/frontend/.next/
+/frontend/out/
+/frontend/build/
+/coverage/
+
+# Local environment and logs
+.env*
+!.env.example
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+
+# TypeScript build metadata
+*.tsbuildinfo

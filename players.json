@@ -1,0 +1,2452 @@
+[
+  {
+    "id": "P001",
+    "name": "MS Dhoni",
+    "country": "India",
+    "role": "Wicketkeeper-Batter",
+    "careerStatus": "retired",
+    "clues": {
+      "hard": [
+        {
+          "text": "Made his ODI debut in December 2004 against Bangladesh and was run out for a duck.",
+          "source": "https://en.wikipedia.org/wiki/MS_Dhoni"
+        },
+        {
+          "text": "Holds the international record for most stumpings, 195 across Tests, ODIs and T20Is.",
+          "source": "https://en.wikipedia.org/wiki/MS_Dhoni"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Captained his IPL franchise to five titles between 2010 and 2023.",
+          "source": "https://en.wikipedia.org/wiki/MS_Dhoni"
+        },
+        {
+          "text": "The only captain to win the T20 World Cup, the ODI World Cup and the Champions Trophy.",
+          "source": "https://en.wikipedia.org/wiki/MS_Dhoni"
+        }
+      ],
+      "easy": [
+        {
+          "text": "Famous for the helicopter shot and for finishing run chases from the lower middle order.",
+          "source": "https://en.wikipedia.org/wiki/MS_Dhoni"
+        },
+        {
+          "text": "Retired from international cricket on 15 August 2020 with a simple Instagram video.",
+          "source": "https://en.wikipedia.org/wiki/MS_Dhoni"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "Nicknamed Captain Cool and wears jersey number 7.",
+          "source": "https://en.wikipedia.org/wiki/MS_Dhoni"
+        },
+        {
+          "text": "Finished the 2011 World Cup final with a six into the stands at the Wankhede.",
+          "source": "https://en.wikipedia.org/wiki/MS_Dhoni"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P002",
+    "name": "Virat Kohli",
+    "country": "India",
+    "role": "Batter",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Scored 254 not out against South Africa in Pune in 2019, his highest Test score.",
+          "source": "https://en.wikipedia.org/wiki/Virat_Kohli"
+        },
+        {
+          "text": "Scored 973 runs in the 2016 IPL season, the most ever in a single edition.",
+          "source": "https://en.wikipedia.org/wiki/Virat_Kohli"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Hit his 50th ODI century in the 2023 World Cup semi-final at the Wankhede, passing a record held by Sachin Tendulkar.",
+          "source": "https://en.wikipedia.org/wiki/Virat_Kohli"
+        },
+        {
+          "text": "Was the Player of the Tournament at the 2023 ODI World Cup with a record 765 runs.",
+          "source": "https://en.wikipedia.org/wiki/Virat_Kohli"
+        }
+      ],
+      "easy": [
+        {
+          "text": "Led India to a first-ever Test series win in Australia in 2018-19.",
+          "source": "https://en.wikipedia.org/wiki/Virat_Kohli"
+        },
+        {
+          "text": "Has played for a single IPL franchise since 2008 and finally won the title with it in 2025.",
+          "source": "https://en.wikipedia.org/wiki/Virat_Kohli"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "Nicknamed Chiku and famous for wearing jersey number 18.",
+          "source": "https://en.wikipedia.org/wiki/Virat_Kohli"
+        },
+        {
+          "text": "Known as the Run Machine and the ultimate chase master.",
+          "source": "https://en.wikipedia.org/wiki/Virat_Kohli"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P003",
+    "name": "Rohit Sharma",
+    "country": "India",
+    "role": "Batter",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Hit 264 at Eden Gardens against Sri Lanka in 2014, the highest individual score in ODI history.",
+          "source": "https://en.wikipedia.org/wiki/Rohit_Sharma"
+        },
+        {
+          "text": "Is the only batter with three ODI double centuries.",
+          "source": "https://en.wikipedia.org/wiki/Rohit_Sharma"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Captained Mumbai Indians to five IPL titles.",
+          "source": "https://en.wikipedia.org/wiki/Rohit_Sharma"
+        },
+        {
+          "text": "Scored five hundreds at the 2019 ODI World Cup, a record for a single edition.",
+          "source": "https://en.wikipedia.org/wiki/Rohit_Sharma"
+        }
+      ],
+      "easy": [
+        {
+          "text": "Led India to the 2024 T20 World Cup title in Barbados.",
+          "source": "https://en.wikipedia.org/wiki/Rohit_Sharma"
+        },
+        {
+          "text": "Captained India to the 2025 Champions Trophy title in Dubai.",
+          "source": "https://en.wikipedia.org/wiki/Rohit_Sharma"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "Nicknamed Hitman.",
+          "source": "https://en.wikipedia.org/wiki/Rohit_Sharma"
+        },
+        {
+          "text": "Opener famous for the effortless pull shot and for wearing jersey number 45.",
+          "source": "https://en.wikipedia.org/wiki/Rohit_Sharma"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P004",
+    "name": "Sachin Tendulkar",
+    "country": "India",
+    "role": "Batter",
+    "careerStatus": "retired",
+    "clues": {
+      "hard": [
+        {
+          "text": "Scored his first Test hundred, an unbeaten 119 at Old Trafford in 1990, aged just 17.",
+          "source": "https://en.wikipedia.org/wiki/Sachin_Tendulkar"
+        },
+        {
+          "text": "Made the first men's ODI double century, 200 not out against South Africa in Gwalior in 2010.",
+          "source": "https://en.wikipedia.org/wiki/Sachin_Tendulkar"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Holds the record for most international centuries with 100, including 51 in Tests.",
+          "source": "https://en.wikipedia.org/wiki/Sachin_Tendulkar"
+        },
+        {
+          "text": "Was the Player of the Tournament at the 2003 World Cup with 673 runs.",
+          "source": "https://en.wikipedia.org/wiki/Sachin_Tendulkar"
+        }
+      ],
+      "easy": [
+        {
+          "text": "Played 200 Test matches and retired in 2013 at the Wankhede in Mumbai.",
+          "source": "https://en.wikipedia.org/wiki/Sachin_Tendulkar"
+        },
+        {
+          "text": "Finally lifted the World Cup in 2011, in his sixth attempt.",
+          "source": "https://en.wikipedia.org/wiki/Sachin_Tendulkar"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "Called the Master Blaster and the God of Cricket.",
+          "source": "https://en.wikipedia.org/wiki/Sachin_Tendulkar"
+        },
+        {
+          "text": "Wore jersey number 10 for India.",
+          "source": "https://en.wikipedia.org/wiki/Sachin_Tendulkar"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P005",
+    "name": "Virender Sehwag",
+    "country": "India",
+    "role": "Batter",
+    "careerStatus": "retired",
+    "clues": {
+      "hard": [
+        {
+          "text": "Hit 219 against West Indies in Indore in 2011, then the highest score in ODI cricket.",
+          "source": "https://en.wikipedia.org/wiki/Virender_Sehwag"
+        },
+        {
+          "text": "Scored 319 in just 278 balls against South Africa in Chennai, the fastest Test triple century.",
+          "source": "https://en.wikipedia.org/wiki/Virender_Sehwag"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Smashed 175 in the opening match of the 2011 World Cup against Bangladesh.",
+          "source": "https://en.wikipedia.org/wiki/Virender_Sehwag"
+        },
+        {
+          "text": "Hit 122 against Chennai Super Kings in the 2014 IPL qualifier.",
+          "source": "https://en.wikipedia.org/wiki/Virender_Sehwag"
+        }
+      ],
+      "easy": [
+        {
+          "text": "Opener famous for attacking the very first ball of an innings.",
+          "source": "https://en.wikipedia.org/wiki/Virender_Sehwag"
+        },
+        {
+          "text": "Born in Delhi, he opened the batting for India in the 2011 World Cup win.",
+          "source": "https://en.wikipedia.org/wiki/Virender_Sehwag"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "Known as the Nawab of Najafgarh.",
+          "source": "https://en.wikipedia.org/wiki/Virender_Sehwag"
+        },
+        {
+          "text": "The first Indian to score a Test triple century, reaching it with a six against Pakistan.",
+          "source": "https://en.wikipedia.org/wiki/Virender_Sehwag"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P006",
+    "name": "Yuvraj Singh",
+    "country": "India",
+    "role": "All-rounder",
+    "careerStatus": "retired",
+    "clues": {
+      "hard": [
+        {
+          "text": "Scored 150 against England in Cuttack in 2017, his highest ODI score.",
+          "source": "https://en.wikipedia.org/wiki/Yuvraj_Singh"
+        },
+        {
+          "text": "Made his India debut at the 2000 ICC KnockOut Trophy and hit 84 against Australia.",
+          "source": "https://en.wikipedia.org/wiki/Yuvraj_Singh"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Was the Player of the Tournament at the 2011 World Cup with 362 runs and 15 wickets.",
+          "source": "https://en.wikipedia.org/wiki/Yuvraj_Singh"
+        },
+        {
+          "text": "Struck the fastest T20I fifty, in 12 balls, at the 2007 T20 World Cup.",
+          "source": "https://en.wikipedia.org/wiki/Yuvraj_Singh"
+        }
+      ],
+      "easy": [
+        {
+          "text": "Won the 2007 T20 World Cup and the 2011 ODI World Cup for India.",
+          "source": "https://en.wikipedia.org/wiki/Yuvraj_Singh"
+        },
+        {
+          "text": "Fought cancer in 2011-12 and then made a comeback to international cricket.",
+          "source": "https://en.wikipedia.org/wiki/Yuvraj_Singh"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "Hit six sixes in an over off Stuart Broad.",
+          "source": "https://en.wikipedia.org/wiki/Yuvraj_Singh"
+        },
+        {
+          "text": "Nicknamed Yuvi and wore jersey number 12.",
+          "source": "https://en.wikipedia.org/wiki/Yuvraj_Singh"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P007",
+    "name": "Suresh Raina",
+    "country": "India",
+    "role": "Batter",
+    "careerStatus": "retired",
+    "clues": {
+      "hard": [
+        {
+          "text": "Scored 120 on his Test debut against Sri Lanka in Colombo in 2010.",
+          "source": "https://en.wikipedia.org/wiki/Suresh_Raina"
+        },
+        {
+          "text": "Hit 101 against South Africa in the 2010 T20 World Cup, the first T20 World Cup hundred by an Indian.",
+          "source": "https://en.wikipedia.org/wiki/Suresh_Raina"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Was the first batter to reach 5,000 runs in the IPL.",
+          "source": "https://en.wikipedia.org/wiki/Suresh_Raina"
+        },
+        {
+          "text": "Hit 87 off just 25 balls in the 2014 IPL Qualifier 2 against Punjab.",
+          "source": "https://en.wikipedia.org/wiki/Suresh_Raina"
+        }
+      ],
+      "easy": [
+        {
+          "text": "Captained Gujarat Lions in the IPL in 2016 and 2017.",
+          "source": "https://en.wikipedia.org/wiki/Suresh_Raina"
+        },
+        {
+          "text": "A brilliant fielder and part-time off-spinner from Uttar Pradesh.",
+          "source": "https://en.wikipedia.org/wiki/Suresh_Raina"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "Known as Mr IPL and Chinna Thala at Chennai.",
+          "source": "https://en.wikipedia.org/wiki/Suresh_Raina"
+        },
+        {
+          "text": "Announced his international retirement on the same day as MS Dhoni.",
+          "source": "https://en.wikipedia.org/wiki/Suresh_Raina"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P008",
+    "name": "Gautam Gambhir",
+    "country": "India",
+    "role": "Batter",
+    "careerStatus": "retired",
+    "clues": {
+      "hard": [
+        {
+          "text": "Scored 75 in the 2007 T20 World Cup final against Pakistan in Johannesburg.",
+          "source": "https://en.wikipedia.org/wiki/Gautam_Gambhir"
+        },
+        {
+          "text": "Scored 206 against Australia in a Delhi Test in 2008.",
+          "source": "https://en.wikipedia.org/wiki/Gautam_Gambhir"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Scored 97 in the 2011 World Cup final at the Wankhede.",
+          "source": "https://en.wikipedia.org/wiki/Gautam_Gambhir"
+        },
+        {
+          "text": "Captained Kolkata Knight Riders to IPL titles in 2012 and 2014.",
+          "source": "https://en.wikipedia.org/wiki/Gautam_Gambhir"
+        }
+      ],
+      "easy": [
+        {
+          "text": "Mentored Kolkata Knight Riders to the 2024 IPL title.",
+          "source": "https://en.wikipedia.org/wiki/Gautam_Gambhir"
+        },
+        {
+          "text": "Delhi-born left-handed opener who won both the 2007 T20 World Cup and 2011 World Cup.",
+          "source": "https://en.wikipedia.org/wiki/Gautam_Gambhir"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "Became India's head coach in July 2024.",
+          "source": "https://en.wikipedia.org/wiki/Gautam_Gambhir"
+        },
+        {
+          "text": "A left-handed opener known for his serious stare and fiery on-field attitude.",
+          "source": "https://en.wikipedia.org/wiki/Gautam_Gambhir"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P009",
+    "name": "Jasprit Bumrah",
+    "country": "India",
+    "role": "Bowler",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Took 6 for 27 including a hat-trick against West Indies in Kingston in 2019.",
+          "source": "https://en.wikipedia.org/wiki/Jasprit_Bumrah"
+        },
+        {
+          "text": "Took 6 for 33 at the MCG on Boxing Day in 2018.",
+          "source": "https://en.wikipedia.org/wiki/Jasprit_Bumrah"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Was the Player of the Tournament at the 2024 T20 World Cup with 15 wickets.",
+          "source": "https://en.wikipedia.org/wiki/Jasprit_Bumrah"
+        },
+        {
+          "text": "Took 5 for 10 against Kolkata Knight Riders in IPL 2022.",
+          "source": "https://en.wikipedia.org/wiki/Jasprit_Bumrah"
+        }
+      ],
+      "easy": [
+        {
+          "text": "Mumbai Indians fast bowler since 2013.",
+          "source": "https://en.wikipedia.org/wiki/Jasprit_Bumrah"
+        },
+        {
+          "text": "Bowls off a very short run-up with a unique slingy action.",
+          "source": "https://en.wikipedia.org/wiki/Jasprit_Bumrah"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "Famous for toe-crushing yorkers at the death.",
+          "source": "https://en.wikipedia.org/wiki/Jasprit_Bumrah"
+        },
+        {
+          "text": "India's pace spearhead nicknamed Boom Boom.",
+          "source": "https://en.wikipedia.org/wiki/Jasprit_Bumrah"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P010",
+    "name": "Hardik Pandya",
+    "country": "India",
+    "role": "All-rounder",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Took 5 for 28 against England in a Test at Southampton in 2018.",
+          "source": "https://en.wikipedia.org/wiki/Hardik_Pandya"
+        },
+        {
+          "text": "Made his IPL debut in 2015 and won the title in his debut season.",
+          "source": "https://en.wikipedia.org/wiki/Hardik_Pandya"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Led Gujarat Titans to the IPL title in their very first season in 2022.",
+          "source": "https://en.wikipedia.org/wiki/Hardik_Pandya"
+        },
+        {
+          "text": "Returned to Mumbai Indians in 2024 as their captain.",
+          "source": "https://en.wikipedia.org/wiki/Hardik_Pandya"
+        }
+      ],
+      "easy": [
+        {
+          "text": "Baroda-born fast-bowling all-rounder with a big-hitting style.",
+          "source": "https://en.wikipedia.org/wiki/Hardik_Pandya"
+        },
+        {
+          "text": "His elder brother Krunal also plays for India.",
+          "source": "https://en.wikipedia.org/wiki/Hardik_Pandya"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "Bowled the final over of the 2024 T20 World Cup final and dismissed David Miller.",
+          "source": "https://en.wikipedia.org/wiki/Hardik_Pandya"
+        },
+        {
+          "text": "A flamboyant all-rounder known for big sixes, sunglasses and bold on-field swagger.",
+          "source": "https://en.wikipedia.org/wiki/Hardik_Pandya"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P011",
+    "name": "Ravindra Jadeja",
+    "country": "India",
+    "role": "All-rounder",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Scored an unbeaten 175 against Sri Lanka in Mohali in 2022.",
+          "source": "https://en.wikipedia.org/wiki/Ravindra_Jadeja"
+        },
+        {
+          "text": "Has scored three triple centuries in first-class cricket.",
+          "source": "https://en.wikipedia.org/wiki/Ravindra_Jadeja"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Won the Golden Ball at the 2013 Champions Trophy with 12 wickets.",
+          "source": "https://en.wikipedia.org/wiki/Ravindra_Jadeja"
+        },
+        {
+          "text": "Hit a six and a four off the last two balls to win the 2023 IPL final for Chennai.",
+          "source": "https://en.wikipedia.org/wiki/Ravindra_Jadeja"
+        }
+      ],
+      "easy": [
+        {
+          "text": "Left-arm spin all-rounder from Gujarat and one of the best fielders in the world.",
+          "source": "https://en.wikipedia.org/wiki/Ravindra_Jadeja"
+        },
+        {
+          "text": "Retired from T20Is after helping India win the 2024 T20 World Cup.",
+          "source": "https://en.wikipedia.org/wiki/Ravindra_Jadeja"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "Celebrates fifties by swirling his bat like a sword.",
+          "source": "https://en.wikipedia.org/wiki/Ravindra_Jadeja"
+        },
+        {
+          "text": "Nicknamed Sir.",
+          "source": "https://en.wikipedia.org/wiki/Ravindra_Jadeja"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P012",
+    "name": "Rishabh Pant",
+    "country": "India",
+    "role": "Wicketkeeper-Batter",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Scored an unbeaten 159 at the SCG in 2019, the highest score by an Indian wicketkeeper in Australia at the time.",
+          "source": "https://en.wikipedia.org/wiki/Rishabh_Pant"
+        },
+        {
+          "text": "Scored 89 not out at the Gabba in 2021 to seal a historic series win.",
+          "source": "https://en.wikipedia.org/wiki/Rishabh_Pant"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Was bought by Lucknow Super Giants for Rs 27 crore in the 2025 IPL auction, the highest price in IPL history.",
+          "source": "https://en.wikipedia.org/wiki/Rishabh_Pant"
+        },
+        {
+          "text": "Made a comeback in IPL 2024 after surviving a serious car accident in December 2022.",
+          "source": "https://en.wikipedia.org/wiki/Rishabh_Pant"
+        }
+      ],
+      "easy": [
+        {
+          "text": "Left-handed wicketkeeper from Uttarakhand who captained Delhi Capitals.",
+          "source": "https://en.wikipedia.org/wiki/Rishabh_Pant"
+        },
+        {
+          "text": "Famous for fearless reverse-sweeps and ramps against fast bowlers.",
+          "source": "https://en.wikipedia.org/wiki/Rishabh_Pant"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "The first Asian wicketkeeper to score Test hundreds in England, Australia and South Africa.",
+          "source": "https://en.wikipedia.org/wiki/Rishabh_Pant"
+        },
+        {
+          "text": "Hit a six off the first ball he faced in Test cricket in England.",
+          "source": "https://en.wikipedia.org/wiki/Rishabh_Pant"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P013",
+    "name": "Shubman Gill",
+    "country": "India",
+    "role": "Batter",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Became the youngest ODI double centurion at 23, hitting 208 against New Zealand in Hyderabad.",
+          "source": "https://en.wikipedia.org/wiki/Shubman_Gill"
+        },
+        {
+          "text": "Scored 91 at the Gabba in 2021 on a famous Test series win.",
+          "source": "https://en.wikipedia.org/wiki/Shubman_Gill"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Won the Orange Cap in IPL 2023 with 890 runs.",
+          "source": "https://en.wikipedia.org/wiki/Shubman_Gill"
+        },
+        {
+          "text": "Smashed 129 against Mumbai Indians in the 2023 IPL Qualifier 2.",
+          "source": "https://en.wikipedia.org/wiki/Shubman_Gill"
+        }
+      ],
+      "easy": [
+        {
+          "text": "Became India's Test captain in 2025 and later ODI captain.",
+          "source": "https://en.wikipedia.org/wiki/Shubman_Gill"
+        },
+        {
+          "text": "Captained Gujarat Titans in the IPL.",
+          "source": "https://en.wikipedia.org/wiki/Shubman_Gill"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "Known as Prince and was the Player of the Tournament at the 2018 Under-19 World Cup.",
+          "source": "https://en.wikipedia.org/wiki/Shubman_Gill"
+        },
+        {
+          "text": "Punjab-born opener who bats in a graceful, classical style.",
+          "source": "https://en.wikipedia.org/wiki/Shubman_Gill"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P014",
+    "name": "KL Rahul",
+    "country": "India",
+    "role": "Batter",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Struck a 14-ball fifty for Punjab in IPL 2018, the fastest in the league's history.",
+          "source": "https://en.wikipedia.org/wiki/KL_Rahul"
+        },
+        {
+          "text": "Scored a century on his ODI debut against Zimbabwe in Harare in 2016.",
+          "source": "https://en.wikipedia.org/wiki/KL_Rahul"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Won the Orange Cap in IPL 2020 with 670 runs.",
+          "source": "https://en.wikipedia.org/wiki/KL_Rahul"
+        },
+        {
+          "text": "Scored a Test hundred at SuperSport Park in Centurion in 2023.",
+          "source": "https://en.wikipedia.org/wiki/KL_Rahul"
+        }
+      ],
+      "easy": [
+        {
+          "text": "Captained Lucknow Super Giants in their first IPL season.",
+          "source": "https://en.wikipedia.org/wiki/KL_Rahul"
+        },
+        {
+          "text": "Karnataka-born batter who can open, bat in the middle order and keep wicket.",
+          "source": "https://en.wikipedia.org/wiki/KL_Rahul"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "Scored an unbeaten 97 against Australia in the opening match of the 2023 World Cup.",
+          "source": "https://en.wikipedia.org/wiki/KL_Rahul"
+        },
+        {
+          "text": "Has played IPL for Royal Challengers, Sunrisers, Punjab, Lucknow and Delhi.",
+          "source": "https://en.wikipedia.org/wiki/KL_Rahul"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P015",
+    "name": "Ravichandran Ashwin",
+    "country": "India",
+    "role": "All-rounder",
+    "careerStatus": "retired",
+    "clues": {
+      "hard": [
+        {
+          "text": "Took 37 five-wicket hauls in Tests, level with Shane Warne and behind only Muttiah Muralitharan.",
+          "source": "https://en.wikipedia.org/wiki/Ravichandran_Ashwin"
+        },
+        {
+          "text": "Scored 106 against England in Chennai in 2021, one of his five Test hundreds.",
+          "source": "https://en.wikipedia.org/wiki/Ravichandran_Ashwin"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Became the fastest Indian to 500 Test wickets in his 98th Test in Rajkot in 2024.",
+          "source": "https://en.wikipedia.org/wiki/Ravichandran_Ashwin"
+        },
+        {
+          "text": "Retired from international cricket in December 2024 in the middle of a series in Australia.",
+          "source": "https://en.wikipedia.org/wiki/Ravichandran_Ashwin"
+        }
+      ],
+      "easy": [
+        {
+          "text": "Tamil Nadu off-spinner who invented the carrom ball.",
+          "source": "https://en.wikipedia.org/wiki/Ravichandran_Ashwin"
+        },
+        {
+          "text": "Part of India's 2011 World Cup winning squad.",
+          "source": "https://en.wikipedia.org/wiki/Ravichandran_Ashwin"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "Mankaded Jos Buttler in IPL 2019, sparking a worldwide debate.",
+          "source": "https://en.wikipedia.org/wiki/Ravichandran_Ashwin"
+        },
+        {
+          "text": "An engineering graduate with a popular YouTube channel who is known as a cricket nerd.",
+          "source": "https://en.wikipedia.org/wiki/Ravichandran_Ashwin"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P016",
+    "name": "Suryakumar Yadav",
+    "country": "India",
+    "role": "Batter",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Made his T20I debut in March 2021 at age 30 and hit his very first ball for six.",
+          "source": "https://en.wikipedia.org/wiki/Suryakumar_Yadav"
+        },
+        {
+          "text": "Scored 117 against England at Trent Bridge in a T20I in 2022.",
+          "source": "https://en.wikipedia.org/wiki/Suryakumar_Yadav"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Was the ICC Men's T20I Cricketer of the Year in both 2022 and 2023.",
+          "source": "https://en.wikipedia.org/wiki/Suryakumar_Yadav"
+        },
+        {
+          "text": "Became India's T20I captain in 2024.",
+          "source": "https://en.wikipedia.org/wiki/Suryakumar_Yadav"
+        }
+      ],
+      "easy": [
+        {
+          "text": "Plays for Mumbai Indians and is known for unorthodox shots behind the wicket.",
+          "source": "https://en.wikipedia.org/wiki/Suryakumar_Yadav"
+        },
+        {
+          "text": "Mumbai-born batter who rose to world number one in T20Is.",
+          "source": "https://en.wikipedia.org/wiki/Suryakumar_Yadav"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "Took the boundary catch to dismiss David Miller in the 2024 T20 World Cup final.",
+          "source": "https://en.wikipedia.org/wiki/Suryakumar_Yadav"
+        },
+        {
+          "text": "Nicknamed SKY and known as a 360-degree batter.",
+          "source": "https://en.wikipedia.org/wiki/Suryakumar_Yadav"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P017",
+    "name": "Kapil Dev",
+    "country": "India",
+    "role": "All-rounder",
+    "careerStatus": "retired",
+    "clues": {
+      "hard": [
+        {
+          "text": "Hit an unbeaten 175 against Zimbabwe at Tunbridge Wells in 1983 after India were 17 for 5.",
+          "source": "https://en.wikipedia.org/wiki/Kapil_Dev"
+        },
+        {
+          "text": "Retired with 434 Test wickets, then the world record.",
+          "source": "https://en.wikipedia.org/wiki/Kapil_Dev"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Captained India to the 1983 World Cup title at Lord's.",
+          "source": "https://en.wikipedia.org/wiki/Kapil_Dev"
+        },
+        {
+          "text": "Was named Wisden Indian Cricketer of the Century in 2002.",
+          "source": "https://en.wikipedia.org/wiki/Kapil_Dev"
+        }
+      ],
+      "easy": [
+        {
+          "text": "Fast-bowling all-rounder with a natural out-swinger who scored over 5,000 Test runs.",
+          "source": "https://en.wikipedia.org/wiki/Kapil_Dev"
+        },
+        {
+          "text": "Played for Haryana and his Test career spanned 1978 to 1994.",
+          "source": "https://en.wikipedia.org/wiki/Kapil_Dev"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "Nicknamed the Haryana Hurricane.",
+          "source": "https://en.wikipedia.org/wiki/Kapil_Dev"
+        },
+        {
+          "text": "A 2021 Bollywood film titled 83 starred Ranveer Singh as him.",
+          "source": "https://en.wikipedia.org/wiki/Kapil_Dev"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P018",
+    "name": "Sourav Ganguly",
+    "country": "India",
+    "role": "Batter",
+    "careerStatus": "retired",
+    "clues": {
+      "hard": [
+        {
+          "text": "Scored 131 on his Test debut at Lord's in 1996.",
+          "source": "https://en.wikipedia.org/wiki/Sourav_Ganguly"
+        },
+        {
+          "text": "Hit 183 against Sri Lanka at the 1999 World Cup at Taunton.",
+          "source": "https://en.wikipedia.org/wiki/Sourav_Ganguly"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Captained India in the 2003 World Cup final in Johannesburg.",
+          "source": "https://en.wikipedia.org/wiki/Sourav_Ganguly"
+        },
+        {
+          "text": "Led Kolkata Knight Riders in the first IPL season in 2008.",
+          "source": "https://en.wikipedia.org/wiki/Sourav_Ganguly"
+        }
+      ],
+      "easy": [
+        {
+          "text": "Became BCCI president in 2019.",
+          "source": "https://en.wikipedia.org/wiki/Sourav_Ganguly"
+        },
+        {
+          "text": "Waved his shirt from the Lord's balcony after the 2002 NatWest Series final win.",
+          "source": "https://en.wikipedia.org/wiki/Sourav_Ganguly"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "Called Dada and the Prince of Kolkata.",
+          "source": "https://en.wikipedia.org/wiki/Sourav_Ganguly"
+        },
+        {
+          "text": "Left-handed batter famous for stepping down the track to hit spinners over the top.",
+          "source": "https://en.wikipedia.org/wiki/Sourav_Ganguly"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P019",
+    "name": "Rahul Dravid",
+    "country": "India",
+    "role": "Batter",
+    "careerStatus": "retired",
+    "clues": {
+      "hard": [
+        {
+          "text": "Scored 270 against Pakistan at Rawalpindi in 2004.",
+          "source": "https://en.wikipedia.org/wiki/Rahul_Dravid"
+        },
+        {
+          "text": "Faced 31,258 balls in Tests, the most by any batter.",
+          "source": "https://en.wikipedia.org/wiki/Rahul_Dravid"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Finished his Test career with 13,288 runs.",
+          "source": "https://en.wikipedia.org/wiki/Rahul_Dravid"
+        },
+        {
+          "text": "Captained Rajasthan Royals in the IPL in 2012 and 2013.",
+          "source": "https://en.wikipedia.org/wiki/Rahul_Dravid"
+        }
+      ],
+      "easy": [
+        {
+          "text": "Scored 233 at Adelaide in 2003 to help India win a famous Test in Australia.",
+          "source": "https://en.wikipedia.org/wiki/Rahul_Dravid"
+        },
+        {
+          "text": "Coached India to the 2024 T20 World Cup title.",
+          "source": "https://en.wikipedia.org/wiki/Rahul_Dravid"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "Known as The Wall.",
+          "source": "https://en.wikipedia.org/wiki/Rahul_Dravid"
+        },
+        {
+          "text": "Wore jersey number 19 for India.",
+          "source": "https://en.wikipedia.org/wiki/Rahul_Dravid"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P020",
+    "name": "Yuzvendra Chahal",
+    "country": "India",
+    "role": "Bowler",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Took 6 for 25 against England in a T20I in Bengaluru in 2017.",
+          "source": "https://en.wikipedia.org/wiki/Yuzvendra_Chahal"
+        },
+        {
+          "text": "Was a junior chess player who represented India in age-group events before becoming a cricketer.",
+          "source": "https://en.wikipedia.org/wiki/Yuzvendra_Chahal"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Won the Purple Cap in IPL 2022 with 27 wickets for Rajasthan Royals.",
+          "source": "https://en.wikipedia.org/wiki/Yuzvendra_Chahal"
+        },
+        {
+          "text": "Took a hat-trick against Kolkata Knight Riders in IPL 2022.",
+          "source": "https://en.wikipedia.org/wiki/Yuzvendra_Chahal"
+        }
+      ],
+      "easy": [
+        {
+          "text": "Wrist-spinner who became the IPL's leading wicket-taker in 2023.",
+          "source": "https://en.wikipedia.org/wiki/Yuzvendra_Chahal"
+        },
+        {
+          "text": "Haryana leg-spinner who has played for RCB, Mumbai, Rajasthan and Punjab.",
+          "source": "https://en.wikipedia.org/wiki/Yuzvendra_Chahal"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "Half of the famous Kul-Cha spin duo.",
+          "source": "https://en.wikipedia.org/wiki/Yuzvendra_Chahal"
+        },
+        {
+          "text": "Known to fans for his chatty stump-mic banter, which has its own TV-style nickname.",
+          "source": "https://en.wikipedia.org/wiki/Yuzvendra_Chahal"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P021",
+    "name": "Ricky Ponting",
+    "country": "Australia",
+    "role": "Batter",
+    "careerStatus": "retired",
+    "clues": {
+      "hard": [
+        {
+          "text": "Scored 257 against India at the MCG in 2003.",
+          "source": "https://en.wikipedia.org/wiki/Ricky_Ponting"
+        },
+        {
+          "text": "Played in three World Cup winning sides in 1999, 2003 and 2007.",
+          "source": "https://en.wikipedia.org/wiki/Ricky_Ponting"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Hit an unbeaten 140 in the 2003 World Cup final against India in Johannesburg.",
+          "source": "https://en.wikipedia.org/wiki/Ricky_Ponting"
+        },
+        {
+          "text": "Captained Australia to the 2006 and 2009 Champions Trophy titles.",
+          "source": "https://en.wikipedia.org/wiki/Ricky_Ponting"
+        }
+      ],
+      "easy": [
+        {
+          "text": "Led Australia to a 5-0 Ashes whitewash in 2006-07.",
+          "source": "https://en.wikipedia.org/wiki/Ricky_Ponting"
+        },
+        {
+          "text": "Has been head coach of Delhi Capitals and Punjab Kings.",
+          "source": "https://en.wikipedia.org/wiki/Ricky_Ponting"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "Nicknamed Punter.",
+          "source": "https://en.wikipedia.org/wiki/Ricky_Ponting"
+        },
+        {
+          "text": "Tasmanian-born Australian captain who retired in 2012.",
+          "source": "https://en.wikipedia.org/wiki/Ricky_Ponting"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P022",
+    "name": "David Warner",
+    "country": "Australia",
+    "role": "Batter",
+    "careerStatus": "retired",
+    "clues": {
+      "hard": [
+        {
+          "text": "Scored 335 not out against Pakistan in the 2019 Adelaide day-night Test.",
+          "source": "https://en.wikipedia.org/wiki/David_Warner_(cricketer)"
+        },
+        {
+          "text": "Played T20 internationals for Australia before ever playing a first-class game.",
+          "source": "https://en.wikipedia.org/wiki/David_Warner_(cricketer)"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Won the IPL Orange Cap three times, in 2015, 2017 and 2019.",
+          "source": "https://en.wikipedia.org/wiki/David_Warner_(cricketer)"
+        },
+        {
+          "text": "Captained Sunrisers Hyderabad to the 2016 IPL title.",
+          "source": "https://en.wikipedia.org/wiki/David_Warner_(cricketer)"
+        }
+      ],
+      "easy": [
+        {
+          "text": "Left-handed opener who was the Player of the Tournament at the 2021 T20 World Cup.",
+          "source": "https://en.wikipedia.org/wiki/David_Warner_(cricketer)"
+        },
+        {
+          "text": "Opened for Delhi Capitals and Sunrisers in the IPL.",
+          "source": "https://en.wikipedia.org/wiki/David_Warner_(cricketer)"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "Was banned for a year after the 2018 ball-tampering scandal in South Africa.",
+          "source": "https://en.wikipedia.org/wiki/David_Warner_(cricketer)"
+        },
+        {
+          "text": "Famous on social media for dancing to Telugu film songs and Pushpa reels.",
+          "source": "https://en.wikipedia.org/wiki/David_Warner_(cricketer)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P023",
+    "name": "Steve Smith",
+    "country": "Australia",
+    "role": "Batter",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Scored 239 against England at Perth in the 2017-18 Ashes.",
+          "source": "https://en.wikipedia.org/wiki/Steve_Smith_(cricketer)"
+        },
+        {
+          "text": "Made his Test debut in 2010 as a leg-spinner batting at number eight.",
+          "source": "https://en.wikipedia.org/wiki/Steve_Smith_(cricketer)"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Scored 774 runs in four Tests in the 2019 Ashes.",
+          "source": "https://en.wikipedia.org/wiki/Steve_Smith_(cricketer)"
+        },
+        {
+          "text": "Passed 10,000 Test runs in 2025.",
+          "source": "https://en.wikipedia.org/wiki/Steve_Smith_(cricketer)"
+        }
+      ],
+      "easy": [
+        {
+          "text": "Known for his quirky shuffling stance and fidgeting between deliveries.",
+          "source": "https://en.wikipedia.org/wiki/Steve_Smith_(cricketer)"
+        },
+        {
+          "text": "Has played IPL for Pune and Rajasthan Royals.",
+          "source": "https://en.wikipedia.org/wiki/Steve_Smith_(cricketer)"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "Was banned for a year after the 2018 sandpaper scandal in Cape Town.",
+          "source": "https://en.wikipedia.org/wiki/Steve_Smith_(cricketer)"
+        },
+        {
+          "text": "Australia's former Test captain whose unorthodox technique draws many comparisons.",
+          "source": "https://en.wikipedia.org/wiki/Steve_Smith_(cricketer)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P024",
+    "name": "Glenn Maxwell",
+    "country": "Australia",
+    "role": "All-rounder",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Scored an unbeaten 201 while battling cramps against Afghanistan at the Wankhede in 2023.",
+          "source": "https://en.wikipedia.org/wiki/Glenn_Maxwell"
+        },
+        {
+          "text": "Hit the fastest World Cup century off just 40 balls against the Netherlands in Delhi in 2023.",
+          "source": "https://en.wikipedia.org/wiki/Glenn_Maxwell"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Won the 2021 T20 World Cup and the 2023 ODI World Cup with Australia.",
+          "source": "https://en.wikipedia.org/wiki/Glenn_Maxwell"
+        },
+        {
+          "text": "Was bought by RCB for Rs 14.25 crore in the 2021 IPL auction.",
+          "source": "https://en.wikipedia.org/wiki/Glenn_Maxwell"
+        }
+      ],
+      "easy": [
+        {
+          "text": "Plays the switch-hit and reverse-sweep with ease.",
+          "source": "https://en.wikipedia.org/wiki/Glenn_Maxwell"
+        },
+        {
+          "text": "Has played IPL for Delhi, Mumbai, Punjab and Bangalore.",
+          "source": "https://en.wikipedia.org/wiki/Glenn_Maxwell"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "Nicknamed the Big Show.",
+          "source": "https://en.wikipedia.org/wiki/Glenn_Maxwell"
+        },
+        {
+          "text": "Australian all-rounder famous for improvised shots and for a brilliant fielding presence.",
+          "source": "https://en.wikipedia.org/wiki/Glenn_Maxwell"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P025",
+    "name": "Mitchell Starc",
+    "country": "Australia",
+    "role": "Bowler",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Took 27 wickets at the 2019 World Cup, the most by anyone in a single edition.",
+          "source": "https://en.wikipedia.org/wiki/Mitchell_Starc"
+        },
+        {
+          "text": "Took 6 for 28 against New Zealand at Auckland in the 2015 World Cup.",
+          "source": "https://en.wikipedia.org/wiki/Mitchell_Starc"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Was sold to Kolkata Knight Riders for Rs 24.75 crore in the 2024 IPL auction.",
+          "source": "https://en.wikipedia.org/wiki/Mitchell_Starc"
+        },
+        {
+          "text": "Won the 2015 and 2023 ODI World Cups and the 2021 T20 World Cup.",
+          "source": "https://en.wikipedia.org/wiki/Mitchell_Starc"
+        }
+      ],
+      "easy": [
+        {
+          "text": "Left-arm fast bowler whose wife is Australian women's captain Alyssa Healy.",
+          "source": "https://en.wikipedia.org/wiki/Mitchell_Starc"
+        },
+        {
+          "text": "Known for deadly swinging yorkers at the death.",
+          "source": "https://en.wikipedia.org/wiki/Mitchell_Starc"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "Left-arm quick famous for the toe-crushing yorker.",
+          "source": "https://en.wikipedia.org/wiki/Mitchell_Starc"
+        },
+        {
+          "text": "Bowled the first ball of the 2015 World Cup final and clean bowled Brendon McCullum.",
+          "source": "https://en.wikipedia.org/wiki/Mitchell_Starc"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P026",
+    "name": "Pat Cummins",
+    "country": "Australia",
+    "role": "Bowler",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Made his Test debut at 18 in 2011 in Johannesburg and took 6 for 79 in the second innings.",
+          "source": "https://en.wikipedia.org/wiki/Pat_Cummins"
+        },
+        {
+          "text": "Smashed a 14-ball fifty for Kolkata Knight Riders against Mumbai Indians in IPL 2022.",
+          "source": "https://en.wikipedia.org/wiki/Pat_Cummins"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Captained Australia to the 2023 World Test Championship title and 2023 ODI World Cup.",
+          "source": "https://en.wikipedia.org/wiki/Pat_Cummins"
+        },
+        {
+          "text": "Was bought by Sunrisers Hyderabad for Rs 20.5 crore in the 2024 IPL auction.",
+          "source": "https://en.wikipedia.org/wiki/Pat_Cummins"
+        }
+      ],
+      "easy": [
+        {
+          "text": "Became Australia's Test captain in 2021 after Tim Paine resigned.",
+          "source": "https://en.wikipedia.org/wiki/Pat_Cummins"
+        },
+        {
+          "text": "Born in Sydney and a New South Wales fast bowler.",
+          "source": "https://en.wikipedia.org/wiki/Pat_Cummins"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "Said before the 2023 World Cup final that he wanted to silence 130,000 fans in Ahmedabad.",
+          "source": "https://en.wikipedia.org/wiki/Pat_Cummins"
+        },
+        {
+          "text": "Fast bowler who captains Australia's Test team.",
+          "source": "https://en.wikipedia.org/wiki/Pat_Cummins"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P027",
+    "name": "Ben Stokes",
+    "country": "England",
+    "role": "All-rounder",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Scored 258 against South Africa at Cape Town in 2016 in just 198 balls.",
+          "source": "https://en.wikipedia.org/wiki/Ben_Stokes"
+        },
+        {
+          "text": "Was born in Christchurch, New Zealand.",
+          "source": "https://en.wikipedia.org/wiki/Ben_Stokes"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Scored an unbeaten 135 at Headingley in the 2019 Ashes to win a famous Test.",
+          "source": "https://en.wikipedia.org/wiki/Ben_Stokes"
+        },
+        {
+          "text": "Was bought by Rising Pune Supergiant for Rs 14.5 crore in the 2017 IPL auction.",
+          "source": "https://en.wikipedia.org/wiki/Ben_Stokes"
+        }
+      ],
+      "easy": [
+        {
+          "text": "Won the BBC Sports Personality of the Year in 2019.",
+          "source": "https://en.wikipedia.org/wiki/Ben_Stokes"
+        },
+        {
+          "text": "Leads England's attacking Bazball Test side.",
+          "source": "https://en.wikipedia.org/wiki/Ben_Stokes"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "Was hit for four consecutive sixes in the final over of the 2016 T20 World Cup final.",
+          "source": "https://en.wikipedia.org/wiki/Ben_Stokes"
+        },
+        {
+          "text": "England's talismanic all-rounder who won the 2019 World Cup after a Super Over.",
+          "source": "https://en.wikipedia.org/wiki/Ben_Stokes"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P028",
+    "name": "Jos Buttler",
+    "country": "England",
+    "role": "Wicketkeeper-Batter",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Smashed a 46-ball ODI century against Pakistan at Trent Bridge in 2015.",
+          "source": "https://en.wikipedia.org/wiki/Jos_Buttler"
+        },
+        {
+          "text": "Made his Test debut against India at Southampton in 2014.",
+          "source": "https://en.wikipedia.org/wiki/Jos_Buttler"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Won the Orange Cap in IPL 2022 with 863 runs and four centuries for Rajasthan Royals.",
+          "source": "https://en.wikipedia.org/wiki/Jos_Buttler"
+        },
+        {
+          "text": "Captained England to the 2022 T20 World Cup title at the MCG.",
+          "source": "https://en.wikipedia.org/wiki/Jos_Buttler"
+        }
+      ],
+      "easy": [
+        {
+          "text": "Scored an unbeaten 80 in England's 10-wicket win over India in the 2022 T20 World Cup semi-final.",
+          "source": "https://en.wikipedia.org/wiki/Jos_Buttler"
+        },
+        {
+          "text": "Wicketkeeper-batter famous for ramp and scoop shots over the keeper.",
+          "source": "https://en.wikipedia.org/wiki/Jos_Buttler"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "Was Mankaded by Ashwin in IPL 2019.",
+          "source": "https://en.wikipedia.org/wiki/Jos_Buttler"
+        },
+        {
+          "text": "Resigned as England's white-ball captain in 2025 after the Champions Trophy.",
+          "source": "https://en.wikipedia.org/wiki/Jos_Buttler"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P029",
+    "name": "Joe Root",
+    "country": "England",
+    "role": "Batter",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Scored 262 against Pakistan at Multan in 2024.",
+          "source": "https://en.wikipedia.org/wiki/Joe_Root"
+        },
+        {
+          "text": "Made his Test debut against India at Nagpur in 2012.",
+          "source": "https://en.wikipedia.org/wiki/Joe_Root"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Scored a double century of 218 in his 100th Test in Chennai in 2021.",
+          "source": "https://en.wikipedia.org/wiki/Joe_Root"
+        },
+        {
+          "text": "Scored two hundreds at the 2019 World Cup.",
+          "source": "https://en.wikipedia.org/wiki/Joe_Root"
+        }
+      ],
+      "easy": [
+        {
+          "text": "Passed Ricky Ponting in 2025 to become the second-highest Test run-scorer of all time.",
+          "source": "https://en.wikipedia.org/wiki/Joe_Root"
+        },
+        {
+          "text": "Sheffield-born batter and Yorkshire legend.",
+          "source": "https://en.wikipedia.org/wiki/Joe_Root"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "Has scored more Test runs than any other England player.",
+          "source": "https://en.wikipedia.org/wiki/Joe_Root"
+        },
+        {
+          "text": "Part of the Fab Four of modern Test batting alongside Kohli, Smith and Williamson.",
+          "source": "https://en.wikipedia.org/wiki/Joe_Root"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P030",
+    "name": "James Anderson",
+    "country": "England",
+    "role": "Bowler",
+    "careerStatus": "retired",
+    "clues": {
+      "hard": [
+        {
+          "text": "Dismissed Sachin Tendulkar nine times in Test cricket.",
+          "source": "https://en.wikipedia.org/wiki/James_Anderson_(cricketer)"
+        },
+        {
+          "text": "Made his Test debut at Lord's against Zimbabwe in 2003.",
+          "source": "https://en.wikipedia.org/wiki/James_Anderson_(cricketer)"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Was part of England sides that won the Ashes in Australia in 2010-11 and India in 2012-13.",
+          "source": "https://en.wikipedia.org/wiki/James_Anderson_(cricketer)"
+        },
+        {
+          "text": "Played 188 Tests.",
+          "source": "https://en.wikipedia.org/wiki/James_Anderson_(cricketer)"
+        }
+      ],
+      "easy": [
+        {
+          "text": "Master of swing and seam bowling for Lancashire.",
+          "source": "https://en.wikipedia.org/wiki/James_Anderson_(cricketer)"
+        },
+        {
+          "text": "England's all-time leading wicket-taker in Tests.",
+          "source": "https://en.wikipedia.org/wiki/James_Anderson_(cricketer)"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "Nicknamed Jimmy and the Burnley Express.",
+          "source": "https://en.wikipedia.org/wiki/James_Anderson_(cricketer)"
+        },
+        {
+          "text": "The only fast bowler to reach 700 Test wickets.",
+          "source": "https://en.wikipedia.org/wiki/James_Anderson_(cricketer)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P031",
+    "name": "AB de Villiers",
+    "country": "South Africa",
+    "role": "Batter",
+    "careerStatus": "retired",
+    "clues": {
+      "hard": [
+        {
+          "text": "Scored 278 not out against Pakistan in Abu Dhabi in 2010, his highest Test score.",
+          "source": "https://en.wikipedia.org/wiki/AB_de_Villiers"
+        },
+        {
+          "text": "Hit the fastest ODI fifty off 16 balls against West Indies in Johannesburg in 2015.",
+          "source": "https://en.wikipedia.org/wiki/AB_de_Villiers"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Smashed 149 off 44 balls in the same match, including a hundred in 31 balls.",
+          "source": "https://en.wikipedia.org/wiki/AB_de_Villiers"
+        },
+        {
+          "text": "Hit an unbeaten 133 against Mumbai Indians in IPL 2015.",
+          "source": "https://en.wikipedia.org/wiki/AB_de_Villiers"
+        }
+      ],
+      "easy": [
+        {
+          "text": "Played IPL for Royal Challengers Bangalore alongside Virat Kohli.",
+          "source": "https://en.wikipedia.org/wiki/AB_de_Villiers"
+        },
+        {
+          "text": "Retired from all international cricket in May 2018 in a shock announcement.",
+          "source": "https://en.wikipedia.org/wiki/AB_de_Villiers"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "Nicknamed Mr 360.",
+          "source": "https://en.wikipedia.org/wiki/AB_de_Villiers"
+        },
+        {
+          "text": "Wore jersey number 17.",
+          "source": "https://en.wikipedia.org/wiki/AB_de_Villiers"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P032",
+    "name": "Dale Steyn",
+    "country": "South Africa",
+    "role": "Bowler",
+    "careerStatus": "retired",
+    "clues": {
+      "hard": [
+        {
+          "text": "Retired from Tests with 439 wickets.",
+          "source": "https://en.wikipedia.org/wiki/Dale_Steyn"
+        },
+        {
+          "text": "Took 7 for 51 against India in Nagpur in 2010.",
+          "source": "https://en.wikipedia.org/wiki/Dale_Steyn"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Has played IPL for Royal Challengers Bangalore, Deccan Chargers, Sunrisers Hyderabad and Gujarat Lions.",
+          "source": "https://en.wikipedia.org/wiki/Dale_Steyn"
+        },
+        {
+          "text": "Retired from Test cricket in August 2019.",
+          "source": "https://en.wikipedia.org/wiki/Dale_Steyn"
+        }
+      ],
+      "easy": [
+        {
+          "text": "Fast bowler with brutal pace and an incredible strike rate of around 42.",
+          "source": "https://en.wikipedia.org/wiki/Dale_Steyn"
+        },
+        {
+          "text": "Known for swinging the ball both ways at pace.",
+          "source": "https://en.wikipedia.org/wiki/Dale_Steyn"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "Nicknamed the Phalaborwa Express.",
+          "source": "https://en.wikipedia.org/wiki/Dale_Steyn"
+        },
+        {
+          "text": "Fiery South African quick famous for his aggressive stare after taking a wicket.",
+          "source": "https://en.wikipedia.org/wiki/Dale_Steyn"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P033",
+    "name": "Kagiso Rabada",
+    "country": "South Africa",
+    "role": "Bowler",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Took 6 for 16 against Bangladesh in Mirpur in 2015, one of the best ODI figures by a South African.",
+          "source": "https://en.wikipedia.org/wiki/Kagiso_Rabada"
+        },
+        {
+          "text": "Made his Test debut in 2015 against Bangladesh.",
+          "source": "https://en.wikipedia.org/wiki/Kagiso_Rabada"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Won the Purple Cap in IPL 2020 with 30 wickets for Delhi Capitals.",
+          "source": "https://en.wikipedia.org/wiki/Kagiso_Rabada"
+        },
+        {
+          "text": "Took 5 for 51 in the first innings of the 2025 World Test Championship final at Lord's.",
+          "source": "https://en.wikipedia.org/wiki/Kagiso_Rabada"
+        }
+      ],
+      "easy": [
+        {
+          "text": "Has played IPL for Delhi Capitals, Punjab Kings and Gujarat Titans.",
+          "source": "https://en.wikipedia.org/wiki/Kagiso_Rabada"
+        },
+        {
+          "text": "Gauteng-born fast bowler who rose through the Under-19 ranks.",
+          "source": "https://en.wikipedia.org/wiki/Kagiso_Rabada"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "Had a famous shoulder-brush with Steve Smith in 2018 that sparked a disciplinary row.",
+          "source": "https://en.wikipedia.org/wiki/Kagiso_Rabada"
+        },
+        {
+          "text": "South Africa's pace spearhead, nicknamed KG.",
+          "source": "https://en.wikipedia.org/wiki/Kagiso_Rabada"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P034",
+    "name": "Jacques Kallis",
+    "country": "South Africa",
+    "role": "All-rounder",
+    "careerStatus": "retired",
+    "clues": {
+      "hard": [
+        {
+          "text": "Finished with 13,289 Test runs and 45 Test hundreds.",
+          "source": "https://en.wikipedia.org/wiki/Jacques_Kallis"
+        },
+        {
+          "text": "Took 292 wickets in Test cricket.",
+          "source": "https://en.wikipedia.org/wiki/Jacques_Kallis"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Played IPL for Kolkata Knight Riders and won the title in 2012.",
+          "source": "https://en.wikipedia.org/wiki/Jacques_Kallis"
+        },
+        {
+          "text": "Retired from Test cricket in December 2014 after a Durban Test against India.",
+          "source": "https://en.wikipedia.org/wiki/Jacques_Kallis"
+        }
+      ],
+      "easy": [
+        {
+          "text": "Widely regarded as the greatest all-rounder of the modern era.",
+          "source": "https://en.wikipedia.org/wiki/Jacques_Kallis"
+        },
+        {
+          "text": "Cape Town-born batter who could bowl at a fast-medium pace.",
+          "source": "https://en.wikipedia.org/wiki/Jacques_Kallis"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "The only player to score 10,000 Test runs and take 250 Test wickets.",
+          "source": "https://en.wikipedia.org/wiki/Jacques_Kallis"
+        },
+        {
+          "text": "South Africa's batting rock who rarely got out cheaply.",
+          "source": "https://en.wikipedia.org/wiki/Jacques_Kallis"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P035",
+    "name": "Kane Williamson",
+    "country": "New Zealand",
+    "role": "Batter",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Scored 131 on his Test debut against India in Ahmedabad in 2010.",
+          "source": "https://en.wikipedia.org/wiki/Kane_Williamson"
+        },
+        {
+          "text": "Scored 251 against West Indies at Hamilton in 2020.",
+          "source": "https://en.wikipedia.org/wiki/Kane_Williamson"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Was the Player of the Tournament at the 2019 ODI World Cup with 578 runs.",
+          "source": "https://en.wikipedia.org/wiki/Kane_Williamson"
+        },
+        {
+          "text": "Led New Zealand to the 2021 World Test Championship title against India at Southampton.",
+          "source": "https://en.wikipedia.org/wiki/Kane_Williamson"
+        }
+      ],
+      "easy": [
+        {
+          "text": "Captained Sunrisers Hyderabad in the IPL.",
+          "source": "https://en.wikipedia.org/wiki/Kane_Williamson"
+        },
+        {
+          "text": "Calm and composed Kiwi captain known for his unflappable temperament.",
+          "source": "https://en.wikipedia.org/wiki/Kane_Williamson"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "Captained New Zealand in the 2019 World Cup final, which was decided on boundary count at Lord's.",
+          "source": "https://en.wikipedia.org/wiki/Kane_Williamson"
+        },
+        {
+          "text": "Part of the Fab Four of Test batting alongside Kohli, Smith and Root.",
+          "source": "https://en.wikipedia.org/wiki/Kane_Williamson"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P036",
+    "name": "Trent Boult",
+    "country": "New Zealand",
+    "role": "Bowler",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Took a hat-trick against Australia at Lord's in the 2019 World Cup.",
+          "source": "https://en.wikipedia.org/wiki/Trent_Boult"
+        },
+        {
+          "text": "Has taken over 300 Test wickets for New Zealand.",
+          "source": "https://en.wikipedia.org/wiki/Trent_Boult"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Took 22 wickets at the 2015 World Cup.",
+          "source": "https://en.wikipedia.org/wiki/Trent_Boult"
+        },
+        {
+          "text": "Took 25 wickets for Mumbai Indians as they won the 2020 IPL title.",
+          "source": "https://en.wikipedia.org/wiki/Trent_Boult"
+        }
+      ],
+      "easy": [
+        {
+          "text": "Has played IPL for Delhi Capitals, Mumbai Indians and Rajasthan Royals.",
+          "source": "https://en.wikipedia.org/wiki/Trent_Boult"
+        },
+        {
+          "text": "Left-arm fast bowler who is deadly with the new ball.",
+          "source": "https://en.wikipedia.org/wiki/Trent_Boult"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "Left-arm swing bowler who opens the bowling with Tim Southee for New Zealand.",
+          "source": "https://en.wikipedia.org/wiki/Trent_Boult"
+        },
+        {
+          "text": "Left-arm quick from Rotorua who played in the 2019 World Cup final.",
+          "source": "https://en.wikipedia.org/wiki/Trent_Boult"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P037",
+    "name": "Brendon McCullum",
+    "country": "New Zealand",
+    "role": "Wicketkeeper-Batter",
+    "careerStatus": "retired",
+    "clues": {
+      "hard": [
+        {
+          "text": "Scored an unbeaten 158 in the very first IPL match in 2008 for Kolkata Knight Riders.",
+          "source": "https://en.wikipedia.org/wiki/Brendon_McCullum"
+        },
+        {
+          "text": "Scored 302 against India at Wellington in 2014, the first triple century by a New Zealander.",
+          "source": "https://en.wikipedia.org/wiki/Brendon_McCullum"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Smashed the fastest Test century off 54 balls against Australia at Christchurch in 2016.",
+          "source": "https://en.wikipedia.org/wiki/Brendon_McCullum"
+        },
+        {
+          "text": "Led New Zealand to their first World Cup final in 2015.",
+          "source": "https://en.wikipedia.org/wiki/Brendon_McCullum"
+        }
+      ],
+      "easy": [
+        {
+          "text": "Played IPL for Kolkata, Chennai, Gujarat and Bangalore.",
+          "source": "https://en.wikipedia.org/wiki/Brendon_McCullum"
+        },
+        {
+          "text": "Became England's Test coach in 2022.",
+          "source": "https://en.wikipedia.org/wiki/Brendon_McCullum"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "Bazball is named after his nickname.",
+          "source": "https://en.wikipedia.org/wiki/Brendon_McCullum"
+        },
+        {
+          "text": "Aggressive wicketkeeper-batter famous for ramp and scoop shots.",
+          "source": "https://en.wikipedia.org/wiki/Brendon_McCullum"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P038",
+    "name": "Babar Azam",
+    "country": "Pakistan",
+    "role": "Batter",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Reached 5,000 ODI runs in 97 innings, the fastest in history.",
+          "source": "https://en.wikipedia.org/wiki/Babar_Azam"
+        },
+        {
+          "text": "Scored 196 against Australia in Karachi in 2022 to save a Test.",
+          "source": "https://en.wikipedia.org/wiki/Babar_Azam"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Was the leading run-scorer at the 2021 T20 World Cup with 303 runs.",
+          "source": "https://en.wikipedia.org/wiki/Babar_Azam"
+        },
+        {
+          "text": "Was named ICC Cricketer of the Year in 2021.",
+          "source": "https://en.wikipedia.org/wiki/Babar_Azam"
+        }
+      ],
+      "easy": [
+        {
+          "text": "Has been captain of Peshawar Zalmi in the PSL.",
+          "source": "https://en.wikipedia.org/wiki/Babar_Azam"
+        },
+        {
+          "text": "Lahore-born right-hander with a gorgeous cover drive.",
+          "source": "https://en.wikipedia.org/wiki/Babar_Azam"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "Often compared with Virat Kohli because of his classical cover drive.",
+          "source": "https://en.wikipedia.org/wiki/Babar_Azam"
+        },
+        {
+          "text": "Pakistan's star batter and former captain across formats.",
+          "source": "https://en.wikipedia.org/wiki/Babar_Azam"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P039",
+    "name": "Shahid Afridi",
+    "country": "Pakistan",
+    "role": "All-rounder",
+    "careerStatus": "retired",
+    "clues": {
+      "hard": [
+        {
+          "text": "Hit the fastest ODI century off 37 balls against Sri Lanka in Nairobi in 1996.",
+          "source": "https://en.wikipedia.org/wiki/Shahid_Afridi"
+        },
+        {
+          "text": "Finished his ODI career with 395 wickets.",
+          "source": "https://en.wikipedia.org/wiki/Shahid_Afridi"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Was the Player of the Final at the 2009 T20 World Cup at Lord's.",
+          "source": "https://en.wikipedia.org/wiki/Shahid_Afridi"
+        },
+        {
+          "text": "Captained Pakistan to the semi-final of the 2011 World Cup.",
+          "source": "https://en.wikipedia.org/wiki/Shahid_Afridi"
+        }
+      ],
+      "easy": [
+        {
+          "text": "Leg-spinner who became a big-hitting all-rounder.",
+          "source": "https://en.wikipedia.org/wiki/Shahid_Afridi"
+        },
+        {
+          "text": "Played over 8,000 ODI runs for Pakistan.",
+          "source": "https://en.wikipedia.org/wiki/Shahid_Afridi"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "Nicknamed Boom Boom.",
+          "source": "https://en.wikipedia.org/wiki/Shahid_Afridi"
+        },
+        {
+          "text": "Also called Lala by fans.",
+          "source": "https://en.wikipedia.org/wiki/Shahid_Afridi"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P040",
+    "name": "Shoaib Akhtar",
+    "country": "Pakistan",
+    "role": "Bowler",
+    "careerStatus": "retired",
+    "clues": {
+      "hard": [
+        {
+          "text": "Bowled the fastest recorded delivery at 161.3 km/h to Nick Knight at the 2003 World Cup.",
+          "source": "https://en.wikipedia.org/wiki/Shoaib_Akhtar"
+        },
+        {
+          "text": "Bowled Sachin Tendulkar first ball in a Test at Eden Gardens in 1999.",
+          "source": "https://en.wikipedia.org/wiki/Shoaib_Akhtar"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Took 178 wickets in Test cricket.",
+          "source": "https://en.wikipedia.org/wiki/Shoaib_Akhtar"
+        },
+        {
+          "text": "Played IPL for Kolkata Knight Riders in 2008.",
+          "source": "https://en.wikipedia.org/wiki/Shoaib_Akhtar"
+        }
+      ],
+      "easy": [
+        {
+          "text": "Famous for his long run-up and wild celebrations.",
+          "source": "https://en.wikipedia.org/wiki/Shoaib_Akhtar"
+        },
+        {
+          "text": "Retired from international cricket after the 2011 World Cup.",
+          "source": "https://en.wikipedia.org/wiki/Shoaib_Akhtar"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "Nicknamed the Rawalpindi Express.",
+          "source": "https://en.wikipedia.org/wiki/Shoaib_Akhtar"
+        },
+        {
+          "text": "Famous for celebrating wickets with arms spread like an aeroplane.",
+          "source": "https://en.wikipedia.org/wiki/Shoaib_Akhtar"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P041",
+    "name": "Wasim Akram",
+    "country": "Pakistan",
+    "role": "Bowler",
+    "careerStatus": "retired",
+    "clues": {
+      "hard": [
+        {
+          "text": "Took hat-tricks in successive Tests against Sri Lanka in 1999.",
+          "source": "https://en.wikipedia.org/wiki/Wasim_Akram"
+        },
+        {
+          "text": "Took 502 wickets in ODI cricket.",
+          "source": "https://en.wikipedia.org/wiki/Wasim_Akram"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Was the Player of the Match in the 1992 World Cup final.",
+          "source": "https://en.wikipedia.org/wiki/Wasim_Akram"
+        },
+        {
+          "text": "Served as KKR's bowling coach for several IPL seasons.",
+          "source": "https://en.wikipedia.org/wiki/Wasim_Akram"
+        }
+      ],
+      "easy": [
+        {
+          "text": "Master of reverse swing who formed a famous pair with Waqar Younis.",
+          "source": "https://en.wikipedia.org/wiki/Wasim_Akram"
+        },
+        {
+          "text": "Left-arm fast bowler from Lahore who took 414 Test wickets.",
+          "source": "https://en.wikipedia.org/wiki/Wasim_Akram"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "Nicknamed the Sultan of Swing.",
+          "source": "https://en.wikipedia.org/wiki/Wasim_Akram"
+        },
+        {
+          "text": "Pakistani left-arm fast-bowling legend and former captain.",
+          "source": "https://en.wikipedia.org/wiki/Wasim_Akram"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P042",
+    "name": "Lasith Malinga",
+    "country": "Sri Lanka",
+    "role": "Bowler",
+    "careerStatus": "retired",
+    "clues": {
+      "hard": [
+        {
+          "text": "Took four wickets in four balls against South Africa at the 2007 World Cup in Providence.",
+          "source": "https://en.wikipedia.org/wiki/Lasith_Malinga"
+        },
+        {
+          "text": "Took three ODI hat-tricks.",
+          "source": "https://en.wikipedia.org/wiki/Lasith_Malinga"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Took 170 IPL wickets, all for Mumbai Indians.",
+          "source": "https://en.wikipedia.org/wiki/Lasith_Malinga"
+        },
+        {
+          "text": "Was part of Sri Lanka's 2014 T20 World Cup win.",
+          "source": "https://en.wikipedia.org/wiki/Lasith_Malinga"
+        }
+      ],
+      "easy": [
+        {
+          "text": "Famous for his curly blond-streaked hair and deadly yorkers.",
+          "source": "https://en.wikipedia.org/wiki/Lasith_Malinga"
+        },
+        {
+          "text": "Retired from Test cricket in 2011 to prolong his white-ball career.",
+          "source": "https://en.wikipedia.org/wiki/Lasith_Malinga"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "Defended the last ball of the 2019 IPL final to win by one run for Mumbai Indians.",
+          "source": "https://en.wikipedia.org/wiki/Lasith_Malinga"
+        },
+        {
+          "text": "Known for his unusual slingy round-arm action.",
+          "source": "https://en.wikipedia.org/wiki/Lasith_Malinga"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P043",
+    "name": "Kumar Sangakkara",
+    "country": "Sri Lanka",
+    "role": "Wicketkeeper-Batter",
+    "careerStatus": "retired",
+    "clues": {
+      "hard": [
+        {
+          "text": "Scored four consecutive ODI hundreds at the 2015 World Cup.",
+          "source": "https://en.wikipedia.org/wiki/Kumar_Sangakkara"
+        },
+        {
+          "text": "Scored 319 against Bangladesh at Chittagong in 2014.",
+          "source": "https://en.wikipedia.org/wiki/Kumar_Sangakkara"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Finished his Test career with 12,400 runs at an average of 57.40.",
+          "source": "https://en.wikipedia.org/wiki/Kumar_Sangakkara"
+        },
+        {
+          "text": "Scored 11 double centuries in Test cricket.",
+          "source": "https://en.wikipedia.org/wiki/Kumar_Sangakkara"
+        }
+      ],
+      "easy": [
+        {
+          "text": "Became the first non-British president of MCC in 2019.",
+          "source": "https://en.wikipedia.org/wiki/Kumar_Sangakkara"
+        },
+        {
+          "text": "Worked as director of cricket at Rajasthan Royals.",
+          "source": "https://en.wikipedia.org/wiki/Kumar_Sangakkara"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "Sri Lankan wicketkeeper-batter famous for an elegant cover drive.",
+          "source": "https://en.wikipedia.org/wiki/Kumar_Sangakkara"
+        },
+        {
+          "text": "Known for his eloquent Spirit of Cricket speech at Lord's.",
+          "source": "https://en.wikipedia.org/wiki/Kumar_Sangakkara"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P044",
+    "name": "Muttiah Muralitharan",
+    "country": "Sri Lanka",
+    "role": "Bowler",
+    "careerStatus": "retired",
+    "clues": {
+      "hard": [
+        {
+          "text": "Took 67 five-wicket hauls in Test cricket.",
+          "source": "https://en.wikipedia.org/wiki/Muttiah_Muralitharan"
+        },
+        {
+          "text": "Took 22 ten-wicket hauls in Test cricket.",
+          "source": "https://en.wikipedia.org/wiki/Muttiah_Muralitharan"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Has taken 1,347 international wickets across all formats.",
+          "source": "https://en.wikipedia.org/wiki/Muttiah_Muralitharan"
+        },
+        {
+          "text": "Played IPL for Chennai Super Kings, Royal Challengers Bangalore and Kochi Tuskers.",
+          "source": "https://en.wikipedia.org/wiki/Muttiah_Muralitharan"
+        }
+      ],
+      "easy": [
+        {
+          "text": "Off-spinner famous for his teesra delivery.",
+          "source": "https://en.wikipedia.org/wiki/Muttiah_Muralitharan"
+        },
+        {
+          "text": "Retired from Tests in 2010 at Galle.",
+          "source": "https://en.wikipedia.org/wiki/Muttiah_Muralitharan"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "Took 800 Test wickets.",
+          "source": "https://en.wikipedia.org/wiki/Muttiah_Muralitharan"
+        },
+        {
+          "text": "Famous for his bulging eyes and wrist-turning off-spin.",
+          "source": "https://en.wikipedia.org/wiki/Muttiah_Muralitharan"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P045",
+    "name": "Chris Gayle",
+    "country": "West Indies",
+    "role": "Batter",
+    "careerStatus": "retired",
+    "clues": {
+      "hard": [
+        {
+          "text": "Scored 333 against Sri Lanka at Galle in 2010.",
+          "source": "https://en.wikipedia.org/wiki/Chris_Gayle"
+        },
+        {
+          "text": "Smashed 215 against Zimbabwe in Canberra at the 2015 World Cup, the first double century in World Cup history.",
+          "source": "https://en.wikipedia.org/wiki/Chris_Gayle"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Hit 175 not out off 66 balls against Pune Warriors in 2013, the highest score in T20 cricket then.",
+          "source": "https://en.wikipedia.org/wiki/Chris_Gayle"
+        },
+        {
+          "text": "Has hit the most IPL centuries, six.",
+          "source": "https://en.wikipedia.org/wiki/Chris_Gayle"
+        }
+      ],
+      "easy": [
+        {
+          "text": "Has played IPL for Kolkata, Bangalore and Punjab.",
+          "source": "https://en.wikipedia.org/wiki/Chris_Gayle"
+        },
+        {
+          "text": "Won the 2012 and 2016 T20 World Cups with West Indies.",
+          "source": "https://en.wikipedia.org/wiki/Chris_Gayle"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "Calls himself the Universe Boss.",
+          "source": "https://en.wikipedia.org/wiki/Chris_Gayle"
+        },
+        {
+          "text": "Known for his Gangnam Style celebration after wickets or sixes.",
+          "source": "https://en.wikipedia.org/wiki/Chris_Gayle"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P046",
+    "name": "Kieron Pollard",
+    "country": "West Indies",
+    "role": "All-rounder",
+    "careerStatus": "retired",
+    "clues": {
+      "hard": [
+        {
+          "text": "Was bought by Mumbai Indians for 750,000 dollars in the 2010 IPL auction.",
+          "source": "https://en.wikipedia.org/wiki/Kieron_Pollard"
+        },
+        {
+          "text": "Retired from international cricket in April 2022.",
+          "source": "https://en.wikipedia.org/wiki/Kieron_Pollard"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Captained West Indies in white-ball cricket from 2019 to 2022.",
+          "source": "https://en.wikipedia.org/wiki/Kieron_Pollard"
+        },
+        {
+          "text": "Won five IPL titles with Mumbai Indians.",
+          "source": "https://en.wikipedia.org/wiki/Kieron_Pollard"
+        }
+      ],
+      "easy": [
+        {
+          "text": "Tall hard-hitter and part-time medium pacer from Trinidad.",
+          "source": "https://en.wikipedia.org/wiki/Kieron_Pollard"
+        },
+        {
+          "text": "Famous for brilliant flying catches at the boundary.",
+          "source": "https://en.wikipedia.org/wiki/Kieron_Pollard"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "Hit six sixes in six balls in an international T20 against Sri Lanka.",
+          "source": "https://en.wikipedia.org/wiki/Kieron_Pollard"
+        },
+        {
+          "text": "Nicknamed Polly.",
+          "source": "https://en.wikipedia.org/wiki/Kieron_Pollard"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P047",
+    "name": "Andre Russell",
+    "country": "West Indies",
+    "role": "All-rounder",
+    "careerStatus": "retired",
+    "clues": {
+      "hard": [
+        {
+          "text": "Scored 510 runs at a strike rate of over 204 in IPL 2019.",
+          "source": "https://en.wikipedia.org/wiki/Andre_Russell"
+        },
+        {
+          "text": "Was part of West Indies' 2016 T20 World Cup winning squad.",
+          "source": "https://en.wikipedia.org/wiki/Andre_Russell"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Won IPL titles with Kolkata Knight Riders in 2014 and 2024.",
+          "source": "https://en.wikipedia.org/wiki/Andre_Russell"
+        },
+        {
+          "text": "Was named the IPL Most Valuable Player in 2019.",
+          "source": "https://en.wikipedia.org/wiki/Andre_Russell"
+        }
+      ],
+      "easy": [
+        {
+          "text": "Muscular Jamaican all-rounder who plays for Kolkata Knight Riders.",
+          "source": "https://en.wikipedia.org/wiki/Andre_Russell"
+        },
+        {
+          "text": "Famous for hitting sixes at will in the death overs.",
+          "source": "https://en.wikipedia.org/wiki/Andre_Russell"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "Nicknamed Dre Russ.",
+          "source": "https://en.wikipedia.org/wiki/Andre_Russell"
+        },
+        {
+          "text": "Jamaican power-hitter with a trademark fast-bowling bouncer.",
+          "source": "https://en.wikipedia.org/wiki/Andre_Russell"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P048",
+    "name": "Sunil Narine",
+    "country": "West Indies",
+    "role": "Bowler",
+    "careerStatus": "retired",
+    "clues": {
+      "hard": [
+        {
+          "text": "Smashed 109 off 49 balls against Delhi Capitals at Eden Gardens in IPL 2024.",
+          "source": "https://en.wikipedia.org/wiki/Sunil_Narine"
+        },
+        {
+          "text": "Was named the IPL Most Valuable Player in 2012 and 2024.",
+          "source": "https://en.wikipedia.org/wiki/Sunil_Narine"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Is a mystery spinner who won IPL titles with Kolkata in 2012, 2014 and 2024.",
+          "source": "https://en.wikipedia.org/wiki/Sunil_Narine"
+        },
+        {
+          "text": "Has opened the batting for Kolkata as a pinch-hitter.",
+          "source": "https://en.wikipedia.org/wiki/Sunil_Narine"
+        }
+      ],
+      "easy": [
+        {
+          "text": "Trinidadian spinner who bowls the carrom ball and off-spin.",
+          "source": "https://en.wikipedia.org/wiki/Sunil_Narine"
+        },
+        {
+          "text": "Known for his expressionless, poker-faced celebrations.",
+          "source": "https://en.wikipedia.org/wiki/Sunil_Narine"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "The mystery spinner of Kolkata Knight Riders.",
+          "source": "https://en.wikipedia.org/wiki/Sunil_Narine"
+        },
+        {
+          "text": "Has played IPL only for Kolkata Knight Riders since 2012.",
+          "source": "https://en.wikipedia.org/wiki/Sunil_Narine"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P049",
+    "name": "Brian Lara",
+    "country": "West Indies",
+    "role": "Batter",
+    "careerStatus": "retired",
+    "clues": {
+      "hard": [
+        {
+          "text": "Scored 400 not out against England at Antigua in 2004, the highest individual Test score.",
+          "source": "https://en.wikipedia.org/wiki/Brian_Lara"
+        },
+        {
+          "text": "Scored 501 not out for Warwickshire against Durham at Edgbaston in 1994, the highest first-class score.",
+          "source": "https://en.wikipedia.org/wiki/Brian_Lara"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Scored 153 not out at Bridgetown against Australia in 1999 to win a Test by one wicket.",
+          "source": "https://en.wikipedia.org/wiki/Brian_Lara"
+        },
+        {
+          "text": "Is West Indies' leading Test run-scorer with 11,953 runs.",
+          "source": "https://en.wikipedia.org/wiki/Brian_Lara"
+        }
+      ],
+      "easy": [
+        {
+          "text": "Scored 375 against England at Antigua in 1994, then the Test record.",
+          "source": "https://en.wikipedia.org/wiki/Brian_Lara"
+        },
+        {
+          "text": "Has been batting coach of Sunrisers Hyderabad.",
+          "source": "https://en.wikipedia.org/wiki/Brian_Lara"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "Called the Prince of Port-of-Spain.",
+          "source": "https://en.wikipedia.org/wiki/Brian_Lara"
+        },
+        {
+          "text": "Once hit 28 runs off a single Test over bowled by Robin Peterson.",
+          "source": "https://en.wikipedia.org/wiki/Brian_Lara"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P050",
+    "name": "Rashid Khan",
+    "country": "Afghanistan",
+    "role": "Bowler",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Took 5 for 3 against Ireland in a T20I at Dehradun in 2017.",
+          "source": "https://en.wikipedia.org/wiki/Rashid_Khan"
+        },
+        {
+          "text": "Became the fastest to 100 ODI wickets, in just 44 matches.",
+          "source": "https://en.wikipedia.org/wiki/Rashid_Khan"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Led Afghanistan to the semi-final of the 2024 T20 World Cup.",
+          "source": "https://en.wikipedia.org/wiki/Rashid_Khan"
+        },
+        {
+          "text": "Won the IPL title with Gujarat Titans in 2022.",
+          "source": "https://en.wikipedia.org/wiki/Rashid_Khan"
+        }
+      ],
+      "easy": [
+        {
+          "text": "Leg-spinner who bowls at a quick pace with a googly.",
+          "source": "https://en.wikipedia.org/wiki/Rashid_Khan"
+        },
+        {
+          "text": "Has played IPL for Sunrisers Hyderabad and Gujarat Titans.",
+          "source": "https://en.wikipedia.org/wiki/Rashid_Khan"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "Afghanistan's spin superstar known for his no-look sixes.",
+          "source": "https://en.wikipedia.org/wiki/Rashid_Khan"
+        },
+        {
+          "text": "Leg-spin wizard from Nangarhar.",
+          "source": "https://en.wikipedia.org/wiki/Rashid_Khan"
+        }
+      ]
+    }
+  }
+]
