@@ -14,13 +14,38 @@ type RoundResult = { correctPlayer: Result; correctTeam: "A" | "B" | null; point
 type State = { code: string; creatorId: string; phase: "lobby" | "round" | "round_result" | "match_result"; matchStatus: "waiting" | "playing" | "round-result" | "completed"; matchWinner: "A" | "B" | null; roundNumber: number; scores: { A: number; B: number }; statistics: { A: TeamStats; B: TeamStats }; resultRemainingMs: number; players: { id: string; name: string; team: Team; connected: boolean }[]; round: null | { clue?: { difficulty: string; text: string }; clueIndex: number; remainingMs: number; answerRemainingMs: number; buzzingTeam: Team; lockedTeams: ("A" | "B")[]; selectedAnswerId: string | null; result?: RoundResult } };
 type SearchResult = Result;
 
-const serverUrl = process.env.NEXT_PUBLIC_GAME_SERVER_URL ?? "http://localhost:4000";
+const configuredServerUrl = process.env.NEXT_PUBLIC_GAME_SERVER_URL?.trim();
+const candidateServerUrl = configuredServerUrl || (process.env.NODE_ENV === "development" ? "http://localhost:4000" : "");
+const serverUrl = (() => {
+  if (!candidateServerUrl) return "";
+  try {
+    const url = new URL(candidateServerUrl);
+    return url.protocol === "http:" || url.protocol === "https:" ? url.origin : "";
+  } catch {
+    return "";
+  }
+})();
 const clientKey = "mystery-stat-drop-client-id";
 
 function getClientId() { const value = localStorage.getItem(clientKey); if (value) return value; return ""; }
 
+function createGameSocket(): Socket | null {
+  if (typeof window === "undefined") return null;
+  if (!serverUrl) {
+    console.error("NEXT_PUBLIC_GAME_SERVER_URL must be an absolute HTTP(S) URL in production.");
+    return null;
+  }
+  return io(serverUrl, {
+    autoConnect: false,
+    path: "/socket.io/",
+    transports: ["polling", "websocket"],
+    upgrade: true,
+    auth: { clientId: getClientId() },
+  });
+}
+
 export default function GameApp() {
-  const [socket] = useState<Socket | null>(() => typeof window === "undefined" ? null : io(serverUrl, { autoConnect: false, auth: { clientId: getClientId() } })); const [state, setState] = useState<State | null>(null); const [clientId, setClientId] = useState(""); const [mode, setMode] = useState<"create" | "join" | null>(null); const [name, setName] = useState(""); const [code, setCode] = useState(""); const [error, setError] = useState(""); const [query, setQuery] = useState(""); const [results, setResults] = useState<SearchResult[]>([]);
+  const [socket] = useState<Socket | null>(createGameSocket); const [state, setState] = useState<State | null>(null); const [clientId, setClientId] = useState(""); const [mode, setMode] = useState<"create" | "join" | null>(null); const [name, setName] = useState(""); const [code, setCode] = useState(""); const [error, setError] = useState(""); const [query, setQuery] = useState(""); const [results, setResults] = useState<SearchResult[]>([]);
   const [connected, setConnected] = useState(false);
   const [leaving, setLeaving] = useState(false);
   const [roomNotice, setRoomNotice] = useState("");

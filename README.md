@@ -44,7 +44,7 @@ pnpm dev
 
 Open `http://localhost:3000`.
 
-The backend runs on `http://localhost:4000`; the frontend runs on `http://localhost:3000` and uses that URL by default. To use another backend URL, set `NEXT_PUBLIC_GAME_SERVER_URL` before running the frontend. To use another frontend origin, set `FRONTEND_ORIGIN` before running the backend.
+The backend runs on `http://localhost:4000`; during development the frontend defaults to that URL. To use another backend URL, set `NEXT_PUBLIC_GAME_SERVER_URL` before building/running the frontend. In production, set this to the absolute public backend origin; it is embedded in the frontend build, so redeploy after changing it. The frontend connects using the `/socket.io/` path and starts with polling before upgrading to WebSocket. To use another frontend origin, set `FRONTEND_ORIGIN` before running the backend.
 
 `players.json` remains at the repository root and is read only by the backend. Do not expose it through the frontend or a public static route.
 
@@ -79,8 +79,8 @@ pnpm test
 ## Environment variables
 
 - `PORT` - backend HTTP and Socket.IO port (default: `4000`)
-- `FRONTEND_ORIGIN` - allowed frontend origin (default: `http://localhost:3000`)
-- `NEXT_PUBLIC_GAME_SERVER_URL` - frontend Socket.IO server URL (default: `http://localhost:4000`)
+- `FRONTEND_ORIGIN` - comma-separated allowed frontend origins (default: `http://localhost:3000`); set this to the exact deployed frontend origin on the backend host
+- `NEXT_PUBLIC_GAME_SERVER_URL` - absolute frontend Socket.IO server origin (development fallback: `http://localhost:4000`; required for production)
 
 ## Deployment readiness
 
