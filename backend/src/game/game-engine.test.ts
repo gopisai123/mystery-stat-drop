@@ -55,10 +55,25 @@ function correctAnswer(room: Room, playerId: string, elapsedMs = 0) {
   return submitAnswer(room, playerId, () => undefined);
 }
 
-test("dataset loads 50 players and 400 clues", () => {
-  assert.equal(players.length, 50);
-  assert.equal(players.reduce((total, player) =>
-    total + player.clues.hard.length + player.clues.medium.length + player.clues.easy.length + player.clues.giveaway.length, 0), 400);
+test("dataset is large, unique and complete", () => {
+  assert.ok(players.length >= 50);
+  assert.equal(new Set(players.map((player) => player.id)).size, players.length);
+  assert.equal(new Set(players.map((player) => player.name.toLocaleLowerCase())).size, players.length);
+
+  const clueTexts = new Set<string>();
+  let totalClues = 0;
+  for (const player of players) {
+    for (const difficulty of ["hard", "medium", "easy", "giveaway"] as const) {
+      const clues = player.clues[difficulty];
+      assert.ok(clues.length >= 1, `${player.name} has no ${difficulty} clues`);
+      for (const clue of clues) {
+        assert.ok(!clueTexts.has(clue.text), `duplicate clue: ${clue.text}`);
+        clueTexts.add(clue.text);
+        totalClues += 1;
+      }
+    }
+  }
+  assert.ok(totalClues >= 400);
 });
 
 test("player search ranks canonical name prefixes first", () => {

@@ -4,7 +4,7 @@ import { io, type Socket } from "socket.io-client";
 import { AnimatePresence, motion } from "motion/react";
 import Link from "next/link";
 import { Check, Copy, Search, Signal, Zap } from "lucide-react";
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState, type TouchEvent as ReactTouchEvent } from "react";
 import LandingPage from "./landing-page";
 
 type Team = "A" | "B" | null;
@@ -52,7 +52,19 @@ export default function GameApp() {
   useEffect(() => { const openCreate = () => setMode("create"); const openJoin = () => setMode("join"); window.addEventListener("mystery:create-room", openCreate); window.addEventListener("mystery:join-room", openJoin); return () => { window.removeEventListener("mystery:create-room", openCreate); window.removeEventListener("mystery:join-room", openJoin); }; }, []);
   useEffect(() => { if (!socket) return; socket.on("connect", () => setConnected(true)); socket.on("disconnect", () => setConnected(false)); socket.on("room:joined", ({ clientId: id }: { clientId: string }) => { localStorage.setItem(clientKey, id); socket.auth = { clientId: id }; setClientId(id); setRoomNotice(""); }); socket.on("room:state", (next: State) => setState(next)); socket.on("room:closed", () => { setState(null); setClientId(""); localStorage.removeItem(clientKey); setRoomNotice("The room creator closed this room."); }); socket.on("game:error", ({ message }: { message: string }) => setError(message)); socket.connect(); return () => { socket.close(); }; }, [socket]);
   const me = state?.players.find((player) => player.id === clientId); const canAnswer = Boolean(state?.phase === "round" && me?.team && state.round?.buzzingTeam === me.team);
-  useEffect(() => { if (socket && canAnswer && query.trim().length > 0) socket.emit("players:search", { query }, (found: SearchResult[]) => setResults(found)); }, [socket, query, canAnswer]);
+  const updateQuery = (value: string) => { setQuery(value); if (value.trim().length === 0) setResults([]); };
+  useEffect(() => {
+    if (!socket || !canAnswer || query.trim().length === 0) return;
+    const timer = window.setTimeout(() => {
+      socket.emit("players:search", { query }, (found: SearchResult[]) => setResults(found));
+    }, 120);
+    return () => window.clearTimeout(timer);
+  }, [socket, query, canAnswer]);
+  useEffect(() => {
+    if (!error) return;
+    const timer = window.setTimeout(() => setError(""), 4000);
+    return () => window.clearTimeout(timer);
+  }, [error]);
   const start = () => { setError(""); if (!socket) return; if (mode === "create") socket.emit("room:create", { name }); else socket.emit("room:join", { code: code.toUpperCase(), name }); };
   const leaveRoom = () => {
     if (!state || !socket || leaving) return;
@@ -87,10 +99,10 @@ export default function GameApp() {
   if (!state) return <><LandingPage />{roomNotice && <p role="status" className="fixed bottom-5 left-1/2 z-30 -translate-x-1/2 border border-[#52614f] bg-[#1c211e] px-4 py-3 text-center text-sm text-[#f2f1e9]">{roomNotice}</p>}<AnimatePresence>{mode && <EntryModal mode={mode} setMode={setMode} name={name} setName={setName} code={code} setCode={setCode} error={error} start={start} connected={connected} />}</AnimatePresence></>;
   if (state.phase === "lobby") return <Lobby state={state} clientId={clientId} socket={socket} error={error} leaving={leaving} onLeave={leaveRoom} onHome={leaveRoom} />;
   if (state.phase === "match_result") return <VictoryScreen state={state} clientId={clientId} socket={socket} error={error} leaving={leaving} leaveRoom={leaveRoom} onHome={leaveRoom} />;
-  return <GameScreen state={state} me={me} socket={socket} query={query} setQuery={setQuery} results={results} canAnswer={canAnswer} error={error} onHome={leaveRoom} />;
+  return <GameScreen state={state} me={me} socket={socket} query={query} setQuery={updateQuery} results={results} canAnswer={canAnswer} connected={connected} error={error} onHome={leaveRoom} />;
 }
 
-function EntryModal({ mode, setMode, name, setName, code, setCode, error, start, connected }: { mode: "create" | "join"; setMode: (v: null) => void; name: string; setName: (v: string) => void; code: string; setCode: (v: string) => void; error: string; start: () => void; connected: boolean }) { return <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} className="fixed inset-0 z-50 grid place-items-center bg-black/75 p-5"><motion.div initial={{ y: 16 }} animate={{ y: 0 }} className="w-full max-w-md border border-[#4c5b50] bg-[#1c211e] p-6"><p className="text-xs font-bold tracking-[.2em] text-[#c6f36a]">MATCHDAY ENTRY</p><h2 className="mt-3 text-3xl font-black">{mode === "create" ? "CREATE A ROOM" : "JOIN THE ROOM"}</h2><p className={`mt-3 text-xs font-bold ${connected ? "text-[#c6f36a]" : "text-red-300"}`}>{connected ? "SERVER CONNECTED" : "CONNECTING TO SERVER..."}</p><label className="mt-7 block text-xs font-bold tracking-wider text-[#a5aba3]">YOUR DISPLAY NAME<input value={name} onChange={(event) => setName(event.target.value)} maxLength={24} className="mt-2 w-full border border-[#465249] bg-[#101211] px-4 py-3 text-base outline-none focus:border-[#c6f36a]" placeholder="e.g. CoverDrive92" /></label>{mode === "join" && <label className="mt-4 block text-xs font-bold tracking-wider text-[#a5aba3]">ROOM CODE<input value={code} onChange={(event) => setCode(event.target.value.toUpperCase().replace(/[^A-Z]/g, "").slice(0, 4))} className="mt-2 w-full border border-[#465249] bg-[#101211] px-4 py-3 font-mono text-xl tracking-[.35em] outline-none focus:border-[#c6f36a]" placeholder="ABCD" /></label>}{error && <p className="mt-4 text-sm text-red-300">{error}</p>}<div className="mt-7 flex gap-3"><button disabled={!connected} onClick={start} className="min-h-12 flex-1 bg-[#c6f36a] px-4 text-sm font-bold text-[#101211] disabled:cursor-not-allowed disabled:opacity-50">{mode === "create" ? "CREATE ROOM" : "JOIN ROOM"}</button><button onClick={() => setMode(null)} className="min-h-12 border border-[#465249] px-4 text-sm font-bold">CANCEL</button></div></motion.div></motion.div>; }
+function EntryModal({ mode, setMode, name, setName, code, setCode, error, start, connected }: { mode: "create" | "join"; setMode: (v: null) => void; name: string; setName: (v: string) => void; code: string; setCode: (v: string) => void; error: string; start: () => void; connected: boolean }) { return <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} className="fixed inset-0 z-50 grid place-items-center bg-black/75 p-5"><motion.div initial={{ y: 16 }} animate={{ y: 0 }} className="max-h-[calc(100dvh-2.5rem)] w-full max-w-md overflow-y-auto border border-[#4c5b50] bg-[#1c211e] p-6"><p className="text-xs font-bold tracking-[.2em] text-[#c6f36a]">MATCHDAY ENTRY</p><h2 className="mt-3 text-3xl font-black">{mode === "create" ? "CREATE A ROOM" : "JOIN THE ROOM"}</h2><p className={`mt-3 text-xs font-bold ${connected ? "text-[#c6f36a]" : "text-red-300"}`}>{connected ? "SERVER CONNECTED" : "CONNECTING TO SERVER..."}</p><label className="mt-7 block text-xs font-bold tracking-wider text-[#a5aba3]">YOUR DISPLAY NAME<input value={name} onChange={(event) => setName(event.target.value)} maxLength={24} className="mt-2 w-full border border-[#465249] bg-[#101211] px-4 py-3 text-base outline-none focus:border-[#c6f36a]" placeholder="e.g. CoverDrive92" /></label>{mode === "join" && <label className="mt-4 block text-xs font-bold tracking-wider text-[#a5aba3]">ROOM CODE<input value={code} onChange={(event) => setCode(event.target.value.toUpperCase().replace(/[^A-Z]/g, "").slice(0, 4))} className="mt-2 w-full border border-[#465249] bg-[#101211] px-4 py-3 font-mono text-xl tracking-[.35em] outline-none focus:border-[#c6f36a]" placeholder="ABCD" /></label>}{error && <p className="mt-4 text-sm text-red-300">{error}</p>}<div className="mt-7 flex gap-3"><button disabled={!connected} onClick={start} className="min-h-12 flex-1 bg-[#c6f36a] px-4 text-sm font-bold text-[#101211] disabled:cursor-not-allowed disabled:opacity-50">{mode === "create" ? "CREATE ROOM" : "JOIN ROOM"}</button><button onClick={() => setMode(null)} className="min-h-12 border border-[#465249] px-4 text-sm font-bold">CANCEL</button></div></motion.div></motion.div>; }
 
 function Lobby({ state, clientId, socket, error, leaving, onLeave, onHome }: { state: State; clientId: string; socket: Socket | null; error: string; leaving: boolean; onLeave: () => void; onHome: () => void }) {
   const creator = state.creatorId === clientId;
@@ -167,7 +179,7 @@ function PlayerChip({ player, creator, hostId, assign }: { player: State["player
   </div>;
 }
 
-function GameScreen({ state, me, socket, query, setQuery, results, canAnswer, error, onHome }: { state: State; me: State["players"][number] | undefined; socket: Socket | null; query: string; setQuery: (v: string) => void; results: SearchResult[]; canAnswer: boolean; error: string; onHome: () => void }) {
+function GameScreen({ state, me, socket, query, setQuery, results, canAnswer, connected, error, onHome }: { state: State; me: State["players"][number] | undefined; socket: Socket | null; query: string; setQuery: (v: string) => void; results: SearchResult[]; canAnswer: boolean; connected: boolean; error: string; onHome: () => void }) {
   const round = state.round!;
   const seconds = Math.max(0, Math.ceil(round.remainingMs / 1000));
   const answerSeconds = Math.max(0, Math.ceil(round.answerRemainingMs / 1000));
@@ -180,22 +192,23 @@ function GameScreen({ state, me, socket, query, setQuery, results, canAnswer, er
         : round.buzzingTeam
           ? `TEAM ${round.buzzingTeam} ANSWERING`
           : "ELIGIBLE TO BUZZ";
+  const myTeam = me?.team ?? null;
+  const showBuzz = state.phase === "round" && !round.buzzingTeam && myTeam !== null && !round.lockedTeams.includes(myTeam);
   return <Shell code={state.code} onHome={onHome}>
     <div className="grid grid-cols-2 gap-px bg-[#344038]"><Score name="TEAM A" score={state.scores.A} active={round.buzzingTeam === "A"} locked={round.lockedTeams.includes("A")} /><Score name="TEAM B" score={state.scores.B} active={round.buzzingTeam === "B"} locked={round.lockedTeams.includes("B")} /></div>
     <div className="mt-4 flex flex-wrap items-center justify-between gap-3 border border-[#344038] bg-[#171b18] px-4 py-3 text-xs font-bold tracking-wider">
       <span>ROUND {String(state.roundNumber).padStart(2, "0")}</span>
       <span className={round.buzzingTeam ? "text-[#c6f36a]" : "text-[#a5aba3]"}>{round.buzzingTeam ? `TEAM ${round.buzzingTeam} HAS BUZZED` : teamStatus}</span>
-      <span className="text-[#8b948b]">{teamStatus}</span>
     </div>
-    <div className="mt-8 grid gap-7 lg:grid-cols-[1fr_.7fr]">
+    <div className={`mt-6 grid gap-6 lg:mt-8 lg:grid-cols-[1fr_.7fr] lg:gap-7 ${showBuzz ? "max-lg:pb-44" : ""}`}>
       <section className="border border-[#3b473e] bg-[#1c211e]">
         <div className="flex items-center justify-between border-b border-[#344038] px-5 py-4 text-xs font-bold tracking-[.14em]"><span>MYSTERY STAT-DROP</span><span className={`font-mono text-2xl ${seconds <= 10 ? "text-red-300" : "text-[#c6f36a]"}`}>00:{String(seconds).padStart(2, "0")}</span></div>
-        {round.clue && <motion.div key={round.clueIndex} initial={{ opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }} className="p-7 sm:p-10"><p className="text-xs font-bold tracking-[.18em] text-[#c6f36a]">{round.clue.difficulty.toUpperCase()} CLUE // {round.clueIndex + 1}/4</p><p className="mt-6 text-2xl font-bold leading-snug sm:text-3xl">{round.clue.text}</p></motion.div>}
+        {round.clue && <motion.div key={round.clueIndex} initial={{ opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }} className="p-5 sm:p-8 lg:p-10"><p className="text-xs font-bold tracking-[.18em] text-[#c6f36a]">{round.clue.difficulty.toUpperCase()} CLUE // {round.clueIndex + 1}/4</p><p className="mt-5 break-words text-xl font-bold leading-snug sm:mt-6 sm:text-2xl lg:text-3xl">{round.clue.text}</p></motion.div>}
       </section>
       <aside className="border border-[#3b473e] p-5">
         <p className="text-xs font-bold tracking-[.16em] text-[#a5aba3]">YOUR TEAM</p><p className="mt-2 text-xl font-black">{me?.team ? `TEAM ${me.team}` : "SPECTATOR"}</p>
-        {state.phase === "round" && !round.buzzingTeam && me?.team && !round.lockedTeams.includes(me.team) && <button onClick={() => socket?.emit("game:buzz")} className="mt-8 grid size-40 place-items-center rounded-full border-8 border-[#c6f36a] bg-[#c6f36a] text-center font-black text-[#101211] shadow-[0_0_45px_rgba(198,243,106,.18)]">BUZZ<br />IN</button>}
-        {canAnswer && <div className="mt-6"><p className="text-sm font-bold text-[#c6f36a]">YOUR TEAM HAS THE FLOOR</p><p className="mt-2 font-mono text-xl">ANSWER WINDOW 00:{String(answerSeconds).padStart(2, "0")}</p><label className="relative mt-4 block"><Search className="absolute left-3 top-3 size-4 text-[#8b948b]" /><input value={query} onChange={(e) => setQuery(e.target.value)} className="w-full border border-[#465249] bg-[#101211] py-3 pl-10 pr-3 outline-none focus:border-[#c6f36a]" placeholder="Search canonical player name" /></label><div className="max-h-44 overflow-auto border-x border-b border-[#465249]">{results.map((p) => <button key={p.id} onClick={() => socket?.emit("answer:select", { playerId: p.id })} className={`block w-full border-b border-[#344038] px-3 py-2 text-left text-sm hover:bg-[#293129] ${p.id === round.selectedAnswerId ? "bg-[#c6f36a] text-[#101211]" : ""}`}>{p.name}<span className="ml-2 text-xs opacity-70">{p.country} · {p.role}</span></button>)}</div>{round.selectedAnswerId && <button onClick={() => socket?.emit("answer:submit")} className="mt-4 min-h-12 w-full bg-[#c6f36a] px-4 text-sm font-black text-[#101211]">SUBMIT TEAM ANSWER</button>}</div>}
+        {showBuzz && <BuzzButton connected={connected} error={error} onBuzz={() => socket?.emit("game:buzz")} />}
+        {canAnswer && <AnswerPanel socket={socket} query={query} setQuery={setQuery} results={results} selectedAnswerId={round.selectedAnswerId} answerSeconds={answerSeconds} error={error} />}
         {round.lockedTeams.includes(me?.team as "A" | "B") && <p className="mt-8 text-sm font-bold text-red-300">YOUR TEAM IS LOCKED OUT THIS ROUND.</p>}
         {error && <p className="mt-5 text-sm text-red-300">{error}</p>}
       </aside>
@@ -211,11 +224,145 @@ function GameScreen({ state, me, socket, query, setQuery, results, canAnswer, er
   </Shell>;
 }
 
+function useKeyboardInset() {
+  const [inset, setInset] = useState(0);
+  useEffect(() => {
+    const viewport = window.visualViewport;
+    if (!viewport) return;
+    const update = () => {
+      const next = Math.max(0, Math.round(window.innerHeight - viewport.height - viewport.offsetTop));
+      setInset(next > 80 ? next : 0);
+    };
+    update();
+    viewport.addEventListener("resize", update);
+    viewport.addEventListener("scroll", update);
+    return () => {
+      viewport.removeEventListener("resize", update);
+      viewport.removeEventListener("scroll", update);
+    };
+  }, []);
+  return inset;
+}
+
+function BuzzButton({ connected, error, onBuzz }: { connected: boolean; error: string; onBuzz: () => void }) {
+  const fired = useRef(false);
+  const fire = () => {
+    if (fired.current) return;
+    fired.current = true;
+    if (typeof navigator !== "undefined" && typeof navigator.vibrate === "function") navigator.vibrate(30);
+    onBuzz();
+    window.setTimeout(() => { fired.current = false; }, 900);
+  };
+  return <div className="max-lg:fixed max-lg:inset-x-0 max-lg:bottom-[max(1rem,env(safe-area-inset-bottom))] max-lg:z-40 max-lg:flex max-lg:justify-center lg:mt-8">
+    <div className="flex flex-col items-center gap-2">
+      {error && <p role="alert" className="max-w-xs text-center text-xs font-bold text-red-300 lg:hidden">{error}</p>}
+      <button
+        type="button"
+        disabled={!connected}
+        aria-label={connected ? "Buzz in for your team" : "Reconnecting to the game server"}
+        onPointerDown={(event) => { if (event.pointerType === "mouse") return; event.preventDefault(); fire(); }}
+        onClick={fire}
+        className="grid size-36 touch-manipulation select-none place-items-center rounded-full border-8 border-[#c6f36a] bg-[#c6f36a] text-center text-lg font-black leading-tight text-[#101211] shadow-[0_0_45px_rgba(198,243,106,.18)] transition-transform active:scale-95 disabled:cursor-not-allowed disabled:border-[#5a665c] disabled:bg-[#5a665c] disabled:shadow-none sm:size-40"
+      >
+        {connected ? <>BUZZ<br />IN</> : <>RECONNECTING…</>}
+      </button>
+    </div>
+  </div>;
+}
+
+function AnswerPanel({ socket, query, setQuery, results, selectedAnswerId, answerSeconds, error }: { socket: Socket | null; query: string; setQuery: (v: string) => void; results: SearchResult[]; selectedAnswerId: string | null; answerSeconds: number; error: string }) {
+  const inset = useKeyboardInset();
+  const pendingSelection = useRef<string | null>(null);
+  const submitLocked = useRef(false);
+  const touchStart = useRef<{ id: string; y: number } | null>(null);
+  const submitStartY = useRef<number | null>(null);
+  const select = (id: string) => {
+    if (pendingSelection.current === id) return;
+    pendingSelection.current = id;
+    socket?.emit("answer:select", { playerId: id });
+    window.setTimeout(() => { if (pendingSelection.current === id) pendingSelection.current = null; }, 700);
+  };
+  const submit = () => {
+    if (submitLocked.current || !selectedAnswerId) return;
+    submitLocked.current = true;
+    socket?.emit("answer:submit");
+    window.setTimeout(() => { submitLocked.current = false; }, 1200);
+  };
+  const startTouch = (id: string, event: ReactTouchEvent<HTMLButtonElement>) => {
+    touchStart.current = { id, y: event.touches[0]?.clientY ?? 0 };
+  };
+  const endTouch = (id: string, event: ReactTouchEvent<HTMLButtonElement>) => {
+    const press = touchStart.current;
+    touchStart.current = null;
+    if (!press || press.id !== id) return;
+    const endY = event.changedTouches[0]?.clientY ?? press.y;
+    if (Math.abs(endY - press.y) > 12) return;
+    select(id);
+  };
+  return <div
+    style={{ bottom: inset ? `${inset}px` : undefined, maxHeight: inset ? `calc(100dvh - ${inset}px - 8px)` : undefined }}
+    className="max-lg:fixed max-lg:inset-x-0 max-lg:z-40 max-lg:overflow-y-auto max-lg:border-t max-lg:border-[#3b473e] max-lg:bg-[#171b18] max-lg:p-4 max-lg:pb-[max(1rem,env(safe-area-inset-bottom))] max-lg:shadow-[0_-24px_60px_rgba(0,0,0,.5)] lg:mt-6"
+  >
+    <div className="flex items-center justify-between gap-3">
+      <p className="text-sm font-bold text-[#c6f36a]">YOUR TEAM HAS THE FLOOR</p>
+      <p className="font-mono text-lg">00:{String(answerSeconds).padStart(2, "0")}</p>
+    </div>
+    <label className="relative mt-3 block">
+      <Search className="absolute left-3 top-3.5 size-4 text-[#8b948b]" />
+      <input
+        value={query}
+        onChange={(event) => setQuery(event.target.value)}
+        inputMode="search"
+        autoComplete="off"
+        autoCorrect="off"
+        autoCapitalize="none"
+        spellCheck={false}
+        enterKeyHint="search"
+        className="w-full border border-[#465249] bg-[#101211] py-3 pl-10 pr-3 text-base outline-none focus:border-[#c6f36a]"
+        placeholder="Search canonical player name"
+      />
+    </label>
+    <div className="mt-2 max-h-[32dvh] overflow-auto overscroll-contain border border-[#465249] lg:max-h-44">
+      {results.map((p) => <button
+        key={p.id}
+        type="button"
+        aria-pressed={p.id === selectedAnswerId}
+        onTouchStart={(event) => startTouch(p.id, event)}
+        onTouchEnd={(event) => endTouch(p.id, event)}
+        onClick={() => select(p.id)}
+        className={`flex w-full touch-manipulation items-center justify-between gap-3 border-b border-[#344038] px-3 py-3 text-left text-sm last:border-b-0 hover:bg-[#293129] ${p.id === selectedAnswerId ? "bg-[#c6f36a] text-[#101211]" : ""}`}
+      >
+        <span className="font-bold">{p.name}</span>
+        <span className="shrink-0 text-xs opacity-70">{p.country} · {p.role}</span>
+      </button>)}
+      {query.trim().length > 0 && results.length === 0 && <p className="px-3 py-3 text-sm text-[#758078]">No matching players.</p>}
+      {query.trim().length === 0 && <p className="px-3 py-3 text-sm text-[#758078]">Start typing to find the player.</p>}
+    </div>
+    {error && <p role="alert" className="mt-2 text-sm text-red-300">{error}</p>}
+    <button
+      type="button"
+      disabled={!selectedAnswerId}
+      onTouchStart={(event) => { submitStartY.current = event.touches[0]?.clientY ?? null; }}
+      onTouchEnd={(event) => {
+        const startY = submitStartY.current;
+        submitStartY.current = null;
+        if (startY !== null && Math.abs((event.changedTouches[0]?.clientY ?? startY) - startY) > 12) return;
+        event.preventDefault();
+        submit();
+      }}
+      onClick={submit}
+      className="mt-3 min-h-12 w-full touch-manipulation bg-[#c6f36a] px-4 text-sm font-black text-[#101211] disabled:cursor-not-allowed disabled:opacity-40"
+    >
+      {selectedAnswerId ? "SUBMIT TEAM ANSWER" : "SELECT A PLAYER TO SUBMIT"}
+    </button>
+  </div>;
+}
+
 function VictoryScreen({ state, clientId, socket, error, leaving, leaveRoom, onHome }: { state: State; clientId: string; socket: Socket | null; error: string; leaving: boolean; leaveRoom: () => void; onHome: () => void }) {
   const winner = state.matchWinner;
   if (!winner) return null;
   const host = state.creatorId === clientId;
-  return <main className="relative flex min-h-screen items-center overflow-hidden bg-[#101211] px-5 py-8 text-[#f2f1e9] sm:px-8">
+  return <main className="relative flex min-h-dvh items-start overflow-x-hidden bg-[#101211] px-5 py-8 text-[#f2f1e9] sm:items-center sm:px-8">
     <div className="pointer-events-none absolute -top-32 left-1/2 size-[36rem] -translate-x-1/2 rounded-full bg-[#c6f36a]/[.07] blur-3xl" />
     <motion.section initial={{ opacity: 0, y: 18, scale: .98 }} animate={{ opacity: 1, y: 0, scale: 1 }} className="relative mx-auto w-full max-w-4xl border border-[#59684c] bg-[#171b18] p-6 shadow-2xl shadow-black/40 sm:p-10">
       <div className="flex flex-wrap items-center justify-between gap-4 border-b border-[#344038] pb-5">
@@ -247,6 +394,6 @@ function VictoryScreen({ state, clientId, socket, error, leaving, leaveRoom, onH
   </main>;
 }
 
-function Score({ name, score, active, locked }: { name: string; score: number; active: boolean; locked: boolean }) { return <div className={`bg-[#1c211e] p-5 ${active ? "ring-1 ring-[#c6f36a]" : ""}`}><p className="text-xs font-bold tracking-[.15em] text-[#a5aba3]">{name}{locked ? " · LOCKED" : ""}</p><p className="mt-2 font-mono text-4xl font-black text-[#f2f1e9]">{score}</p></div>; }
+function Score({ name, score, active, locked }: { name: string; score: number; active: boolean; locked: boolean }) { return <div className={`min-w-0 bg-[#1c211e] p-4 sm:p-5 ${active ? "ring-1 ring-[#c6f36a]" : ""}`}><p className="truncate text-xs font-bold tracking-[.15em] text-[#a5aba3]">{name}{locked ? " · LOCKED" : ""}</p><p className="mt-2 font-mono text-3xl font-black text-[#f2f1e9] sm:text-4xl">{score}</p></div>; }
 function Code({ code }: { code: string }) { const [copied, setCopied] = useState(false); return <button aria-label={copied ? "Room code copied" : "Copy room code"} onClick={() => { navigator.clipboard.writeText(code); setCopied(true); window.setTimeout(() => setCopied(false), 1400); }} className="flex items-center gap-3 border border-[#465249] px-4 py-3 font-mono text-xl tracking-[.22em] text-[#c6f36a]">{code}{copied ? <Check className="size-4" /> : <Copy className="size-4" />}</button>; }
-function Shell({ code, children, onHome }: { code: string; children: React.ReactNode; onHome: () => void }) { return <main className="min-h-screen bg-[#101211] px-5 py-6 text-[#f2f1e9] sm:px-8"><div className="mx-auto max-w-6xl"><div className="mb-9 flex items-center justify-between"><Link href="/" onClick={(event) => { if (event.button === 0 && !event.metaKey && !event.ctrlKey && !event.shiftKey && !event.altKey) { event.preventDefault(); onHome(); } }} className="flex items-center gap-2 text-xs font-bold tracking-[.18em] text-[#c6f36a]"><Signal className="size-4" />MYSTERY STAT-DROP</Link><span className="font-mono text-sm text-[#a5aba3]">ROOM {code}</span></div>{children}</div></main>; }
+function Shell({ code, children, onHome }: { code: string; children: React.ReactNode; onHome: () => void }) { return <main className="min-h-dvh bg-[#101211] px-5 py-6 text-[#f2f1e9] sm:px-8"><div className="mx-auto max-w-6xl"><div className="mb-6 flex items-center justify-between gap-3 sm:mb-9"><Link href="/" onClick={(event) => { if (event.button === 0 && !event.metaKey && !event.ctrlKey && !event.shiftKey && !event.altKey) { event.preventDefault(); onHome(); } }} className="flex items-center gap-2 text-xs font-bold tracking-[.18em] text-[#c6f36a]"><Signal className="size-4" />MYSTERY STAT-DROP</Link><span className="font-mono text-sm text-[#a5aba3]">ROOM {code}</span></div>{children}</div></main>; }
