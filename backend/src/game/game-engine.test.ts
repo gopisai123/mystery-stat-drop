@@ -111,6 +111,23 @@ test("valid buzz pauses countdown and another team cannot win a second buzz", ()
   stopRound(room);
 });
 
+test("selected answer is shared with the answering team only and the first submission wins", () => {
+  const room = makeRoom();
+  room.players.set("p3", { id: "p3", socketId: "s3", name: "Three", team: "A", connected: true });
+  const round = start(room);
+  const wrong = [...playersById.values()].find((player) => player.id !== round.player.id)!;
+  assert.equal(buzz(room, "p1", () => undefined, () => undefined), null);
+  assert.equal(chooseAnswer(room, "p1", wrong.id, () => undefined), null);
+  assert.equal(safeState(room, "p1").round?.selectedAnswer?.id, wrong.id);
+  assert.equal(safeState(room, "p3").round?.selectedAnswer?.name, wrong.name);
+  assert.equal(safeState(room, "p2").round?.selectedAnswer, null);
+  const first = submitAnswer(room, "p1", () => undefined);
+  const second = submitAnswer(room, "p3", () => undefined);
+  assert.equal(first.correct, false);
+  assert.ok("error" in second);
+  stopRound(room);
+});
+
 test("wrong answer locks its team and resumes the same remaining countdown", () => {
   const room = makeRoom();
   const round = start(room);

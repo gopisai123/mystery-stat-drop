@@ -203,6 +203,7 @@ export function safeState(room: Room, viewerId: string) {
   const viewer = room.players.get(viewerId);
   const round = room.round;
   const canSeeSelection = Boolean(viewer?.team && round?.buzzingTeam === viewer.team);
+  const selectedAnswer = canSeeSelection && round?.selectedAnswerId ? playersById.get(round.selectedAnswerId) : undefined;
   return {
     code: room.code,
     creatorId: room.creatorId,
@@ -222,6 +223,7 @@ export function safeState(room: Room, viewerId: string) {
       buzzingTeam: round.buzzingTeam,
       lockedTeams: [...round.lockedTeams],
       selectedAnswerId: canSeeSelection ? round.selectedAnswerId : null,
+      selectedAnswer: selectedAnswer ? { id: selectedAnswer.id, name: selectedAnswer.name } : null,
       result: room.phase === "round_result" || room.phase === "match_result" ? round.result : undefined,
     } : null,
   };

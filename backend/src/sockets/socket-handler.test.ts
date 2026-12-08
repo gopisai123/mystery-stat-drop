@@ -3,7 +3,9 @@ import { createServer, type Server as HttpServer } from "node:http";
 import test from "node:test";
 import { Server } from "socket.io";
 import { io as createClient, type Socket } from "socket.io-client";
+import { stopRound } from "../game/game-engine.js";
 import { getRoom } from "../rooms/room-manager.js";
+import type { Room } from "../types/game.js";
 import { registerSockets } from "./socket-handler.js";
 
 function waitForState(socket: Socket, matches: (state: any) => boolean = () => true): Promise<any> {
@@ -34,7 +36,12 @@ test("room management synchronizes, enforces host controls, leaves, closes, and 
   assert.ok(address && typeof address !== "string");
   const url = `http://127.0.0.1:${address.port}`;
   const sockets: Socket[] = [];
+  let activeRoom: Room | null = null;
   t.after(async () => {
+    if (activeRoom) {
+      stopRound(activeRoom);
+      if (activeRoom.resultTimer) clearTimeout(activeRoom.resultTimer);
+    }
     for (const socket of sockets) socket.close();
     await new Promise<void>((resolve) => io.close(() => resolve()));
   });
@@ -90,12 +97,26 @@ test("room management synchronizes, enforces host controls, leaves, closes, and 
   assert.equal((await buzzed).round.buzzingTeam, "A");
 
   const room = getRoom(created.code);
+  activeRoom = room ?? null;
   assert.ok(room?.round);
   room.scores.A = 110;
   const rightAnswer = room.round.player.id;
-  const selected = [waitForState(creator), waitForState(teammate), waitForState(thirdPlayer)];
+  const teammateStates: any[] = [];
+  const recordTeammate = (state: any) => teammateStates.push(state);
+  teammate.on("room:state", recordTeammate);
+  const selected = [
+    waitForState(creator, (state) => state.round?.selectedAnswerId === rightAnswer),
+    waitForState(thirdPlayer, (state) => state.round?.selectedAnswerId === rightAnswer),
+  ];
   creator.emit("answer:select", { playerId: rightAnswer });
-  await Promise.all(selected);
+  const [creatorSelected, thirdSelected] = await Promise.all(selected);
+  await new Promise((resolve) => setTimeout(resolve, 50));
+  teammate.off("room:state", recordTeammate);
+  assert.equal(creatorSelected.round.selectedAnswerId, rightAnswer);
+  assert.equal(thirdSelected.round.selectedAnswerId, rightAnswer);
+  assert.equal(thirdSelected.round.selectedAnswer.name, room.round.player.name);
+  assert.ok(teammateStates.length > 0);
+  assert.ok(teammateStates.every((state) => state.round?.selectedAnswerId === null && state.round?.selectedAnswer === null));
 
   const isVictory = (state: any) => state.phase === "match_result" && state.matchStatus === "completed" && state.matchWinner === "A";
   const victoryStates = [waitForState(creator, isVictory), waitForState(teammate, isVictory), waitForState(thirdPlayer, isVictory)];
