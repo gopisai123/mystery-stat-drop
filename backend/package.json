@@ -8,7 +8,11 @@
     "build": "tsc -p tsconfig.json",
     "start": "node dist/server.js",
     "typecheck": "tsc --noEmit",
-    "test": "tsx --test src/**/*.test.ts"
+    "test": "tsx --test src/**/*.test.ts",
+    "cf:dev": "wrangler dev",
+    "cf:typecheck": "tsc -p worker/tsconfig.json",
+    "cf:dry-run": "wrangler deploy --dry-run",
+    "cf:deploy": "wrangler deploy"
   },
   "dependencies": {
     "cors": "^2.8.5",
@@ -16,12 +20,14 @@
     "socket.io": "^4.8.4"
   },
   "devDependencies": {
+    "@cloudflare/workers-types": "^5.20261207.1",
     "@types/cors": "^2.8.17",
     "@types/express": "^5.0.1",
     "@types/node": "^22.15.3",
     "socket.io-client": "^4.8.4",
     "tsx": "^4.19.3",
-    "typescript": "^5.8.3"
+    "typescript": "^5.8.3",
+    "wrangler": "^4.172.1"
   },
   "packageManager": "pnpm@10.13.1"
 }

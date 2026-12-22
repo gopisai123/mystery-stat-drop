@@ -8,9 +8,12 @@ Mystery Stat-Drop lets friends join a four-letter room, split into two teams, an
 
 ## Technology stack
 
-- Frontend: Next.js 16, React 19, TypeScript, Tailwind CSS 4, Motion, Socket.IO Client
-- Backend: Node.js, Express 5, TypeScript, Socket.IO
-- State: in-memory room state on the backend
+- Frontend: Next.js 16, React 19, TypeScript, Tailwind CSS 4, Motion
+- Frontend hosting: Cloudflare Workers via vinext (Vite)
+- Backend hosting: Cloudflare Workers with a Durable Object holding the authoritative room state
+- Transport: native WebSockets (a small Socket.IO-shaped adapter keeps the existing handlers unchanged)
+- Legacy Node server: Express 5 + Socket.IO, kept in `backend/src` for local reference and tests
+- State: in-memory room state inside one Durable Object instance (same single-process model as before)
 
 ## Project structure
 
@@ -28,13 +31,15 @@ Mystery Stat-Drop lets friends join a four-letter room, split into two teams, an
 
 ## Run locally
 
-Use two terminals from the repository root:
+Use two terminals from the repository root. The Cloudflare Workers backend:
 
 ```powershell
 cd backend
 pnpm install
-pnpm dev
+pnpm cf:dev
 ```
+
+The frontend:
 
 ```powershell
 cd frontend
@@ -44,9 +49,22 @@ pnpm dev
 
 Open `http://localhost:3000`.
 
-The backend runs on `http://localhost:4000`; during development the frontend defaults to that URL. To use another backend URL, set `NEXT_PUBLIC_GAME_SERVER_URL` before building/running the frontend. In production, set this to the absolute public backend origin; it is embedded in the frontend build, so redeploy after changing it. The frontend connects using the `/socket.io/` path and starts with polling before upgrading to WebSocket. To use another frontend origin, set `FRONTEND_ORIGIN` before running the backend.
+The Cloudflare backend runs on `http://localhost:4000` in local dev (configured in `backend/wrangler.jsonc`), which is the frontend's development default. To use another backend URL, set `NEXT_PUBLIC_GAME_SERVER_URL` before building/running the frontend. In production, set this to the absolute public backend origin; it is embedded in the frontend build, so redeploy after changing it. The frontend connects to `<backend origin>/ws`. To use another frontend origin, set `FRONTEND_ORIGIN` before running the backend.
 
-`players.json` remains at the repository root and is read only by the backend. Do not expose it through the frontend or a public static route.
+The Vite-based Cloudflare frontend can also be run directly:
+
+```powershell
+cd frontend
+pnpm dev:vinext   # Vite dev server on http://localhost:3001
+pnpm build:vinext # production Workers build
+pnpm start:vinext # preview the built Worker locally
+```
+
+`vinext` loads `cloudflare.config.ts`, which needs Node.js 22.18 or newer. On Node 22.17 set `NODE_OPTIONS=--experimental-strip-types`.
+
+The original Node/Express/Socket.IO server still runs with `pnpm dev` in `backend`, but the frontend now speaks the Cloudflare WebSocket protocol, so the two are not interchangeable.
+
+`players.json` remains at the repository root and is bundled read-only into the backend Worker. Do not expose it through the frontend or a public static route.
 
 ## How to play
 
@@ -63,8 +81,8 @@ The backend runs on `http://localhost:4000`; during development the frontend def
 ## Validate
 
 ```powershell
-cd frontend; pnpm lint; pnpm build
-cd ..\backend; pnpm typecheck; pnpm build
+cd frontend; pnpm lint; pnpm build; pnpm build:vinext
+cd ..\backend; pnpm typecheck; pnpm build; pnpm cf:typecheck
 ```
 
 ## Test
@@ -78,12 +96,36 @@ pnpm test
 
 ## Environment variables
 
-- `PORT` - backend HTTP and Socket.IO port (default: `4000`)
-- `FRONTEND_ORIGIN` - comma-separated allowed frontend origins (default: `http://localhost:3000`); set this to the exact deployed frontend origin on the backend host
-- `NEXT_PUBLIC_GAME_SERVER_URL` - absolute frontend Socket.IO server origin (development fallback: `http://localhost:4000`; required for production)
+- `PORT` - legacy Node backend HTTP and Socket.IO port (default: `4000`)
+- `FRONTEND_ORIGIN` - comma-separated allowed frontend origins. Production value lives in `backend/wrangler.jsonc`; local development overrides it in `backend/.dev.vars` (gitignored).
+- `NEXT_PUBLIC_GAME_SERVER_URL` - absolute frontend backend origin (development fallback: `http://localhost:4000`; production value in `frontend/.env.production`). The client appends `/ws`.
+- `CLOUDFLARE_API_TOKEN` / `CLOUDFLARE_ACCOUNT_ID` - only needed to deploy to Cloudflare.
 
-## Deployment readiness
+## Deploy to Cloudflare
 
-Before deploying, use a continuously running Node.js host for the backend; in-memory rooms require process persistence and a persistent Socket.IO connection. Suitable choices include an Azure App Service Web App, Azure Container Apps, Render, Railway, or a VM/container. Serverless-only functions are not suitable by themselves.
+Both pieces run on Cloudflare Workers. The backend is a Worker with one Durable Object instance (`GameRoom`) that owns every room, exactly like the old single Node process. The frontend is the existing Next.js app deployed with vinext.
 
-Deploy Next.js as the static/dynamic frontend on Vercel or an equivalent Node.js-compatible host. Set `NEXT_PUBLIC_GAME_SERVER_URL` to the public backend URL and `FRONTEND_ORIGIN` to the exact frontend origin.
+| Piece | Worker name | URL |
+| --- | --- | --- |
+| Backend | `mystery-stat-drop-api` | https://mystery-stat-drop-api.circverse.workers.dev |
+| Frontend | `play` | https://play.circverse.workers.dev |
+
+Backend (applies the `FRONTEND_ORIGIN` allowlist from `backend/wrangler.jsonc`):
+
+```powershell
+cd backend
+pnpm cf:deploy
+```
+
+Frontend (`NEXT_PUBLIC_GAME_SERVER_URL` is inlined at build time from `frontend/.env.production`):
+
+```powershell
+cd frontend
+pnpm deploy:vinext
+```
+
+The Durable Object keeps rooms in memory, like the previous Node process, so a Worker/DO restart clears active rooms. Players reconnect to their room and player identity while the room still exists.
+
+### Deployment readiness
+
+Cloudflare Workers is the production target for both frontend and backend. The Durable Object preserves the single-process, in-memory room model and the authoritative timers. Keep the previous Vercel/Render deployments available until the Cloudflare deployment has been verified end to end.

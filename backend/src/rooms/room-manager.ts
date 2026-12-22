@@ -1,11 +1,10 @@
-import { randomBytes } from "node:crypto";
 import type { Room, RoomPlayer } from "../types/game.js";
 
 const rooms = new Map<string, Room>();
 const alphabet = "ABCDEFGHJKLMNPQRSTUVWXYZ";
 
 function code() {
-  return Array.from(randomBytes(4), (byte) => alphabet[byte % alphabet.length]).join("");
+  return Array.from(crypto.getRandomValues(new Uint8Array(4)), (byte) => alphabet[byte % alphabet.length]).join("");
 }
 
 export function createRoom(playerId: string, socketId: string, name: string) {

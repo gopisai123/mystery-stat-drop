@@ -8,11 +8,16 @@
 /frontend/.next/
 /frontend/out/
 /frontend/build/
+/frontend/.open-next/
+/backend/.wrangler/
+/frontend/.wrangler/
 /coverage/
 
 # Local environment and logs
 .env*
 !.env.example
+!frontend/.env.production
+.dev.vars
 *.log
 npm-debug.log*
 pnpm-debug.log*

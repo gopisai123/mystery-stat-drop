@@ -27,8 +27,8 @@ export interface RoundState {
   clueIndex: number;
   remainingMs: number;
   lastResumedAt: number | null;
-  ticker: NodeJS.Timeout | null;
-  answerTimer: NodeJS.Timeout | null;
+  ticker: ReturnType<typeof setInterval> | null;
+  answerTimer: ReturnType<typeof setTimeout> | null;
   answerDeadline: number | null;
   buzzingTeam: Exclude<TeamId, null> | null;
   selectedAnswerId: string | null;
@@ -59,7 +59,7 @@ export interface Room {
   roundNumber: number;
   seenPlayerIds: Set<string>;
   round: RoundState | null;
-  resultTimer: NodeJS.Timeout | null;
+  resultTimer: ReturnType<typeof setTimeout> | null;
   resultEndsAt: number | null;
 }
 

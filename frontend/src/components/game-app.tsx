@@ -1,6 +1,6 @@
 "use client";
 
-import { io, type Socket } from "socket.io-client";
+import { GameSocket } from "@/lib/game-socket";
 import { AnimatePresence, motion } from "motion/react";
 import Link from "next/link";
 import { Check, ChevronDown, ChevronUp, Copy, Search, Signal, Volume2, VolumeX, Zap } from "lucide-react";
@@ -43,19 +43,13 @@ function formatClock(ms: number) {
 
 function getClientId() { const value = localStorage.getItem(clientKey); if (value) return value; return ""; }
 
-function createGameSocket(): Socket | null {
+function createGameSocket(): GameSocket | null {
   if (typeof window === "undefined") return null;
   if (!serverUrl) {
     console.error("NEXT_PUBLIC_GAME_SERVER_URL must be an absolute HTTP(S) URL in production.");
     return null;
   }
-  return io(serverUrl, {
-    autoConnect: false,
-    path: "/socket.io/",
-    transports: ["polling", "websocket"],
-    upgrade: true,
-    auth: { clientId: getClientId() },
-  });
+  return new GameSocket(serverUrl, { auth: { clientId: getClientId() } });
 }
 
 function useBuzzerSound(state: State | null) {
@@ -117,7 +111,7 @@ function useBuzzerSound(state: State | null) {
 }
 
 export default function GameApp() {
-  const [socket] = useState<Socket | null>(createGameSocket); const [state, setState] = useState<State | null>(null); const [clientId, setClientId] = useState(""); const [mode, setMode] = useState<"create" | "join" | null>(null); const [name, setName] = useState(""); const [code, setCode] = useState(""); const [error, setError] = useState(""); const [query, setQuery] = useState(""); const [results, setResults] = useState<SearchResult[]>([]);
+  const [socket] = useState<GameSocket | null>(createGameSocket); const [state, setState] = useState<State | null>(null); const [clientId, setClientId] = useState(""); const [mode, setMode] = useState<"create" | "join" | null>(null); const [name, setName] = useState(""); const [code, setCode] = useState(""); const [error, setError] = useState(""); const [query, setQuery] = useState(""); const [results, setResults] = useState<SearchResult[]>([]);
   const [connected, setConnected] = useState(false);
   const [leaving, setLeaving] = useState(false);
   const [roomNotice, setRoomNotice] = useState("");
@@ -177,7 +171,7 @@ export default function GameApp() {
 
 function EntryModal({ mode, setMode, name, setName, code, setCode, error, start, connected }: { mode: "create" | "join"; setMode: (v: null) => void; name: string; setName: (v: string) => void; code: string; setCode: (v: string) => void; error: string; start: () => void; connected: boolean }) { return <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} className="fixed inset-0 z-50 grid place-items-center bg-black/75 p-5"><motion.div initial={{ y: 16 }} animate={{ y: 0 }} className="max-h-[calc(100dvh-2.5rem)] w-full max-w-md overflow-y-auto border border-[#4c5b50] bg-[#1c211e] p-6"><p className="text-xs font-bold tracking-[.2em] text-[#c6f36a]">MATCHDAY ENTRY</p><h2 className="mt-3 text-3xl font-black">{mode === "create" ? "CREATE A ROOM" : "JOIN THE ROOM"}</h2><p className={`mt-3 text-xs font-bold ${connected ? "text-[#c6f36a]" : "text-red-300"}`}>{connected ? "SERVER CONNECTED" : "CONNECTING TO SERVER..."}</p><label className="mt-7 block text-xs font-bold tracking-wider text-[#a5aba3]">YOUR DISPLAY NAME<input value={name} onChange={(event) => setName(event.target.value)} maxLength={24} className="mt-2 w-full border border-[#465249] bg-[#101211] px-4 py-3 text-base outline-none focus:border-[#c6f36a]" placeholder="e.g. CoverDrive92" /></label>{mode === "join" && <label className="mt-4 block text-xs font-bold tracking-wider text-[#a5aba3]">ROOM CODE<input value={code} onChange={(event) => setCode(event.target.value.toUpperCase().replace(/[^A-Z]/g, "").slice(0, 4))} className="mt-2 w-full border border-[#465249] bg-[#101211] px-4 py-3 font-mono text-xl tracking-[.35em] outline-none focus:border-[#c6f36a]" placeholder="ABCD" /></label>}{error && <p className="mt-4 text-sm text-red-300">{error}</p>}<div className="mt-7 flex gap-3"><button disabled={!connected} onClick={start} className="min-h-12 flex-1 bg-[#c6f36a] px-4 text-sm font-bold text-[#101211] disabled:cursor-not-allowed disabled:opacity-50">{mode === "create" ? "CREATE ROOM" : "JOIN ROOM"}</button><button onClick={() => setMode(null)} className="min-h-12 border border-[#465249] px-4 text-sm font-bold">CANCEL</button></div></motion.div></motion.div>; }
 
-function Lobby({ state, clientId, socket, error, leaving, onLeave, onHome, soundOn, onToggleSound }: { state: State; clientId: string; socket: Socket | null; error: string; leaving: boolean; onLeave: () => void; onHome: () => void; soundOn: boolean; onToggleSound: () => void }) {
+function Lobby({ state, clientId, socket, error, leaving, onLeave, onHome, soundOn, onToggleSound }: { state: State; clientId: string; socket: GameSocket | null; error: string; leaving: boolean; onLeave: () => void; onHome: () => void; soundOn: boolean; onToggleSound: () => void }) {
   const creator = state.creatorId === clientId;
   const teamA = state.players.filter((player) => player.team === "A");
   const teamB = state.players.filter((player) => player.team === "B");
@@ -252,7 +246,7 @@ function PlayerChip({ player, creator, hostId, assign }: { player: State["player
   </div>;
 }
 
-function GameScreen({ state, me, socket, query, setQuery, results, canAnswer, connected, error, onHome, soundOn, onToggleSound }: { state: State; me: State["players"][number] | undefined; socket: Socket | null; query: string; setQuery: (v: string) => void; results: SearchResult[]; canAnswer: boolean; connected: boolean; error: string; onHome: () => void; soundOn: boolean; onToggleSound: () => void }) {
+function GameScreen({ state, me, socket, query, setQuery, results, canAnswer, connected, error, onHome, soundOn, onToggleSound }: { state: State; me: State["players"][number] | undefined; socket: GameSocket | null; query: string; setQuery: (v: string) => void; results: SearchResult[]; canAnswer: boolean; connected: boolean; error: string; onHome: () => void; soundOn: boolean; onToggleSound: () => void }) {
   const round = state.round!;
   const answerSeconds = Math.max(0, Math.ceil(round.answerRemainingMs / 1000));
   const clueLeftMs = clueRemainingMs(round);
@@ -357,7 +351,7 @@ function BuzzButton({ connected, error, onBuzz }: { connected: boolean; error: s
   </div>;
 }
 
-function AnswerPanel({ socket, round, clueLeftMs, query, setQuery, results, selectedAnswerId, selectedAnswer, answerSeconds, error }: { socket: Socket | null; round: NonNullable<State["round"]>; clueLeftMs: number; query: string; setQuery: (v: string) => void; results: SearchResult[]; selectedAnswerId: string | null; selectedAnswer?: { id: string; name: string } | null; answerSeconds: number; error: string }) {
+function AnswerPanel({ socket, round, clueLeftMs, query, setQuery, results, selectedAnswerId, selectedAnswer, answerSeconds, error }: { socket: GameSocket | null; round: NonNullable<State["round"]>; clueLeftMs: number; query: string; setQuery: (v: string) => void; results: SearchResult[]; selectedAnswerId: string | null; selectedAnswer?: { id: string; name: string } | null; answerSeconds: number; error: string }) {
   const inset = useKeyboardInset();
   const [clueOpen, setClueOpen] = useState(true);
   const [submitting, setSubmitting] = useState(false);
@@ -478,7 +472,7 @@ function AnswerPanel({ socket, round, clueLeftMs, query, setQuery, results, sele
   </div>;
 }
 
-function VictoryScreen({ state, clientId, socket, error, leaving, leaveRoom, onHome, soundOn, onToggleSound }: { state: State; clientId: string; socket: Socket | null; error: string; leaving: boolean; leaveRoom: () => void; onHome: () => void; soundOn: boolean; onToggleSound: () => void }) {
+function VictoryScreen({ state, clientId, socket, error, leaving, leaveRoom, onHome, soundOn, onToggleSound }: { state: State; clientId: string; socket: GameSocket | null; error: string; leaving: boolean; leaveRoom: () => void; onHome: () => void; soundOn: boolean; onToggleSound: () => void }) {
   const winner = state.matchWinner;
   if (!winner) return null;
   const host = state.creatorId === clientId;

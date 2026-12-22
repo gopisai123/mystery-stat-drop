@@ -1,9 +1,7 @@
-import { readFileSync } from "node:fs";
-import { resolve } from "node:path";
+import playerData from "../../../players.json" with { type: "json" };
 import type { PlayerRecord } from "../types/game.js";
 
-const playersPath = resolve(process.cwd(), "..", "players.json");
-const parsed: unknown = JSON.parse(readFileSync(playersPath, "utf8"));
+const parsed: unknown = playerData;
 
 if (!Array.isArray(parsed)) throw new Error("players.json must contain an array.");
 
