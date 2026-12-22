@@ -15,7 +15,7 @@ type State = { code: string; creatorId: string; phase: "lobby" | "round" | "roun
 type SearchResult = Result;
 
 const configuredServerUrl = process.env.NEXT_PUBLIC_GAME_SERVER_URL?.trim();
-const candidateServerUrl = configuredServerUrl || (process.env.NODE_ENV === "development" ? "http://localhost:4000" : "");
+const candidateServerUrl = configuredServerUrl || (process.env.NODE_ENV === "development" ? "http://127.0.0.1:4000" : "");
 const serverUrl = (() => {
   if (!candidateServerUrl) return "";
   try {
@@ -355,7 +355,6 @@ function AnswerPanel({ socket, round, clueLeftMs, query, setQuery, results, sele
   const inset = useKeyboardInset();
   const [clueOpen, setClueOpen] = useState(true);
   const [submitting, setSubmitting] = useState(false);
-  const submitButton = useRef<HTMLButtonElement | null>(null);
   const selectedRow = useRef<HTMLButtonElement | null>(null);
   const pendingSelection = useRef<string | null>(null);
   const submitLocked = useRef(false);
@@ -379,7 +378,6 @@ function AnswerPanel({ socket, round, clueLeftMs, query, setQuery, results, sele
   useEffect(() => {
     if (!selectedAnswerId) return;
     selectedRow.current?.scrollIntoView({ block: "nearest" });
-    submitButton.current?.scrollIntoView({ block: "nearest" });
   }, [selectedAnswerId]);
   const startTouch = (id: string, event: ReactTouchEvent<HTMLButtonElement>) => {
     touchStart.current = { id, y: event.touches[0]?.clientY ?? 0 };
@@ -430,7 +428,7 @@ function AnswerPanel({ socket, round, clueLeftMs, query, setQuery, results, sele
           placeholder="Search canonical player name"
         />
       </label>
-      <div className="mt-2 max-h-[30dvh] overflow-auto overscroll-contain border border-[#465249] lg:max-h-44">
+      {(results.length > 0 || query.trim().length > 0) && <div className="mt-2 max-h-[30dvh] overflow-auto overscroll-contain border border-[#465249] lg:max-h-44">
         {results.map((p) => <button
           key={p.id}
           ref={p.id === selectedAnswerId ? selectedRow : undefined}
@@ -445,13 +443,11 @@ function AnswerPanel({ socket, round, clueLeftMs, query, setQuery, results, sele
           <span className="shrink-0 text-xs opacity-70">{p.country} · {p.role}</span>
         </button>)}
         {query.trim().length > 0 && results.length === 0 && <p className="px-3 py-3 text-sm text-[#758078]">No matching players.</p>}
-        {query.trim().length === 0 && <p className="px-3 py-3 text-sm text-[#758078]">Start typing to find the player.</p>}
-      </div>
+      </div>}
       {selectedName && <p className="mt-2 truncate text-xs font-bold tracking-wider text-[#c6f36a]">SELECTED: {selectedName}</p>}
       {error && <p role="alert" className="mt-2 text-sm text-red-300">{error}</p>}
-      <div className="sticky bottom-0 -mx-4 mt-2 border-t border-[#344038] bg-[#171b18] px-4 pb-1 pt-2 lg:static lg:mx-0 lg:border-0 lg:bg-transparent lg:px-0">
+      <div className={`sticky bottom-0 -mx-4 mt-2 border-t border-[#344038] bg-[#171b18] px-4 pb-1 pt-2 lg:static lg:mx-0 lg:block lg:border-0 lg:bg-transparent lg:px-0 ${selectedAnswerId || submitting ? "" : "hidden"}`}>
         <button
-          ref={submitButton}
           type="submit"
           disabled={!selectedAnswerId || submitting}
           onTouchStart={(event) => { submitStartY.current = event.touches[0]?.clientY ?? null; }}

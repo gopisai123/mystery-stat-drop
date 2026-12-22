@@ -49,7 +49,7 @@ pnpm dev
 
 Open `http://localhost:3000`.
 
-The Cloudflare backend runs on `http://localhost:4000` in local dev (configured in `backend/wrangler.jsonc`), which is the frontend's development default. To use another backend URL, set `NEXT_PUBLIC_GAME_SERVER_URL` before building/running the frontend. In production, set this to the absolute public backend origin; it is embedded in the frontend build, so redeploy after changing it. The frontend connects to `<backend origin>/ws`. To use another frontend origin, set `FRONTEND_ORIGIN` before running the backend.
+The Cloudflare backend runs on `http://127.0.0.1:4000` in local dev (configured in `backend/wrangler.jsonc`), which is the frontend's development default. `127.0.0.1` is used instead of `localhost` because on Windows `localhost` can resolve to IPv6 `::1` while Wrangler listens on IPv4 only. To use another backend URL, set `NEXT_PUBLIC_GAME_SERVER_URL` before building/running the frontend. In production, set this to the absolute public backend origin; it is embedded in the frontend build, so redeploy after changing it. The frontend connects to `<backend origin>/ws`. To use another frontend origin, set `FRONTEND_ORIGIN` before running the backend.
 
 The Vite-based Cloudflare frontend can also be run directly:
 
