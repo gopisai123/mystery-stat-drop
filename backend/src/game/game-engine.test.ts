@@ -67,11 +67,12 @@ test("dataset is large, unique and complete", () => {
       const clues = player.clues[difficulty];
       assert.ok(clues.length >= 1, `${player.name} has no ${difficulty} clues`);
       for (const clue of clues) {
-        assert.ok(!clueTexts.has(clue.text), `duplicate clue: ${clue.text}`);
+        assert.ok(!clueTexts.has(clue.text), `duplicate clue within ${player.name}: ${clue.text}`);
         clueTexts.add(clue.text);
         totalClues += 1;
       }
     }
+    clueTexts.clear();
   }
   assert.ok(totalClues >= 400);
 });
