@@ -1,0 +1,2971 @@
+[
+  {
+    "id": "P001",
+    "name": "MS Dhoni",
+    "country": "India",
+    "role": "Wicketkeeper-Batter",
+    "careerStatus": "retired",
+    "clues": {
+      "hard": [
+        {
+          "text": "Has captained the most international matches in cricket history.",
+          "source": "https://en.wikipedia.org/wiki/MS_Dhoni"
+        },
+        {
+          "text": "Holds the international record for most stumpings, 195 across Tests, ODIs and T20Is.",
+          "source": "https://en.wikipedia.org/wiki/MS_Dhoni"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Captained his IPL franchise to five titles between 2010 and 2023.",
+          "source": "https://en.wikipedia.org/wiki/MS_Dhoni"
+        },
+        {
+          "text": "The only captain to win the T20 World Cup, the ODI World Cup and the Champions Trophy.",
+          "source": "https://en.wikipedia.org/wiki/MS_Dhoni"
+        }
+      ],
+      "easy": [
+        {
+          "text": "Famous for the helicopter shot and for finishing run chases from the lower middle order.",
+          "source": "https://en.wikipedia.org/wiki/MS_Dhoni"
+        },
+        {
+          "text": "Retired from international cricket on 15 August 2020 with a simple Instagram video.",
+          "source": "https://en.wikipedia.org/wiki/MS_Dhoni"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "Nicknamed Captain Cool and wears jersey number 7.",
+          "source": "https://en.wikipedia.org/wiki/MS_Dhoni"
+        },
+        {
+          "text": "Finished the 2011 World Cup final with a six into the stands at the Wankhede.",
+          "source": "https://en.wikipedia.org/wiki/MS_Dhoni"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P002",
+    "name": "Virat Kohli",
+    "country": "India",
+    "role": "Batter",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Scored 254 not out against South Africa in Pune in 2019, his highest Test score.",
+          "source": "https://en.wikipedia.org/wiki/Virat_Kohli"
+        },
+        {
+          "text": "Scored 973 runs in the 2016 IPL season, the most ever in a single edition.",
+          "source": "https://en.wikipedia.org/wiki/Virat_Kohli"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Hit his 50th ODI century in the 2023 World Cup semi-final at the Wankhede, passing a record held by Sachin Tendulkar.",
+          "source": "https://en.wikipedia.org/wiki/Virat_Kohli"
+        },
+        {
+          "text": "Was the Player of the Tournament at the 2023 ODI World Cup with a record 765 runs.",
+          "source": "https://en.wikipedia.org/wiki/Virat_Kohli"
+        }
+      ],
+      "easy": [
+        {
+          "text": "Led India to a first-ever Test series win in Australia in 2018-19.",
+          "source": "https://en.wikipedia.org/wiki/Virat_Kohli"
+        },
+        {
+          "text": "Has played for a single IPL franchise since 2008 and finally won the title with it in 2025.",
+          "source": "https://en.wikipedia.org/wiki/Virat_Kohli"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "Nicknamed Chiku and famous for wearing jersey number 18.",
+          "source": "https://en.wikipedia.org/wiki/Virat_Kohli"
+        },
+        {
+          "text": "Known as the Run Machine and the ultimate chase master.",
+          "source": "https://en.wikipedia.org/wiki/Virat_Kohli"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P003",
+    "name": "Rohit Sharma",
+    "country": "India",
+    "role": "Batter",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Hit 264 at Eden Gardens against Sri Lanka in 2014, the highest individual score in ODI history.",
+          "source": "https://en.wikipedia.org/wiki/Rohit_Sharma"
+        },
+        {
+          "text": "Is the first and only captain to lead a team into all ICC tournament finals.",
+          "source": "https://en.wikipedia.org/wiki/Rohit_Sharma"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Captained Mumbai Indians to five IPL titles.",
+          "source": "https://en.wikipedia.org/wiki/Rohit_Sharma"
+        },
+        {
+          "text": "Scored five hundreds at the 2019 ODI World Cup, a record for a single edition.",
+          "source": "https://en.wikipedia.org/wiki/Rohit_Sharma"
+        }
+      ],
+      "easy": [
+        {
+          "text": "Led India to the 2024 T20 World Cup title in Barbados.",
+          "source": "https://en.wikipedia.org/wiki/Rohit_Sharma"
+        },
+        {
+          "text": "Captained India to the 2025 Champions Trophy title in Dubai.",
+          "source": "https://en.wikipedia.org/wiki/Rohit_Sharma"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "Nicknamed Hitman.",
+          "source": "https://en.wikipedia.org/wiki/Rohit_Sharma"
+        },
+        {
+          "text": "Opener famous for the effortless pull shot and for wearing jersey number 45.",
+          "source": "https://en.wikipedia.org/wiki/Rohit_Sharma"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P004",
+    "name": "Sachin Tendulkar",
+    "country": "India",
+    "role": "Batter",
+    "careerStatus": "retired",
+    "clues": {
+      "hard": [
+        {
+          "text": "Holds the record for the most player-of-the-match awards in international cricket.",
+          "source": "https://en.wikipedia.org/wiki/Sachin_Tendulkar"
+        },
+        {
+          "text": "Made the first men's ODI double century, 200 not out against South Africa in Gwalior in 2010.",
+          "source": "https://en.wikipedia.org/wiki/Sachin_Tendulkar"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Holds the record for most international centuries with 100, including 51 in Tests.",
+          "source": "https://en.wikipedia.org/wiki/Sachin_Tendulkar"
+        },
+        {
+          "text": "Was the Player of the Tournament at the 2003 World Cup with 673 runs.",
+          "source": "https://en.wikipedia.org/wiki/Sachin_Tendulkar"
+        }
+      ],
+      "easy": [
+        {
+          "text": "Played 200 Test matches and retired in 2013 at the Wankhede in Mumbai.",
+          "source": "https://en.wikipedia.org/wiki/Sachin_Tendulkar"
+        },
+        {
+          "text": "Finally lifted the World Cup in 2011, in his sixth attempt.",
+          "source": "https://en.wikipedia.org/wiki/Sachin_Tendulkar"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "Called the Master Blaster and the God of Cricket.",
+          "source": "https://en.wikipedia.org/wiki/Sachin_Tendulkar"
+        },
+        {
+          "text": "Wore jersey number 10 for India.",
+          "source": "https://en.wikipedia.org/wiki/Sachin_Tendulkar"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P005",
+    "name": "Virender Sehwag",
+    "country": "India",
+    "role": "Batter",
+    "careerStatus": "retired",
+    "clues": {
+      "hard": [
+        {
+          "text": "Hit 219 against West Indies in Indore in 2011, then the highest score in ODI cricket.",
+          "source": "https://en.wikipedia.org/wiki/Virender_Sehwag"
+        },
+        {
+          "text": "Scored 319 in just 278 balls against South Africa in Chennai, the fastest Test triple century.",
+          "source": "https://en.wikipedia.org/wiki/Virender_Sehwag"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Smashed 175 in the opening match of the 2011 World Cup against Bangladesh.",
+          "source": "https://en.wikipedia.org/wiki/Virender_Sehwag"
+        },
+        {
+          "text": "Hit 122 against Chennai Super Kings in the 2014 IPL qualifier.",
+          "source": "https://en.wikipedia.org/wiki/Virender_Sehwag"
+        }
+      ],
+      "easy": [
+        {
+          "text": "Opener famous for attacking the very first ball of an innings.",
+          "source": "https://en.wikipedia.org/wiki/Virender_Sehwag"
+        },
+        {
+          "text": "Born in Delhi, he opened the batting for India in the 2011 World Cup win.",
+          "source": "https://en.wikipedia.org/wiki/Virender_Sehwag"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "Known as the Nawab of Najafgarh.",
+          "source": "https://en.wikipedia.org/wiki/Virender_Sehwag"
+        },
+        {
+          "text": "The first Indian to score a Test triple century, reaching it with a six against Pakistan.",
+          "source": "https://en.wikipedia.org/wiki/Virender_Sehwag"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P006",
+    "name": "Yuvraj Singh",
+    "country": "India",
+    "role": "All-rounder",
+    "careerStatus": "retired",
+    "clues": {
+      "hard": [
+        {
+          "text": "Scored 150 against England in Cuttack in 2017, his highest ODI score.",
+          "source": "https://en.wikipedia.org/wiki/Yuvraj_Singh"
+        },
+        {
+          "text": "Made his India debut at the 2000 ICC KnockOut Trophy and hit 84 against Australia.",
+          "source": "https://en.wikipedia.org/wiki/Yuvraj_Singh"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Was the Player of the Tournament at the 2011 World Cup with 362 runs and 15 wickets.",
+          "source": "https://en.wikipedia.org/wiki/Yuvraj_Singh"
+        },
+        {
+          "text": "Struck the fastest T20I fifty, in 12 balls, at the 2007 T20 World Cup.",
+          "source": "https://en.wikipedia.org/wiki/Yuvraj_Singh"
+        }
+      ],
+      "easy": [
+        {
+          "text": "Won the 2007 T20 World Cup and the 2011 ODI World Cup for India.",
+          "source": "https://en.wikipedia.org/wiki/Yuvraj_Singh"
+        },
+        {
+          "text": "Fought cancer in 2011-12 and then made a comeback to international cricket.",
+          "source": "https://en.wikipedia.org/wiki/Yuvraj_Singh"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "Hit six sixes in an over off Stuart Broad.",
+          "source": "https://en.wikipedia.org/wiki/Yuvraj_Singh"
+        },
+        {
+          "text": "Nicknamed Yuvi and wore jersey number 12.",
+          "source": "https://en.wikipedia.org/wiki/Yuvraj_Singh"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P007",
+    "name": "Suresh Raina",
+    "country": "India",
+    "role": "Batter",
+    "careerStatus": "retired",
+    "clues": {
+      "hard": [
+        {
+          "text": "Scored 120 on his Test debut against Sri Lanka in Colombo in 2010.",
+          "source": "https://en.wikipedia.org/wiki/Suresh_Raina"
+        },
+        {
+          "text": "Hit 101 against South Africa in the 2010 T20 World Cup, the first T20 World Cup hundred by an Indian.",
+          "source": "https://en.wikipedia.org/wiki/Suresh_Raina"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Was the first batter to reach 5,000 runs in the IPL.",
+          "source": "https://en.wikipedia.org/wiki/Suresh_Raina"
+        },
+        {
+          "text": "Hit 87 off just 25 balls in the 2014 IPL Qualifier 2 against Punjab.",
+          "source": "https://en.wikipedia.org/wiki/Suresh_Raina"
+        }
+      ],
+      "easy": [
+        {
+          "text": "Captained Gujarat Lions in the IPL in 2016 and 2017.",
+          "source": "https://en.wikipedia.org/wiki/Suresh_Raina"
+        },
+        {
+          "text": "A brilliant fielder and part-time off-spinner from Uttar Pradesh.",
+          "source": "https://en.wikipedia.org/wiki/Suresh_Raina"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "Known as Mr IPL and Chinna Thala at Chennai.",
+          "source": "https://en.wikipedia.org/wiki/Suresh_Raina"
+        },
+        {
+          "text": "Announced his international retirement on the same day as MS Dhoni.",
+          "source": "https://en.wikipedia.org/wiki/Suresh_Raina"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P008",
+    "name": "Gautam Gambhir",
+    "country": "India",
+    "role": "Batter",
+    "careerStatus": "retired",
+    "clues": {
+      "hard": [
+        {
+          "text": "Is one of four international cricketers to have scored hundreds in five consecutive Test matches.",
+          "source": "https://en.wikipedia.org/wiki/Gautam_Gambhir"
+        },
+        {
+          "text": "Scored 206 against Australia in a Delhi Test in 2008.",
+          "source": "https://en.wikipedia.org/wiki/Gautam_Gambhir"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Scored 97 in the 2011 World Cup final at the Wankhede.",
+          "source": "https://en.wikipedia.org/wiki/Gautam_Gambhir"
+        },
+        {
+          "text": "Captained Kolkata Knight Riders to IPL titles in 2012 and 2014.",
+          "source": "https://en.wikipedia.org/wiki/Gautam_Gambhir"
+        }
+      ],
+      "easy": [
+        {
+          "text": "Mentored Kolkata Knight Riders to the 2024 IPL title.",
+          "source": "https://en.wikipedia.org/wiki/Gautam_Gambhir"
+        },
+        {
+          "text": "Delhi-born left-handed opener who won both the 2007 T20 World Cup and 2011 World Cup.",
+          "source": "https://en.wikipedia.org/wiki/Gautam_Gambhir"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "Became India's head coach in July 2024.",
+          "source": "https://en.wikipedia.org/wiki/Gautam_Gambhir"
+        },
+        {
+          "text": "A left-handed opener known for his serious stare and fiery on-field attitude.",
+          "source": "https://en.wikipedia.org/wiki/Gautam_Gambhir"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P009",
+    "name": "Jasprit Bumrah",
+    "country": "India",
+    "role": "Bowler",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Took 6 for 27 including a hat-trick against West Indies in Kingston in 2019.",
+          "source": "https://en.wikipedia.org/wiki/Jasprit_Bumrah"
+        },
+        {
+          "text": "Took 6 for 33 at the MCG on Boxing Day in 2018.",
+          "source": "https://en.wikipedia.org/wiki/Jasprit_Bumrah"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Was the Player of the Tournament at the 2024 T20 World Cup with 15 wickets.",
+          "source": "https://en.wikipedia.org/wiki/Jasprit_Bumrah"
+        },
+        {
+          "text": "Took 5 for 10 against Kolkata Knight Riders in IPL 2022.",
+          "source": "https://en.wikipedia.org/wiki/Jasprit_Bumrah"
+        }
+      ],
+      "easy": [
+        {
+          "text": "Mumbai Indians fast bowler since 2013.",
+          "source": "https://en.wikipedia.org/wiki/Jasprit_Bumrah"
+        },
+        {
+          "text": "Bowls off a very short run-up with a unique slingy action.",
+          "source": "https://en.wikipedia.org/wiki/Jasprit_Bumrah"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "Famous for toe-crushing yorkers at the death.",
+          "source": "https://en.wikipedia.org/wiki/Jasprit_Bumrah"
+        },
+        {
+          "text": "India's pace spearhead nicknamed Boom Boom.",
+          "source": "https://en.wikipedia.org/wiki/Jasprit_Bumrah"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P010",
+    "name": "Hardik Pandya",
+    "country": "India",
+    "role": "All-rounder",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Took 5 for 28 against England in a Test at Southampton in 2018.",
+          "source": "https://en.wikipedia.org/wiki/Hardik_Pandya"
+        },
+        {
+          "text": "Made his IPL debut in 2015 and won the title in his debut season.",
+          "source": "https://en.wikipedia.org/wiki/Hardik_Pandya"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Led Gujarat Titans to the IPL title in their very first season in 2022.",
+          "source": "https://en.wikipedia.org/wiki/Hardik_Pandya"
+        },
+        {
+          "text": "Returned to Mumbai Indians in 2024 as their captain.",
+          "source": "https://en.wikipedia.org/wiki/Hardik_Pandya"
+        }
+      ],
+      "easy": [
+        {
+          "text": "Baroda-born fast-bowling all-rounder with a big-hitting style.",
+          "source": "https://en.wikipedia.org/wiki/Hardik_Pandya"
+        },
+        {
+          "text": "His elder brother Krunal also plays for India.",
+          "source": "https://en.wikipedia.org/wiki/Hardik_Pandya"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "Bowled the final over of the 2024 T20 World Cup final and dismissed David Miller.",
+          "source": "https://en.wikipedia.org/wiki/Hardik_Pandya"
+        },
+        {
+          "text": "A flamboyant all-rounder known for big sixes, sunglasses and bold on-field swagger.",
+          "source": "https://en.wikipedia.org/wiki/Hardik_Pandya"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P011",
+    "name": "Ravindra Jadeja",
+    "country": "India",
+    "role": "All-rounder",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Scored an unbeaten 175 against Sri Lanka in Mohali in 2022.",
+          "source": "https://en.wikipedia.org/wiki/Ravindra_Jadeja"
+        },
+        {
+          "text": "Has scored three triple centuries in first-class cricket.",
+          "source": "https://en.wikipedia.org/wiki/Ravindra_Jadeja"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Won the Golden Ball at the 2013 Champions Trophy with 12 wickets.",
+          "source": "https://en.wikipedia.org/wiki/Ravindra_Jadeja"
+        },
+        {
+          "text": "Hit a six and a four off the last two balls to win the 2023 IPL final for Chennai.",
+          "source": "https://en.wikipedia.org/wiki/Ravindra_Jadeja"
+        }
+      ],
+      "easy": [
+        {
+          "text": "Left-arm spin all-rounder from Gujarat and one of the best fielders in the world.",
+          "source": "https://en.wikipedia.org/wiki/Ravindra_Jadeja"
+        },
+        {
+          "text": "Retired from T20Is after helping India win the 2024 T20 World Cup.",
+          "source": "https://en.wikipedia.org/wiki/Ravindra_Jadeja"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "Celebrates fifties by swirling his bat like a sword.",
+          "source": "https://en.wikipedia.org/wiki/Ravindra_Jadeja"
+        },
+        {
+          "text": "Nicknamed Sir.",
+          "source": "https://en.wikipedia.org/wiki/Ravindra_Jadeja"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P012",
+    "name": "Rishabh Pant",
+    "country": "India",
+    "role": "Wicketkeeper-Batter",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Holds the record for most sixes hit by an Indian batter in Test cricket.",
+          "source": "https://en.wikipedia.org/wiki/Rishabh_Pant"
+        },
+        {
+          "text": "Scored 89 not out at the Gabba in 2021 to seal a historic series win.",
+          "source": "https://en.wikipedia.org/wiki/Rishabh_Pant"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Was bought by Lucknow Super Giants for Rs 27 crore in the 2025 IPL auction, the highest price in IPL history.",
+          "source": "https://en.wikipedia.org/wiki/Rishabh_Pant"
+        },
+        {
+          "text": "Made a comeback in IPL 2024 after surviving a serious car accident in December 2022.",
+          "source": "https://en.wikipedia.org/wiki/Rishabh_Pant"
+        }
+      ],
+      "easy": [
+        {
+          "text": "Left-handed wicketkeeper from Uttarakhand who captained Delhi Capitals.",
+          "source": "https://en.wikipedia.org/wiki/Rishabh_Pant"
+        },
+        {
+          "text": "Famous for fearless reverse-sweeps and ramps against fast bowlers.",
+          "source": "https://en.wikipedia.org/wiki/Rishabh_Pant"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "The first Asian wicketkeeper to score Test hundreds in England, Australia and South Africa.",
+          "source": "https://en.wikipedia.org/wiki/Rishabh_Pant"
+        },
+        {
+          "text": "Hit a six off the first ball he faced in Test cricket in England.",
+          "source": "https://en.wikipedia.org/wiki/Rishabh_Pant"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P013",
+    "name": "Shubman Gill",
+    "country": "India",
+    "role": "Batter",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Became the youngest ODI double centurion at 23, hitting 208 against New Zealand in Hyderabad.",
+          "source": "https://en.wikipedia.org/wiki/Shubman_Gill"
+        },
+        {
+          "text": "Is the fastest player to reach 2,000 ODI runs, doing it in 38 innings.",
+          "source": "https://en.wikipedia.org/wiki/Shubman_Gill"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Won the Orange Cap in IPL 2023 with 890 runs.",
+          "source": "https://en.wikipedia.org/wiki/Shubman_Gill"
+        },
+        {
+          "text": "Smashed 129 against Mumbai Indians in the 2023 IPL Qualifier 2.",
+          "source": "https://en.wikipedia.org/wiki/Shubman_Gill"
+        }
+      ],
+      "easy": [
+        {
+          "text": "Became India's Test captain in 2025 and later ODI captain.",
+          "source": "https://en.wikipedia.org/wiki/Shubman_Gill"
+        },
+        {
+          "text": "Captained Gujarat Titans in the IPL.",
+          "source": "https://en.wikipedia.org/wiki/Shubman_Gill"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "Known as Prince and was the Player of the Tournament at the 2018 Under-19 World Cup.",
+          "source": "https://en.wikipedia.org/wiki/Shubman_Gill"
+        },
+        {
+          "text": "Punjab-born opener who bats in a graceful, classical style.",
+          "source": "https://en.wikipedia.org/wiki/Shubman_Gill"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P014",
+    "name": "KL Rahul",
+    "country": "India",
+    "role": "Batter",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Struck a 14-ball fifty for Punjab in IPL 2018, the fastest in the league's history.",
+          "source": "https://en.wikipedia.org/wiki/KL_Rahul"
+        },
+        {
+          "text": "Scored a century on his ODI debut against Zimbabwe in Harare in 2016.",
+          "source": "https://en.wikipedia.org/wiki/KL_Rahul"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Won the Orange Cap in IPL 2020 with 670 runs.",
+          "source": "https://en.wikipedia.org/wiki/KL_Rahul"
+        },
+        {
+          "text": "Scored a Test hundred at SuperSport Park in Centurion in 2023.",
+          "source": "https://en.wikipedia.org/wiki/KL_Rahul"
+        }
+      ],
+      "easy": [
+        {
+          "text": "Captained Lucknow Super Giants in their first IPL season.",
+          "source": "https://en.wikipedia.org/wiki/KL_Rahul"
+        },
+        {
+          "text": "Karnataka-born batter who can open, bat in the middle order and keep wicket.",
+          "source": "https://en.wikipedia.org/wiki/KL_Rahul"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "Scored an unbeaten 97 against Australia in the opening match of the 2023 World Cup.",
+          "source": "https://en.wikipedia.org/wiki/KL_Rahul"
+        },
+        {
+          "text": "Has played IPL for Royal Challengers, Sunrisers, Punjab, Lucknow and Delhi.",
+          "source": "https://en.wikipedia.org/wiki/KL_Rahul"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P015",
+    "name": "Ravichandran Ashwin",
+    "country": "India",
+    "role": "All-rounder",
+    "careerStatus": "retired",
+    "clues": {
+      "hard": [
+        {
+          "text": "Took 37 five-wicket hauls in Tests, level with Shane Warne and behind only Muttiah Muralitharan.",
+          "source": "https://en.wikipedia.org/wiki/Ravichandran_Ashwin"
+        },
+        {
+          "text": "Scored 106 against England in Chennai in 2021, one of his five Test hundreds.",
+          "source": "https://en.wikipedia.org/wiki/Ravichandran_Ashwin"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Became the fastest Indian to 500 Test wickets in his 98th Test in Rajkot in 2024.",
+          "source": "https://en.wikipedia.org/wiki/Ravichandran_Ashwin"
+        },
+        {
+          "text": "Retired from international cricket in December 2024 in the middle of a series in Australia.",
+          "source": "https://en.wikipedia.org/wiki/Ravichandran_Ashwin"
+        }
+      ],
+      "easy": [
+        {
+          "text": "Tamil Nadu off-spinner who invented the carrom ball.",
+          "source": "https://en.wikipedia.org/wiki/Ravichandran_Ashwin"
+        },
+        {
+          "text": "Part of India's 2011 World Cup winning squad.",
+          "source": "https://en.wikipedia.org/wiki/Ravichandran_Ashwin"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "Mankaded Jos Buttler in IPL 2019, sparking a worldwide debate.",
+          "source": "https://en.wikipedia.org/wiki/Ravichandran_Ashwin"
+        },
+        {
+          "text": "An engineering graduate with a popular YouTube channel who is known as a cricket nerd.",
+          "source": "https://en.wikipedia.org/wiki/Ravichandran_Ashwin"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P016",
+    "name": "Suryakumar Yadav",
+    "country": "India",
+    "role": "Batter",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Made his T20I debut in March 2021 at age 30 and hit his very first ball for six.",
+          "source": "https://en.wikipedia.org/wiki/Suryakumar_Yadav"
+        },
+        {
+          "text": "His four T20I centuries are the second most by any batter.",
+          "source": "https://en.wikipedia.org/wiki/Suryakumar_Yadav"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Was the ICC Men's T20I Cricketer of the Year in both 2022 and 2023.",
+          "source": "https://en.wikipedia.org/wiki/Suryakumar_Yadav"
+        },
+        {
+          "text": "Became India's T20I captain in 2024.",
+          "source": "https://en.wikipedia.org/wiki/Suryakumar_Yadav"
+        }
+      ],
+      "easy": [
+        {
+          "text": "Plays for Mumbai Indians and is known for unorthodox shots behind the wicket.",
+          "source": "https://en.wikipedia.org/wiki/Suryakumar_Yadav"
+        },
+        {
+          "text": "Mumbai-born batter who rose to world number one in T20Is.",
+          "source": "https://en.wikipedia.org/wiki/Suryakumar_Yadav"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "Took the boundary catch to dismiss David Miller in the 2024 T20 World Cup final.",
+          "source": "https://en.wikipedia.org/wiki/Suryakumar_Yadav"
+        },
+        {
+          "text": "Nicknamed SKY and known as a 360-degree batter.",
+          "source": "https://en.wikipedia.org/wiki/Suryakumar_Yadav"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P017",
+    "name": "Kapil Dev",
+    "country": "India",
+    "role": "All-rounder",
+    "careerStatus": "retired",
+    "clues": {
+      "hard": [
+        {
+          "text": "Hit an unbeaten 175 against Zimbabwe at Tunbridge Wells in 1983 after India were 17 for 5.",
+          "source": "https://en.wikipedia.org/wiki/Kapil_Dev"
+        },
+        {
+          "text": "Is the only player in cricket history with more than 400 Test wickets and more than 5,000 Test runs.",
+          "source": "https://en.wikipedia.org/wiki/Kapil_Dev"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Captained India to the 1983 World Cup title at Lord's.",
+          "source": "https://en.wikipedia.org/wiki/Kapil_Dev"
+        },
+        {
+          "text": "Was named Wisden Indian Cricketer of the Century in 2002.",
+          "source": "https://en.wikipedia.org/wiki/Kapil_Dev"
+        }
+      ],
+      "easy": [
+        {
+          "text": "Fast-bowling all-rounder with a natural out-swinger who scored over 5,000 Test runs.",
+          "source": "https://en.wikipedia.org/wiki/Kapil_Dev"
+        },
+        {
+          "text": "Played for Haryana and his Test career spanned 1978 to 1994.",
+          "source": "https://en.wikipedia.org/wiki/Kapil_Dev"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "Nicknamed the Haryana Hurricane.",
+          "source": "https://en.wikipedia.org/wiki/Kapil_Dev"
+        },
+        {
+          "text": "A 2021 Bollywood film titled 83 starred Ranveer Singh as him.",
+          "source": "https://en.wikipedia.org/wiki/Kapil_Dev"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P018",
+    "name": "Sourav Ganguly",
+    "country": "India",
+    "role": "Batter",
+    "careerStatus": "retired",
+    "clues": {
+      "hard": [
+        {
+          "text": "Scored 131 on his Test debut at Lord's in 1996.",
+          "source": "https://en.wikipedia.org/wiki/Sourav_Ganguly"
+        },
+        {
+          "text": "Finished with 11,363 ODI runs, ninth on the all-time list.",
+          "source": "https://en.wikipedia.org/wiki/Sourav_Ganguly"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Captained India in the 2003 World Cup final in Johannesburg.",
+          "source": "https://en.wikipedia.org/wiki/Sourav_Ganguly"
+        },
+        {
+          "text": "Led Kolkata Knight Riders in the first IPL season in 2008.",
+          "source": "https://en.wikipedia.org/wiki/Sourav_Ganguly"
+        }
+      ],
+      "easy": [
+        {
+          "text": "Became BCCI president in 2019.",
+          "source": "https://en.wikipedia.org/wiki/Sourav_Ganguly"
+        },
+        {
+          "text": "Waved his shirt from the Lord's balcony after the 2002 NatWest Series final win.",
+          "source": "https://en.wikipedia.org/wiki/Sourav_Ganguly"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "Called Dada and the Prince of Kolkata.",
+          "source": "https://en.wikipedia.org/wiki/Sourav_Ganguly"
+        },
+        {
+          "text": "Left-handed batter famous for stepping down the track to hit spinners over the top.",
+          "source": "https://en.wikipedia.org/wiki/Sourav_Ganguly"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P019",
+    "name": "Rahul Dravid",
+    "country": "India",
+    "role": "Batter",
+    "careerStatus": "retired",
+    "clues": {
+      "hard": [
+        {
+          "text": "Scored 270 against Pakistan at Rawalpindi in 2004.",
+          "source": "https://en.wikipedia.org/wiki/Rahul_Dravid"
+        },
+        {
+          "text": "Faced 31,258 balls in Tests, the most by any batter.",
+          "source": "https://en.wikipedia.org/wiki/Rahul_Dravid"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Finished his Test career with 13,288 runs.",
+          "source": "https://en.wikipedia.org/wiki/Rahul_Dravid"
+        },
+        {
+          "text": "Captained Rajasthan Royals in the IPL in 2012 and 2013.",
+          "source": "https://en.wikipedia.org/wiki/Rahul_Dravid"
+        }
+      ],
+      "easy": [
+        {
+          "text": "Scored 233 at Adelaide in 2003 to help India win a famous Test in Australia.",
+          "source": "https://en.wikipedia.org/wiki/Rahul_Dravid"
+        },
+        {
+          "text": "Coached India to the 2024 T20 World Cup title.",
+          "source": "https://en.wikipedia.org/wiki/Rahul_Dravid"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "Known as The Wall.",
+          "source": "https://en.wikipedia.org/wiki/Rahul_Dravid"
+        },
+        {
+          "text": "Wore jersey number 19 for India.",
+          "source": "https://en.wikipedia.org/wiki/Rahul_Dravid"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P020",
+    "name": "Yuzvendra Chahal",
+    "country": "India",
+    "role": "Bowler",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Took 6 for 25 against England in a T20I in Bengaluru in 2017.",
+          "source": "https://en.wikipedia.org/wiki/Yuzvendra_Chahal"
+        },
+        {
+          "text": "Was a junior chess player who represented India in age-group events before becoming a cricketer.",
+          "source": "https://en.wikipedia.org/wiki/Yuzvendra_Chahal"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Won the Purple Cap in IPL 2022 with 27 wickets for Rajasthan Royals.",
+          "source": "https://en.wikipedia.org/wiki/Yuzvendra_Chahal"
+        },
+        {
+          "text": "Took a hat-trick against Kolkata Knight Riders in IPL 2022.",
+          "source": "https://en.wikipedia.org/wiki/Yuzvendra_Chahal"
+        }
+      ],
+      "easy": [
+        {
+          "text": "Wrist-spinner who became the IPL's leading wicket-taker in 2023.",
+          "source": "https://en.wikipedia.org/wiki/Yuzvendra_Chahal"
+        },
+        {
+          "text": "Haryana leg-spinner who has played for RCB, Mumbai, Rajasthan and Punjab.",
+          "source": "https://en.wikipedia.org/wiki/Yuzvendra_Chahal"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "Half of the famous Kul-Cha spin duo.",
+          "source": "https://en.wikipedia.org/wiki/Yuzvendra_Chahal"
+        },
+        {
+          "text": "Known to fans for his chatty stump-mic banter, which has its own TV-style nickname.",
+          "source": "https://en.wikipedia.org/wiki/Yuzvendra_Chahal"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P081",
+    "name": "Prithvi Shaw",
+    "country": "India",
+    "role": "Batter",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Captained India to the 2018 Under-19 World Cup title.",
+          "source": "https://en.wikipedia.org/wiki/Prithvi_Shaw"
+        },
+        {
+          "text": "Became the youngest Indian to score a Test century on debut, aged 18 years and 319 days.",
+          "source": "https://en.wikipedia.org/wiki/Prithvi_Shaw"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Scored a century on Test debut against West Indies at Rajkot in 2018.",
+          "source": "https://en.wikipedia.org/wiki/Prithvi_Shaw"
+        },
+        {
+          "text": "Was banned for eight months in 2019 after a doping violation.",
+          "source": "https://en.wikipedia.org/wiki/Prithvi_Shaw"
+        }
+      ],
+      "easy": [
+        {
+          "text": "Right-handed opening batter who represents Maharashtra.",
+          "source": "https://en.wikipedia.org/wiki/Prithvi_Shaw"
+        },
+        {
+          "text": "Played for Delhi Capitals in the IPL.",
+          "source": "https://en.wikipedia.org/wiki/Prithvi_Shaw"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "Hit 546 in a Mumbai school match as a teenager.",
+          "source": "https://en.wikipedia.org/wiki/Prithvi_Shaw"
+        },
+        {
+          "text": "An attacking Mumbai-born opener who was tipped for big things early.",
+          "source": "https://en.wikipedia.org/wiki/Prithvi_Shaw"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P082",
+    "name": "Hanuma Vihari",
+    "country": "India",
+    "role": "Batter",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Batted for over 40 overs with a torn hamstring to help save the 2021 Sydney Test.",
+          "source": "https://en.wikipedia.org/wiki/Hanuma_Vihari"
+        },
+        {
+          "text": "Averaged over 50 in first-class cricket in the early part of his career.",
+          "source": "https://en.wikipedia.org/wiki/Hanuma_Vihari"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Made his Test debut against England at The Oval in 2018.",
+          "source": "https://en.wikipedia.org/wiki/Hanuma_Vihari"
+        },
+        {
+          "text": "Was part of India's historic 2020-21 Test series win in Australia.",
+          "source": "https://en.wikipedia.org/wiki/Hanuma_Vihari"
+        }
+      ],
+      "easy": [
+        {
+          "text": "Right-handed middle-order batter and part-time off-spinner from Andhra.",
+          "source": "https://en.wikipedia.org/wiki/Hanuma_Vihari"
+        },
+        {
+          "text": "Known as a patient Test batter.",
+          "source": "https://en.wikipedia.org/wiki/Hanuma_Vihari"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "His defiant Sydney innings with an injured hamstring is a famous act of resistance.",
+          "source": "https://en.wikipedia.org/wiki/Hanuma_Vihari"
+        },
+        {
+          "text": "A compact Andhra batter who specialised in batting long.",
+          "source": "https://en.wikipedia.org/wiki/Hanuma_Vihari"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P083",
+    "name": "Mayank Agarwal",
+    "country": "India",
+    "role": "Batter",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Made his Test debut at the MCG on Boxing Day in 2018.",
+          "source": "https://en.wikipedia.org/wiki/Mayank_Agarwal"
+        },
+        {
+          "text": "Scored 243 against Bangladesh at Indore in 2019.",
+          "source": "https://en.wikipedia.org/wiki/Mayank_Agarwal"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Captains Karnataka across formats in domestic cricket.",
+          "source": "https://en.wikipedia.org/wiki/Mayank_Agarwal"
+        },
+        {
+          "text": "Was part of the Indian Test squad that won in Australia in 2018-19.",
+          "source": "https://en.wikipedia.org/wiki/Mayank_Agarwal"
+        }
+      ],
+      "easy": [
+        {
+          "text": "Right-handed opener from Karnataka.",
+          "source": "https://en.wikipedia.org/wiki/Mayank_Agarwal"
+        },
+        {
+          "text": "Occasionally bowls right-arm off-break.",
+          "source": "https://en.wikipedia.org/wiki/Mayank_Agarwal"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "A Karnataka run-machine who made a big double century in Indore.",
+          "source": "https://en.wikipedia.org/wiki/Mayank_Agarwal"
+        },
+        {
+          "text": "An aggressive Indian opener who came through the IPL ranks.",
+          "source": "https://en.wikipedia.org/wiki/Mayank_Agarwal"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P084",
+    "name": "Navdeep Saini",
+    "country": "India",
+    "role": "Bowler",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Bowled one of the fastest deliveries by an Indian, clocking over 150 km/h.",
+          "source": "https://en.wikipedia.org/wiki/Navdeep_Saini"
+        },
+        {
+          "text": "Rose through Delhi's domestic ranks after moving from Haryana.",
+          "source": "https://en.wikipedia.org/wiki/Navdeep_Saini"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Made his international debut for India in August 2019.",
+          "source": "https://en.wikipedia.org/wiki/Navdeep_Saini"
+        },
+        {
+          "text": "Was part of the Royal Challengers Bangalore squad in the IPL.",
+          "source": "https://en.wikipedia.org/wiki/Navdeep_Saini"
+        }
+      ],
+      "easy": [
+        {
+          "text": "Right-arm fast bowler who plays for Delhi.",
+          "source": "https://en.wikipedia.org/wiki/Navdeep_Saini"
+        },
+        {
+          "text": "Known for his sharp bouncers and pace.",
+          "source": "https://en.wikipedia.org/wiki/Navdeep_Saini"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "An Indian quick who consistently bowled above 145 km/h.",
+          "source": "https://en.wikipedia.org/wiki/Navdeep_Saini"
+        },
+        {
+          "text": "A fast bowler who moved from Haryana to Delhi to chase his career.",
+          "source": "https://en.wikipedia.org/wiki/Navdeep_Saini"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P085",
+    "name": "Deepak Chahar",
+    "country": "India",
+    "role": "Bowler",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Took 6 for 7 against Bangladesh in a T20I at Nagpur in 2019, then the best figures in T20Is.",
+          "source": "https://en.wikipedia.org/wiki/Deepak_Chahar"
+        },
+        {
+          "text": "Was the first Indian male to take a T20I hat-trick.",
+          "source": "https://en.wikipedia.org/wiki/Deepak_Chahar"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Won the ICC T20I Performance of the Year award for his six-wicket haul.",
+          "source": "https://en.wikipedia.org/wiki/Deepak_Chahar"
+        },
+        {
+          "text": "Played for Chennai Super Kings in the IPL.",
+          "source": "https://en.wikipedia.org/wiki/Deepak_Chahar"
+        }
+      ],
+      "easy": [
+        {
+          "text": "Right-arm medium-pace swing bowler from Rajasthan.",
+          "source": "https://en.wikipedia.org/wiki/Deepak_Chahar"
+        },
+        {
+          "text": "Bats right-handed and is known for useful lower-order runs.",
+          "source": "https://en.wikipedia.org/wiki/Deepak_Chahar"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "An Indian swing bowler famous for his new-ball spells for Chennai Super Kings.",
+          "source": "https://en.wikipedia.org/wiki/Deepak_Chahar"
+        },
+        {
+          "text": "Known for his banana inswing and late-order hitting.",
+          "source": "https://en.wikipedia.org/wiki/Deepak_Chahar"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P086",
+    "name": "Ishan Kishan",
+    "country": "India",
+    "role": "Wicketkeeper-Batter",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Became the youngest cricketer to score an ODI double century, in December 2022.",
+          "source": "https://en.wikipedia.org/wiki/Ishan_Kishan"
+        },
+        {
+          "text": "Captained India at the 2016 Under-19 World Cup.",
+          "source": "https://en.wikipedia.org/wiki/Ishan_Kishan"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Scored 210 against Bangladesh in an ODI in 2022, then the fastest ODI double century.",
+          "source": "https://en.wikipedia.org/wiki/Ishan_Kishan"
+        },
+        {
+          "text": "Made his international debut against England in March 2021.",
+          "source": "https://en.wikipedia.org/wiki/Ishan_Kishan"
+        }
+      ],
+      "easy": [
+        {
+          "text": "Left-handed wicketkeeper-batter from Jharkhand.",
+          "source": "https://en.wikipedia.org/wiki/Ishan_Kishan"
+        },
+        {
+          "text": "Won IPL titles with Mumbai Indians.",
+          "source": "https://en.wikipedia.org/wiki/Ishan_Kishan"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "His 210 in 131 balls made him the then-fastest ODI double centurion.",
+          "source": "https://en.wikipedia.org/wiki/Ishan_Kishan"
+        },
+        {
+          "text": "A stocky Indian keeper-batter known for clearing the leg side.",
+          "source": "https://en.wikipedia.org/wiki/Ishan_Kishan"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P087",
+    "name": "Krunal Pandya",
+    "country": "India",
+    "role": "All-rounder",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Scored the fastest half-century by a batter on ODI debut.",
+          "source": "https://en.wikipedia.org/wiki/Krunal_Pandya"
+        },
+        {
+          "text": "Captained Lucknow Super Giants in the IPL.",
+          "source": "https://en.wikipedia.org/wiki/Krunal_Pandya"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Made his T20I debut for India in November 2018.",
+          "source": "https://en.wikipedia.org/wiki/Krunal_Pandya"
+        },
+        {
+          "text": "Is the elder brother of Hardik Pandya.",
+          "source": "https://en.wikipedia.org/wiki/Krunal_Pandya"
+        }
+      ],
+      "easy": [
+        {
+          "text": "Left-handed all-rounder who bowls slow left-arm orthodox.",
+          "source": "https://en.wikipedia.org/wiki/Krunal_Pandya"
+        },
+        {
+          "text": "Played for Mumbai Indians before joining Lucknow Super Giants.",
+          "source": "https://en.wikipedia.org/wiki/Krunal_Pandya"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "Half of the Pandya brothers.",
+          "source": "https://en.wikipedia.org/wiki/Krunal_Pandya"
+        },
+        {
+          "text": "Known for his left-arm spin and hard-hitting cameos.",
+          "source": "https://en.wikipedia.org/wiki/Krunal_Pandya"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P088",
+    "name": "Prasidh Krishna",
+    "country": "India",
+    "role": "Bowler",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Took four wickets on ODI debut against England in 2021, breaking a 24-year-old Indian record.",
+          "source": "https://en.wikipedia.org/wiki/Prasidh_Krishna"
+        },
+        {
+          "text": "Was part of India's 2023 Asia Cup-winning squad.",
+          "source": "https://en.wikipedia.org/wiki/Prasidh_Krishna"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Made his ODI debut in March 2021 against England.",
+          "source": "https://en.wikipedia.org/wiki/Prasidh_Krishna"
+        },
+        {
+          "text": "Made his Test debut against South Africa at Centurion.",
+          "source": "https://en.wikipedia.org/wiki/Prasidh_Krishna"
+        }
+      ],
+      "easy": [
+        {
+          "text": "Right-arm fast-medium bowler who plays for Karnataka.",
+          "source": "https://en.wikipedia.org/wiki/Prasidh_Krishna"
+        },
+        {
+          "text": "Is one of the tallest Indian fast bowlers.",
+          "source": "https://en.wikipedia.org/wiki/Prasidh_Krishna"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "A lanky Indian quick known for steep bounce.",
+          "source": "https://en.wikipedia.org/wiki/Prasidh_Krishna"
+        },
+        {
+          "text": "Took four wickets on his ODI debut in Pune.",
+          "source": "https://en.wikipedia.org/wiki/Prasidh_Krishna"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P089",
+    "name": "Arshdeep Singh",
+    "country": "India",
+    "role": "Bowler",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Bowled a maiden over on T20I debut, only the third Indian to do so.",
+          "source": "https://en.wikipedia.org/wiki/Arshdeep_Singh"
+        },
+        {
+          "text": "Was the joint-highest wicket-taker at the 2024 T20 World Cup.",
+          "source": "https://en.wikipedia.org/wiki/Arshdeep_Singh"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Made his international debut against England in July 2022.",
+          "source": "https://en.wikipedia.org/wiki/Arshdeep_Singh"
+        },
+        {
+          "text": "Was part of India's winning teams in the 2024 T20 World Cup and 2025 Champions Trophy.",
+          "source": "https://en.wikipedia.org/wiki/Arshdeep_Singh"
+        }
+      ],
+      "easy": [
+        {
+          "text": "Left-arm fast bowler who plays for Punjab.",
+          "source": "https://en.wikipedia.org/wiki/Arshdeep_Singh"
+        },
+        {
+          "text": "Known for his death-over yorkers.",
+          "source": "https://en.wikipedia.org/wiki/Arshdeep_Singh"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "An Indian left-arm seamer famous for his yorkers at the death.",
+          "source": "https://en.wikipedia.org/wiki/Arshdeep_Singh"
+        },
+        {
+          "text": "Took a maiden over on his T20I debut.",
+          "source": "https://en.wikipedia.org/wiki/Arshdeep_Singh"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P090",
+    "name": "Harshal Patel",
+    "country": "India",
+    "role": "Bowler",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Won the IPL Purple Cap in 2021 with 32 wickets.",
+          "source": "https://en.wikipedia.org/wiki/Harshal_Patel"
+        },
+        {
+          "text": "Was named the IPL Most Valuable Player in 2021.",
+          "source": "https://en.wikipedia.org/wiki/Harshal_Patel"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Made his T20I debut against New Zealand in November 2021.",
+          "source": "https://en.wikipedia.org/wiki/Harshal_Patel"
+        },
+        {
+          "text": "Represented Royal Challengers Bangalore in the IPL.",
+          "source": "https://en.wikipedia.org/wiki/Harshal_Patel"
+        }
+      ],
+      "easy": [
+        {
+          "text": "Right-arm medium-pace bowler who bats right-handed.",
+          "source": "https://en.wikipedia.org/wiki/Harshal_Patel"
+        },
+        {
+          "text": "Known for his variations and slower balls.",
+          "source": "https://en.wikipedia.org/wiki/Harshal_Patel"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "An Indian seamer who relies on cutters and changes of pace.",
+          "source": "https://en.wikipedia.org/wiki/Harshal_Patel"
+        },
+        {
+          "text": "Won the IPL Purple Cap with 32 wickets.",
+          "source": "https://en.wikipedia.org/wiki/Harshal_Patel"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P091",
+    "name": "Venkatesh Iyer",
+    "country": "India",
+    "role": "All-rounder",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Opened the batting for Kolkata Knight Riders in the 2021 IPL final.",
+          "source": "https://en.wikipedia.org/wiki/Venkatesh_Iyer"
+        },
+        {
+          "text": "Plays for Madhya Pradesh in domestic cricket.",
+          "source": "https://en.wikipedia.org/wiki/Venkatesh_Iyer"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Made his T20I debut in 2021.",
+          "source": "https://en.wikipedia.org/wiki/Venkatesh_Iyer"
+        },
+        {
+          "text": "Was capped by India as a seam-bowling all-rounder.",
+          "source": "https://en.wikipedia.org/wiki/Venkatesh_Iyer"
+        }
+      ],
+      "easy": [
+        {
+          "text": "Tall left-handed batter who bowls right-arm medium pace.",
+          "source": "https://en.wikipedia.org/wiki/Venkatesh_Iyer"
+        },
+        {
+          "text": "Was an opening batter for Kolkata Knight Riders in the IPL.",
+          "source": "https://en.wikipedia.org/wiki/Venkatesh_Iyer"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "A tall left-handed opener who can also bowl medium pace.",
+          "source": "https://en.wikipedia.org/wiki/Venkatesh_Iyer"
+        },
+        {
+          "text": "An Indian all-rounder who rose to fame in the 2021 IPL for KKR.",
+          "source": "https://en.wikipedia.org/wiki/Venkatesh_Iyer"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P092",
+    "name": "Ruturaj Gaikwad",
+    "country": "India",
+    "role": "Batter",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Captained India to the gold medal at the 2022 Asian Games.",
+          "source": "https://en.wikipedia.org/wiki/Ruturaj_Gaikwad"
+        },
+        {
+          "text": "Won the IPL Orange Cap in 2021 with 635 runs.",
+          "source": "https://en.wikipedia.org/wiki/Ruturaj_Gaikwad"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Made his T20I debut against Sri Lanka in July 2021.",
+          "source": "https://en.wikipedia.org/wiki/Ruturaj_Gaikwad"
+        },
+        {
+          "text": "Captains Chennai Super Kings in the IPL.",
+          "source": "https://en.wikipedia.org/wiki/Ruturaj_Gaikwad"
+        }
+      ],
+      "easy": [
+        {
+          "text": "Right-handed top-order batter from Maharashtra.",
+          "source": "https://en.wikipedia.org/wiki/Ruturaj_Gaikwad"
+        },
+        {
+          "text": "Known for his elegant drives.",
+          "source": "https://en.wikipedia.org/wiki/Ruturaj_Gaikwad"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "A stylish Maharashtra opener who won the IPL Orange Cap.",
+          "source": "https://en.wikipedia.org/wiki/Ruturaj_Gaikwad"
+        },
+        {
+          "text": "Took over the Chennai Super Kings captaincy from MS Dhoni.",
+          "source": "https://en.wikipedia.org/wiki/Ruturaj_Gaikwad"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P093",
+    "name": "Tilak Varma",
+    "country": "India",
+    "role": "Batter",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Is the vice-captain of India's T20I team.",
+          "source": "https://en.wikipedia.org/wiki/Tilak_Varma"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Made his T20I debut in 2023.",
+          "source": "https://en.wikipedia.org/wiki/Tilak_Varma"
+        },
+        {
+          "text": "Plays for Mumbai Indians in the IPL.",
+          "source": "https://en.wikipedia.org/wiki/Tilak_Varma"
+        }
+      ],
+      "easy": [
+        {
+          "text": "Left-handed middle-order batter from Hyderabad.",
+          "source": "https://en.wikipedia.org/wiki/Tilak_Varma"
+        },
+        {
+          "text": "Can bowl right-arm off-break.",
+          "source": "https://en.wikipedia.org/wiki/Tilak_Varma"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "A young left-handed Indian batter known for his fearless hitting.",
+          "source": "https://en.wikipedia.org/wiki/Tilak_Varma"
+        },
+        {
+          "text": "Rose to prominence with Mumbai Indians in the IPL.",
+          "source": "https://en.wikipedia.org/wiki/Tilak_Varma"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P094",
+    "name": "Yashasvi Jaiswal",
+    "country": "India",
+    "role": "Batter",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Scored double centuries in consecutive Tests against England in 2024.",
+          "source": "https://en.wikipedia.org/wiki/Yashasvi_Jaiswal"
+        },
+        {
+          "text": "Equalled the record for most sixes in a Test innings with 12.",
+          "source": "https://en.wikipedia.org/wiki/Yashasvi_Jaiswal"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Scored a century on Test debut against West Indies in July 2023.",
+          "source": "https://en.wikipedia.org/wiki/Yashasvi_Jaiswal"
+        },
+        {
+          "text": "Became only the second Indian after Sunil Gavaskar to score 700 runs in a Test series.",
+          "source": "https://en.wikipedia.org/wiki/Yashasvi_Jaiswal"
+        }
+      ],
+      "easy": [
+        {
+          "text": "Left-handed opening batter from Uttar Pradesh who plays for Mumbai.",
+          "source": "https://en.wikipedia.org/wiki/Yashasvi_Jaiswal"
+        },
+        {
+          "text": "Played for Rajasthan Royals in the IPL.",
+          "source": "https://en.wikipedia.org/wiki/Yashasvi_Jaiswal"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "An attacking left-handed opener who took the 2024 England series by storm.",
+          "source": "https://en.wikipedia.org/wiki/Yashasvi_Jaiswal"
+        },
+        {
+          "text": "Hit two double centuries in a single Test series against England.",
+          "source": "https://en.wikipedia.org/wiki/Yashasvi_Jaiswal"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P095",
+    "name": "Umran Malik",
+    "country": "India",
+    "role": "Bowler",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Touched speeds of around 157 km/h in the IPL, among the fastest by an Indian.",
+          "source": "https://en.wikipedia.org/wiki/Umran_Malik"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Debuted for India in June 2022 against Ireland.",
+          "source": "https://en.wikipedia.org/wiki/Umran_Malik"
+        },
+        {
+          "text": "Played for Sunrisers Hyderabad in the IPL.",
+          "source": "https://en.wikipedia.org/wiki/Umran_Malik"
+        }
+      ],
+      "easy": [
+        {
+          "text": "Right-arm fast bowler from Jammu and Kashmir.",
+          "source": "https://en.wikipedia.org/wiki/Umran_Malik"
+        },
+        {
+          "text": "Known for his raw pace.",
+          "source": "https://en.wikipedia.org/wiki/Umran_Malik"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "Nicknamed the Jammu Express.",
+          "source": "https://en.wikipedia.org/wiki/Umran_Malik"
+        },
+        {
+          "text": "An Indian express quick who regularly exceeded 150 km/h.",
+          "source": "https://en.wikipedia.org/wiki/Umran_Malik"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P096",
+    "name": "Ravi Bishnoi",
+    "country": "India",
+    "role": "Bowler",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Was the leading wicket-taker at the 2020 Under-19 World Cup.",
+          "source": "https://en.wikipedia.org/wiki/Ravi_Bishnoi"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Made his international debut in 2022.",
+          "source": "https://en.wikipedia.org/wiki/Ravi_Bishnoi"
+        },
+        {
+          "text": "Played for Lucknow Super Giants in the IPL.",
+          "source": "https://en.wikipedia.org/wiki/Ravi_Bishnoi"
+        }
+      ],
+      "easy": [
+        {
+          "text": "Right-arm leg-break bowler from Jodhpur.",
+          "source": "https://en.wikipedia.org/wiki/Ravi_Bishnoi"
+        },
+        {
+          "text": "Known for his quick googlies.",
+          "source": "https://en.wikipedia.org/wiki/Ravi_Bishnoi"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "A young Indian leg-spinner with a fast run-up.",
+          "source": "https://en.wikipedia.org/wiki/Ravi_Bishnoi"
+        },
+        {
+          "text": "Was part of India's 2020 Under-19 World Cup runner-up side.",
+          "source": "https://en.wikipedia.org/wiki/Ravi_Bishnoi"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P097",
+    "name": "Avesh Khan",
+    "country": "India",
+    "role": "Bowler",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Bowled at around 145 km/h, with a recorded maximum of 149 km/h.",
+          "source": "https://en.wikipedia.org/wiki/Avesh_Khan"
+        },
+        {
+          "text": "Was part of India's 2016 Under-19 World Cup squad.",
+          "source": "https://en.wikipedia.org/wiki/Avesh_Khan"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Made his international debut against West Indies in February 2022.",
+          "source": "https://en.wikipedia.org/wiki/Avesh_Khan"
+        },
+        {
+          "text": "Played for Lucknow Super Giants and Delhi Capitals in the IPL.",
+          "source": "https://en.wikipedia.org/wiki/Avesh_Khan"
+        }
+      ],
+      "easy": [
+        {
+          "text": "Right-arm fast-medium bowler from Indore.",
+          "source": "https://en.wikipedia.org/wiki/Avesh_Khan"
+        },
+        {
+          "text": "Known for his pace and bouncers.",
+          "source": "https://en.wikipedia.org/wiki/Avesh_Khan"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "An Indian quick with express pace from Madhya Pradesh.",
+          "source": "https://en.wikipedia.org/wiki/Avesh_Khan"
+        },
+        {
+          "text": "Played a key role for Lucknow in the IPL.",
+          "source": "https://en.wikipedia.org/wiki/Avesh_Khan"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P098",
+    "name": "Deepak Hooda",
+    "country": "India",
+    "role": "All-rounder",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Made his international debut for India in February 2022.",
+          "source": "https://en.wikipedia.org/wiki/Deepak_Hooda"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Plays for Rajasthan and has appeared in the IPL for several teams.",
+          "source": "https://en.wikipedia.org/wiki/Deepak_Hooda"
+        },
+        {
+          "text": "Is a part-time right-arm off-break bowler.",
+          "source": "https://en.wikipedia.org/wiki/Deepak_Hooda"
+        }
+      ],
+      "easy": [
+        {
+          "text": "Right-handed all-rounder.",
+          "source": "https://en.wikipedia.org/wiki/Deepak_Hooda"
+        },
+        {
+          "text": "Had a strong IPL stint with Lucknow Super Giants.",
+          "source": "https://en.wikipedia.org/wiki/Deepak_Hooda"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "An Indian all-rounder known for clean power hitting.",
+          "source": "https://en.wikipedia.org/wiki/Deepak_Hooda"
+        },
+        {
+          "text": "A utility middle-order player and part-time off-spinner.",
+          "source": "https://en.wikipedia.org/wiki/Deepak_Hooda"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P099",
+    "name": "Rahul Tripathi",
+    "country": "India",
+    "role": "Batter",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Made his international debut in 2023 at the age of 31.",
+          "source": "https://en.wikipedia.org/wiki/Rahul_Tripathi"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Plays for Maharashtra in domestic cricket.",
+          "source": "https://en.wikipedia.org/wiki/Rahul_Tripathi"
+        },
+        {
+          "text": "Batted at the top for Kolkata Knight Riders in the IPL.",
+          "source": "https://en.wikipedia.org/wiki/Rahul_Tripathi"
+        }
+      ],
+      "easy": [
+        {
+          "text": "Right-handed top-order batter.",
+          "source": "https://en.wikipedia.org/wiki/Rahul_Tripathi"
+        },
+        {
+          "text": "Known for his aggressive batting in the IPL.",
+          "source": "https://en.wikipedia.org/wiki/Rahul_Tripathi"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "An Indian opener who took a long road through domestic cricket to the national team.",
+          "source": "https://en.wikipedia.org/wiki/Rahul_Tripathi"
+        },
+        {
+          "text": "A hard-hitting top-order batter who played for KKR.",
+          "source": "https://en.wikipedia.org/wiki/Rahul_Tripathi"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P100",
+    "name": "Jitesh Sharma",
+    "country": "India",
+    "role": "Wicketkeeper-Batter",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Represented Vidarbha in domestic cricket before moving into the IPL spotlight.",
+          "source": "https://en.wikipedia.org/wiki/Jitesh_Sharma"
+        },
+        {
+          "text": "Made his international debut in 2023.",
+          "source": "https://en.wikipedia.org/wiki/Jitesh_Sharma"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Has played for Royal Challengers Bengaluru in the IPL.",
+          "source": "https://en.wikipedia.org/wiki/Jitesh_Sharma"
+        },
+        {
+          "text": "Is known for his finishing role in T20 cricket.",
+          "source": "https://en.wikipedia.org/wiki/Jitesh_Sharma"
+        }
+      ],
+      "easy": [
+        {
+          "text": "Right-handed wicketkeeper-batter.",
+          "source": "https://en.wikipedia.org/wiki/Jitesh_Sharma"
+        },
+        {
+          "text": "Played for Punjab Kings in the IPL.",
+          "source": "https://en.wikipedia.org/wiki/Jitesh_Sharma"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "A stocky wicketkeeper-batter known for his big hits.",
+          "source": "https://en.wikipedia.org/wiki/Jitesh_Sharma"
+        },
+        {
+          "text": "A Vidarbha product who made his name in the IPL.",
+          "source": "https://en.wikipedia.org/wiki/Jitesh_Sharma"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P275",
+    "name": "Ajinkya Rahane",
+    "country": "India",
+    "role": "Batter",
+    "careerStatus": "retired",
+    "clues": {
+      "hard": [
+        {
+          "text": "Captained India to a famous Test series win in Australia in 2020-21 after Virat Kohli left the tour.",
+          "source": "https://en.wikipedia.org/wiki/Ajinkya_Rahane"
+        },
+        {
+          "text": "India lost only one match under his captaincy.",
+          "source": "https://en.wikipedia.org/wiki/Ajinkya_Rahane"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Made his international debut in a T20I against England at Manchester in August 2011.",
+          "source": "https://en.wikipedia.org/wiki/Ajinkya_Rahane"
+        },
+        {
+          "text": "Captained India in all three formats.",
+          "source": "https://en.wikipedia.org/wiki/Ajinkya_Rahane"
+        }
+      ],
+      "easy": [
+        {
+          "text": "A middle-order Test batter and top-order white-ball player.",
+          "source": "https://en.wikipedia.org/wiki/Ajinkya_Rahane"
+        },
+        {
+          "text": "Played for Mumbai in domestic cricket.",
+          "source": "https://en.wikipedia.org/wiki/Ajinkya_Rahane"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "A former Rajasthan Royals captain in the IPL.",
+          "source": "https://en.wikipedia.org/wiki/Ajinkya_Rahane"
+        },
+        {
+          "text": "A calm Mumbai batter who scored a century at Lord's in 2014.",
+          "source": "https://en.wikipedia.org/wiki/Ajinkya_Rahane"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P276",
+    "name": "Cheteshwar Pujara",
+    "country": "India",
+    "role": "Batter",
+    "careerStatus": "retired",
+    "clues": {
+      "hard": [
+        {
+          "text": "Played in over 100 Test matches for India.",
+          "source": "https://en.wikipedia.org/wiki/Cheteshwar_Pujara"
+        },
+        {
+          "text": "Was a key member of India's 2018-19 and 2020-21 Test series wins in Australia.",
+          "source": "https://en.wikipedia.org/wiki/Cheteshwar_Pujara"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Made his Test debut at Bangalore in October 2010.",
+          "source": "https://en.wikipedia.org/wiki/Cheteshwar_Pujara"
+        },
+        {
+          "text": "Played for Sussex in the County Championship.",
+          "source": "https://en.wikipedia.org/wiki/Cheteshwar_Pujara"
+        }
+      ],
+      "easy": [
+        {
+          "text": "A right-handed top-order Test batter.",
+          "source": "https://en.wikipedia.org/wiki/Cheteshwar_Pujara"
+        },
+        {
+          "text": "Known for his patient, defensive batting.",
+          "source": "https://en.wikipedia.org/wiki/Cheteshwar_Pujara"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "Played for Saurashtra in domestic cricket.",
+          "source": "https://en.wikipedia.org/wiki/Cheteshwar_Pujara"
+        },
+        {
+          "text": "India's long-time number three in Tests.",
+          "source": "https://en.wikipedia.org/wiki/Cheteshwar_Pujara"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P277",
+    "name": "Shikhar Dhawan",
+    "country": "India",
+    "role": "Batter",
+    "careerStatus": "retired",
+    "clues": {
+      "hard": [
+        {
+          "text": "Was the leading run-scorer and Player of the Tournament at the 2013 Champions Trophy.",
+          "source": "https://en.wikipedia.org/wiki/Shikhar_Dhawan"
+        },
+        {
+          "text": "Averaged 65.15 across ICC World Cups and Champions Trophies, the highest among players with over 1,000 runs.",
+          "source": "https://en.wikipedia.org/wiki/Shikhar_Dhawan"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Made his ODI debut against Australia in October 2010 at Visakhapatnam.",
+          "source": "https://en.wikipedia.org/wiki/Shikhar_Dhawan"
+        },
+        {
+          "text": "Was the leading run-scorer for India at the 2015 World Cup.",
+          "source": "https://en.wikipedia.org/wiki/Shikhar_Dhawan"
+        }
+      ],
+      "easy": [
+        {
+          "text": "A left-handed opener for India.",
+          "source": "https://en.wikipedia.org/wiki/Shikhar_Dhawan"
+        },
+        {
+          "text": "Played for Delhi in domestic cricket.",
+          "source": "https://en.wikipedia.org/wiki/Shikhar_Dhawan"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "Nicknamed Gabbar.",
+          "source": "https://en.wikipedia.org/wiki/Shikhar_Dhawan"
+        },
+        {
+          "text": "Known for his moustache and flamboyant celebrations.",
+          "source": "https://en.wikipedia.org/wiki/Shikhar_Dhawan"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P278",
+    "name": "Murali Vijay",
+    "country": "India",
+    "role": "Batter",
+    "careerStatus": "retired",
+    "clues": {
+      "hard": [
+        {
+          "text": "Was among the top run-scorers in the 2006-07 Ranji Trophy.",
+          "source": "https://en.wikipedia.org/wiki/Murali_Vijay"
+        },
+        {
+          "text": "Was a member of India's 2013 Champions Trophy-winning team.",
+          "source": "https://en.wikipedia.org/wiki/Murali_Vijay"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Played for Tamil Nadu in domestic first-class cricket.",
+          "source": "https://en.wikipedia.org/wiki/Murali_Vijay"
+        },
+        {
+          "text": "Made his first-class debut for Tamil Nadu in 2006.",
+          "source": "https://en.wikipedia.org/wiki/Murali_Vijay"
+        }
+      ],
+      "easy": [
+        {
+          "text": "A right-handed opener for Tamil Nadu.",
+          "source": "https://en.wikipedia.org/wiki/Murali_Vijay"
+        },
+        {
+          "text": "An occasional right-arm off-break bowler.",
+          "source": "https://en.wikipedia.org/wiki/Murali_Vijay"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "A stylish Tamil Nadu opener.",
+          "source": "https://en.wikipedia.org/wiki/Murali_Vijay"
+        },
+        {
+          "text": "A Chennai Super Kings opener in the IPL.",
+          "source": "https://en.wikipedia.org/wiki/Murali_Vijay"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P279",
+    "name": "Wriddhiman Saha",
+    "country": "India",
+    "role": "Wicketkeeper-Batter",
+    "careerStatus": "retired",
+    "clues": {
+      "hard": [
+        {
+          "text": "Was the first cricketer to score a century in an IPL final.",
+          "source": "https://en.wikipedia.org/wiki/Wriddhiman_Saha"
+        },
+        {
+          "text": "Was India's first-choice Test wicketkeeper for several years in the late 2010s.",
+          "source": "https://en.wikipedia.org/wiki/Wriddhiman_Saha"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Made his Test debut in February 2010 as a specialist batsman.",
+          "source": "https://en.wikipedia.org/wiki/Wriddhiman_Saha"
+        },
+        {
+          "text": "Scored his maiden Test century in the Caribbean at St Lucia.",
+          "source": "https://en.wikipedia.org/wiki/Wriddhiman_Saha"
+        }
+      ],
+      "easy": [
+        {
+          "text": "A wicketkeeper-batter from Bengal.",
+          "source": "https://en.wikipedia.org/wiki/Wriddhiman_Saha"
+        },
+        {
+          "text": "Played for Gujarat Titans in the IPL.",
+          "source": "https://en.wikipedia.org/wiki/Wriddhiman_Saha"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "Retired before the 2024-25 Ranji Trophy season.",
+          "source": "https://en.wikipedia.org/wiki/Wriddhiman_Saha"
+        },
+        {
+          "text": "A compact keeper known for his work standing up to spin.",
+          "source": "https://en.wikipedia.org/wiki/Wriddhiman_Saha"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P280",
+    "name": "Ishant Sharma",
+    "country": "India",
+    "role": "Bowler",
+    "careerStatus": "retired",
+    "clues": {
+      "hard": [
+        {
+          "text": "Became the fifth youngest player to take 100 Test wickets, in 2011.",
+          "source": "https://en.wikipedia.org/wiki/Ishant_Sharma"
+        },
+        {
+          "text": "Took 7 for 74 against England at Lord's in 2014.",
+          "source": "https://en.wikipedia.org/wiki/Ishant_Sharma"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Was awarded the Arjuna Award in 2020.",
+          "source": "https://en.wikipedia.org/wiki/Ishant_Sharma"
+        },
+        {
+          "text": "Played 100 Tests for India.",
+          "source": "https://en.wikipedia.org/wiki/Ishant_Sharma"
+        }
+      ],
+      "easy": [
+        {
+          "text": "A right-arm fast-medium bowler from Delhi.",
+          "source": "https://en.wikipedia.org/wiki/Ishant_Sharma"
+        },
+        {
+          "text": "Six feet four inches tall.",
+          "source": "https://en.wikipedia.org/wiki/Ishant_Sharma"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "A tall Delhi seamer who played over 100 Tests.",
+          "source": "https://en.wikipedia.org/wiki/Ishant_Sharma"
+        },
+        {
+          "text": "Known for his rhythm and accuracy rather than pure pace.",
+          "source": "https://en.wikipedia.org/wiki/Ishant_Sharma"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P281",
+    "name": "Umesh Yadav",
+    "country": "India",
+    "role": "Bowler",
+    "careerStatus": "retired",
+    "clues": {
+      "hard": [
+        {
+          "text": "Was the highest wicket-taker for India at the 2015 World Cup.",
+          "source": "https://en.wikipedia.org/wiki/Umesh_Yadav"
+        },
+        {
+          "text": "Was the first Vidarbha player to play Test cricket.",
+          "source": "https://en.wikipedia.org/wiki/Umesh_Yadav"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Made his ODI debut against Zimbabwe in 2010.",
+          "source": "https://en.wikipedia.org/wiki/Umesh_Yadav"
+        },
+        {
+          "text": "Played in India's 2013 Champions Trophy win.",
+          "source": "https://en.wikipedia.org/wiki/Umesh_Yadav"
+        }
+      ],
+      "easy": [
+        {
+          "text": "A right-arm fast bowler from Vidarbha.",
+          "source": "https://en.wikipedia.org/wiki/Umesh_Yadav"
+        },
+        {
+          "text": "Played for Punjab in domestic cricket later in his career.",
+          "source": "https://en.wikipedia.org/wiki/Umesh_Yadav"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "One of India's quickest bowlers of his generation.",
+          "source": "https://en.wikipedia.org/wiki/Umesh_Yadav"
+        },
+        {
+          "text": "Played for Royal Challengers and Delhi in the IPL.",
+          "source": "https://en.wikipedia.org/wiki/Umesh_Yadav"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P282",
+    "name": "Bhuvneshwar Kumar",
+    "country": "India",
+    "role": "Bowler",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Took three wickets in a T20I on debut against Pakistan, including one in his first over.",
+          "source": "https://en.wikipedia.org/wiki/Bhuvneshwar_Kumar"
+        },
+        {
+          "text": "Won the IPL Purple Cap with Sunrisers Hyderabad.",
+          "source": "https://en.wikipedia.org/wiki/Bhuvneshwar_Kumar"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Made his international debut in December 2012 against Pakistan.",
+          "source": "https://en.wikipedia.org/wiki/Bhuvneshwar_Kumar"
+        },
+        {
+          "text": "Was part of the 2016 and 2018 Asia Cup-winning squads.",
+          "source": "https://en.wikipedia.org/wiki/Bhuvneshwar_Kumar"
+        }
+      ],
+      "easy": [
+        {
+          "text": "A right-arm medium bowler known for his swing.",
+          "source": "https://en.wikipedia.org/wiki/Bhuvneshwar_Kumar"
+        },
+        {
+          "text": "Plays for Uttar Pradesh in domestic cricket.",
+          "source": "https://en.wikipedia.org/wiki/Bhuvneshwar_Kumar"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "Nicknamed Bhuvi.",
+          "source": "https://en.wikipedia.org/wiki/Bhuvneshwar_Kumar"
+        },
+        {
+          "text": "One of India's best swing bowlers in white-ball cricket.",
+          "source": "https://en.wikipedia.org/wiki/Bhuvneshwar_Kumar"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P283",
+    "name": "Mohammed Shami",
+    "country": "India",
+    "role": "Bowler",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Was the leading wicket-taker at the 2023 Cricket World Cup.",
+          "source": "https://en.wikipedia.org/wiki/Mohammed_Shami"
+        },
+        {
+          "text": "His 24 wickets at the 2023 World Cup were the most by an Indian in a single edition.",
+          "source": "https://en.wikipedia.org/wiki/Mohammed_Shami"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Plays for Bengal in domestic cricket.",
+          "source": "https://en.wikipedia.org/wiki/Mohammed_Shami"
+        },
+        {
+          "text": "Plays for the Rajasthan Royals in the IPL.",
+          "source": "https://en.wikipedia.org/wiki/Mohammed_Shami"
+        }
+      ],
+      "easy": [
+        {
+          "text": "A right-arm quick for India.",
+          "source": "https://en.wikipedia.org/wiki/Mohammed_Shami"
+        },
+        {
+          "text": "Known for his reverse swing.",
+          "source": "https://en.wikipedia.org/wiki/Mohammed_Shami"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "Described as unplayable at times in all formats.",
+          "source": "https://en.wikipedia.org/wiki/Mohammed_Shami"
+        },
+        {
+          "text": "A Bengal fast bowler with a distinctive seam position.",
+          "source": "https://en.wikipedia.org/wiki/Mohammed_Shami"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P284",
+    "name": "Mohit Sharma",
+    "country": "India",
+    "role": "Bowler",
+    "careerStatus": "retired",
+    "clues": {
+      "hard": [
+        {
+          "text": "Was part of India's 2015 World Cup squad.",
+          "source": "https://en.wikipedia.org/wiki/Mohit_Sharma"
+        },
+        {
+          "text": "Won the IPL Purple Cap in 2023 with Gujarat Titans.",
+          "source": "https://en.wikipedia.org/wiki/Mohit_Sharma"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Announced his retirement from all forms of cricket on 3 December 2025.",
+          "source": "https://en.wikipedia.org/wiki/Mohit_Sharma"
+        },
+        {
+          "text": "Played for Haryana in domestic cricket.",
+          "source": "https://en.wikipedia.org/wiki/Mohit_Sharma"
+        }
+      ],
+      "easy": [
+        {
+          "text": "A right-arm seamer from Haryana.",
+          "source": "https://en.wikipedia.org/wiki/Mohit_Sharma"
+        },
+        {
+          "text": "Played for Chennai Super Kings and Gujarat Titans in the IPL.",
+          "source": "https://en.wikipedia.org/wiki/Mohit_Sharma"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "A Haryana seamer who excelled in the IPL.",
+          "source": "https://en.wikipedia.org/wiki/Mohit_Sharma"
+        },
+        {
+          "text": "Known for his cutters and slower balls.",
+          "source": "https://en.wikipedia.org/wiki/Mohit_Sharma"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P285",
+    "name": "Pragyan Ojha",
+    "country": "India",
+    "role": "Bowler",
+    "careerStatus": "retired",
+    "clues": {
+      "hard": [
+        {
+          "text": "Became the historic 800th Test wicket of Muttiah Muralitharan.",
+          "source": "https://en.wikipedia.org/wiki/Pragyan_Ojha"
+        },
+        {
+          "text": "Took more wickets than he scored runs in Test cricket.",
+          "source": "https://en.wikipedia.org/wiki/Pragyan_Ojha"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Was part of India's 2010 Asia Cup-winning squad.",
+          "source": "https://en.wikipedia.org/wiki/Pragyan_Ojha"
+        },
+        {
+          "text": "Is the current chief selector of the senior men's national selection committee.",
+          "source": "https://en.wikipedia.org/wiki/Pragyan_Ojha"
+        }
+      ],
+      "easy": [
+        {
+          "text": "A slow left-arm spinner for India.",
+          "source": "https://en.wikipedia.org/wiki/Pragyan_Ojha"
+        },
+        {
+          "text": "Played for Hyderabad.",
+          "source": "https://en.wikipedia.org/wiki/Pragyan_Ojha"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "An attacking left-arm spinner.",
+          "source": "https://en.wikipedia.org/wiki/Pragyan_Ojha"
+        },
+        {
+          "text": "Played a key role in India's home Test wins in the early 2010s.",
+          "source": "https://en.wikipedia.org/wiki/Pragyan_Ojha"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P286",
+    "name": "Yusuf Pathan",
+    "country": "India",
+    "role": "All-rounder",
+    "careerStatus": "retired",
+    "clues": {
+      "hard": [
+        {
+          "text": "Was a member of the Indian team that won both the 2007 T20 World Cup and the 2011 World Cup.",
+          "source": "https://en.wikipedia.org/wiki/Yusuf_Pathan"
+        },
+        {
+          "text": "Hit a 37-ball century in the IPL for Rajasthan Royals.",
+          "source": "https://en.wikipedia.org/wiki/Yusuf_Pathan"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Made his international debut in 2007.",
+          "source": "https://en.wikipedia.org/wiki/Yusuf_Pathan"
+        },
+        {
+          "text": "His younger brother Irfan Pathan also played for India.",
+          "source": "https://en.wikipedia.org/wiki/Yusuf_Pathan"
+        }
+      ],
+      "easy": [
+        {
+          "text": "A right-handed batsman and right-arm off-break bowler.",
+          "source": "https://en.wikipedia.org/wiki/Yusuf_Pathan"
+        },
+        {
+          "text": "Retired from all forms of cricket in February 2021.",
+          "source": "https://en.wikipedia.org/wiki/Yusuf_Pathan"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "An Indian power-hitter known for clearing the ropes at will.",
+          "source": "https://en.wikipedia.org/wiki/Yusuf_Pathan"
+        },
+        {
+          "text": "Became a Member of Parliament from Baharampur in 2024.",
+          "source": "https://en.wikipedia.org/wiki/Yusuf_Pathan"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P287",
+    "name": "Jaydev Unadkat",
+    "country": "India",
+    "role": "Bowler",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Was the first player to captain Saurashtra to the Ranji Trophy title, in 2020.",
+          "source": "https://en.wikipedia.org/wiki/Jaydev_Unadkat"
+        },
+        {
+          "text": "Returned to the Test XI in December 2022 after 12 years.",
+          "source": "https://en.wikipedia.org/wiki/Jaydev_Unadkat"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Played for Sussex in domestic cricket.",
+          "source": "https://en.wikipedia.org/wiki/Jaydev_Unadkat"
+        },
+        {
+          "text": "Was part of India's 2010 Under-19 World Cup squad.",
+          "source": "https://en.wikipedia.org/wiki/Jaydev_Unadkat"
+        }
+      ],
+      "easy": [
+        {
+          "text": "A left-arm seamer from Saurashtra.",
+          "source": "https://en.wikipedia.org/wiki/Jaydev_Unadkat"
+        },
+        {
+          "text": "Plays for Saurashtra.",
+          "source": "https://en.wikipedia.org/wiki/Jaydev_Unadkat"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "A left-arm seamer who has captained Saurashtra.",
+          "source": "https://en.wikipedia.org/wiki/Jaydev_Unadkat"
+        },
+        {
+          "text": "Known for his death-over variations in the IPL.",
+          "source": "https://en.wikipedia.org/wiki/Jaydev_Unadkat"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P288",
+    "name": "Manish Pandey",
+    "country": "India",
+    "role": "Batter",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Became the first Indian player to score a century in the IPL, in the 2009 season for Royal Challengers Bangalore.",
+          "source": "https://en.wikipedia.org/wiki/Manish_Pandey"
+        },
+        {
+          "text": "Was part of the Indian squad that won the 2018 Asia Cup.",
+          "source": "https://en.wikipedia.org/wiki/Manish_Pandey"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Won the 2014 and 2024 IPL titles with Kolkata Knight Riders.",
+          "source": "https://en.wikipedia.org/wiki/Manish_Pandey"
+        },
+        {
+          "text": "Plays for Karnataka in domestic cricket.",
+          "source": "https://en.wikipedia.org/wiki/Manish_Pandey"
+        }
+      ],
+      "easy": [
+        {
+          "text": "A right-handed top-order batsman.",
+          "source": "https://en.wikipedia.org/wiki/Manish_Pandey"
+        },
+        {
+          "text": "Known for his athletic fielding.",
+          "source": "https://en.wikipedia.org/wiki/Manish_Pandey"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "An Indian batter who scored the first IPL century by an Indian.",
+          "source": "https://en.wikipedia.org/wiki/Manish_Pandey"
+        },
+        {
+          "text": "A Karnataka batter in the white-ball setup.",
+          "source": "https://en.wikipedia.org/wiki/Manish_Pandey"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P289",
+    "name": "Kedar Jadhav",
+    "country": "India",
+    "role": "Batter",
+    "careerStatus": "retired",
+    "clues": {
+      "hard": [
+        {
+          "text": "Made his ODI debut for India against Sri Lanka on 16 November 2014.",
+          "source": "https://en.wikipedia.org/wiki/Kedar_Jadhav"
+        },
+        {
+          "text": "Played for Kochi Tuskers Kerala in the IPL.",
+          "source": "https://en.wikipedia.org/wiki/Kedar_Jadhav"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Made his T20I debut for India against Zimbabwe on 17 July 2015.",
+          "source": "https://en.wikipedia.org/wiki/Kedar_Jadhav"
+        },
+        {
+          "text": "Played for Maharashtra in domestic cricket.",
+          "source": "https://en.wikipedia.org/wiki/Kedar_Jadhav"
+        }
+      ],
+      "easy": [
+        {
+          "text": "A right-handed batter who occasionally kept wickets and bowled off-spin.",
+          "source": "https://en.wikipedia.org/wiki/Kedar_Jadhav"
+        },
+        {
+          "text": "Has since entered politics.",
+          "source": "https://en.wikipedia.org/wiki/Kedar_Jadhav"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "An Indian middle-order batter known for his low, crouched stance.",
+          "source": "https://en.wikipedia.org/wiki/Kedar_Jadhav"
+        },
+        {
+          "text": "Turned out for Chennai Super Kings in the IPL.",
+          "source": "https://en.wikipedia.org/wiki/Kedar_Jadhav"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P290",
+    "name": "Axar Patel",
+    "country": "India",
+    "role": "All-rounder",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Captains Delhi Capitals in the IPL.",
+          "source": "https://en.wikipedia.org/wiki/Axar_Patel"
+        },
+        {
+          "text": "Took a five-wicket haul in his first Test series against England in 2021.",
+          "source": "https://en.wikipedia.org/wiki/Axar_Patel"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Made his ODI debut on 15 June 2014 against Bangladesh.",
+          "source": "https://en.wikipedia.org/wiki/Axar_Patel"
+        },
+        {
+          "text": "Was part of the teams that won the 2024 and 2026 T20 World Cups and the 2025 Champions Trophy.",
+          "source": "https://en.wikipedia.org/wiki/Axar_Patel"
+        }
+      ],
+      "easy": [
+        {
+          "text": "A left-handed batter and slow left-arm orthodox bowler.",
+          "source": "https://en.wikipedia.org/wiki/Axar_Patel"
+        },
+        {
+          "text": "Represents Gujarat in domestic cricket.",
+          "source": "https://en.wikipedia.org/wiki/Axar_Patel"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "An Indian spin all-rounder who captains Delhi Capitals.",
+          "source": "https://en.wikipedia.org/wiki/Axar_Patel"
+        },
+        {
+          "text": "A left-arm spinner who bats in India's middle order.",
+          "source": "https://en.wikipedia.org/wiki/Axar_Patel"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P291",
+    "name": "Kuldeep Yadav",
+    "country": "India",
+    "role": "Bowler",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Became the first bowler for India to take two hat-tricks in international cricket.",
+          "source": "https://en.wikipedia.org/wiki/Kuldeep_Yadav"
+        },
+        {
+          "text": "Became the fastest Indian spin bowler to reach 100 ODI wickets.",
+          "source": "https://en.wikipedia.org/wiki/Kuldeep_Yadav"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Was a member of the 2014 Under-19 World Cup squad.",
+          "source": "https://en.wikipedia.org/wiki/Kuldeep_Yadav"
+        },
+        {
+          "text": "Plays for Uttar Pradesh and Lucknow Super Giants.",
+          "source": "https://en.wikipedia.org/wiki/Kuldeep_Yadav"
+        }
+      ],
+      "easy": [
+        {
+          "text": "A left-arm unorthodox spinner.",
+          "source": "https://en.wikipedia.org/wiki/Kuldeep_Yadav"
+        },
+        {
+          "text": "Known for his googly and chinaman.",
+          "source": "https://en.wikipedia.org/wiki/Kuldeep_Yadav"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "An Indian wrist-spinner with two international hat-tricks.",
+          "source": "https://en.wikipedia.org/wiki/Kuldeep_Yadav"
+        },
+        {
+          "text": "Played for Kolkata Knight Riders in the IPL.",
+          "source": "https://en.wikipedia.org/wiki/Kuldeep_Yadav"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P292",
+    "name": "Shardul Thakur",
+    "country": "India",
+    "role": "All-rounder",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Was part of India's 2018 and 2023 Asia Cup-winning squads.",
+          "source": "https://en.wikipedia.org/wiki/Shardul_Thakur"
+        },
+        {
+          "text": "Scored a maiden Test fifty against England at The Oval in 2021.",
+          "source": "https://en.wikipedia.org/wiki/Shardul_Thakur"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Plays for Mumbai in domestic cricket and Mumbai Indians in the IPL.",
+          "source": "https://en.wikipedia.org/wiki/Shardul_Thakur"
+        },
+        {
+          "text": "Made his international debut in 2017.",
+          "source": "https://en.wikipedia.org/wiki/Shardul_Thakur"
+        }
+      ],
+      "easy": [
+        {
+          "text": "A right-arm medium-pace bowler who bats right-handed.",
+          "source": "https://en.wikipedia.org/wiki/Shardul_Thakur"
+        },
+        {
+          "text": "Nicknamed Lord by fans.",
+          "source": "https://en.wikipedia.org/wiki/Shardul_Thakur"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "Called Lord for his knack of contributing in wins.",
+          "source": "https://en.wikipedia.org/wiki/Shardul_Thakur"
+        },
+        {
+          "text": "An Indian seamer who bowls useful off-cutters.",
+          "source": "https://en.wikipedia.org/wiki/Shardul_Thakur"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P293",
+    "name": "Washington Sundar",
+    "country": "India",
+    "role": "All-rounder",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Was part of the Indian squads that won the 2023 Asia Cup, 2025 Champions Trophy and 2026 T20 World Cup.",
+          "source": "https://en.wikipedia.org/wiki/Washington_Sundar"
+        },
+        {
+          "text": "Scored 62 on Test debut at the Gabba in January 2021.",
+          "source": "https://en.wikipedia.org/wiki/Washington_Sundar"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Represents Tamil Nadu in domestic cricket.",
+          "source": "https://en.wikipedia.org/wiki/Washington_Sundar"
+        },
+        {
+          "text": "Plays for Gujarat Titans in the IPL.",
+          "source": "https://en.wikipedia.org/wiki/Washington_Sundar"
+        }
+      ],
+      "easy": [
+        {
+          "text": "A left-handed batter who bowls right-arm off-spin.",
+          "source": "https://en.wikipedia.org/wiki/Washington_Sundar"
+        },
+        {
+          "text": "Was part of the 2016 Under-19 World Cup squad.",
+          "source": "https://en.wikipedia.org/wiki/Washington_Sundar"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "An Indian off-spin all-rounder.",
+          "source": "https://en.wikipedia.org/wiki/Washington_Sundar"
+        },
+        {
+          "text": "Was a teenage T20 specialist for Rising Pune Supergiant.",
+          "source": "https://en.wikipedia.org/wiki/Washington_Sundar"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P294",
+    "name": "Shreyas Iyer",
+    "country": "India",
+    "role": "Batter",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Scored a century and a half-century on Test debut against New Zealand in November 2021, the first Indian to do so.",
+          "source": "https://en.wikipedia.org/wiki/Shreyas_Iyer"
+        },
+        {
+          "text": "Captains India in T20Is.",
+          "source": "https://en.wikipedia.org/wiki/Shreyas_Iyer"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Represents Mumbai in domestic cricket.",
+          "source": "https://en.wikipedia.org/wiki/Shreyas_Iyer"
+        },
+        {
+          "text": "Captains Punjab Kings in the IPL.",
+          "source": "https://en.wikipedia.org/wiki/Shreyas_Iyer"
+        }
+      ],
+      "easy": [
+        {
+          "text": "A right-handed middle-order batter for India.",
+          "source": "https://en.wikipedia.org/wiki/Shreyas_Iyer"
+        },
+        {
+          "text": "Plays for India primarily in white-ball cricket.",
+          "source": "https://en.wikipedia.org/wiki/Shreyas_Iyer"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "An Indian middle-order batter known for his aggressive spin-hitting.",
+          "source": "https://en.wikipedia.org/wiki/Shreyas_Iyer"
+        },
+        {
+          "text": "Scored a hundred on Test debut against New Zealand.",
+          "source": "https://en.wikipedia.org/wiki/Shreyas_Iyer"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P475",
+    "name": "Mohammed Siraj",
+    "country": "India",
+    "role": "Bowler",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Was the Player of the Match in the 2023 Asia Cup final.",
+          "source": "https://en.wikipedia.org/wiki/Mohammed_Siraj"
+        },
+        {
+          "text": "Was named one of the Wisden Cricketers of the Year in the 2026 Wisden Almanack.",
+          "source": "https://en.wikipedia.org/wiki/Mohammed_Siraj"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Was part of the squads that won the 2023 Asia Cup and the 2024 and 2026 T20 World Cups.",
+          "source": "https://en.wikipedia.org/wiki/Mohammed_Siraj"
+        },
+        {
+          "text": "Plays for Gujarat Titans in the IPL and Hyderabad domestically.",
+          "source": "https://en.wikipedia.org/wiki/Mohammed_Siraj"
+        }
+      ],
+      "easy": [
+        {
+          "text": "A right-arm fast bowler.",
+          "source": "https://en.wikipedia.org/wiki/Mohammed_Siraj"
+        },
+        {
+          "text": "Known for his fiery celebrations.",
+          "source": "https://en.wikipedia.org/wiki/Mohammed_Siraj"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "An Indian seamer from Hyderabad.",
+          "source": "https://en.wikipedia.org/wiki/Mohammed_Siraj"
+        },
+        {
+          "text": "Known for his new-ball skills and aggression.",
+          "source": "https://en.wikipedia.org/wiki/Mohammed_Siraj"
+        }
+      ]
+    }
+  }
+]

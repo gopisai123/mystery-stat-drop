@@ -1,0 +1,2135 @@
+[
+  {
+    "id": "P038",
+    "name": "Babar Azam",
+    "country": "Pakistan",
+    "role": "Batter",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Reached 5,000 ODI runs in 97 innings, the fastest in history.",
+          "source": "https://en.wikipedia.org/wiki/Babar_Azam"
+        },
+        {
+          "text": "Scored 196 against Australia in Karachi in 2022 to save a Test.",
+          "source": "https://en.wikipedia.org/wiki/Babar_Azam"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Was the leading run-scorer at the 2021 T20 World Cup with 303 runs.",
+          "source": "https://en.wikipedia.org/wiki/Babar_Azam"
+        },
+        {
+          "text": "Was named ICC Cricketer of the Year in 2021.",
+          "source": "https://en.wikipedia.org/wiki/Babar_Azam"
+        }
+      ],
+      "easy": [
+        {
+          "text": "Has been captain of Peshawar Zalmi in the PSL.",
+          "source": "https://en.wikipedia.org/wiki/Babar_Azam"
+        },
+        {
+          "text": "Lahore-born right-hander with a gorgeous cover drive.",
+          "source": "https://en.wikipedia.org/wiki/Babar_Azam"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "Often compared with Virat Kohli because of his classical cover drive.",
+          "source": "https://en.wikipedia.org/wiki/Babar_Azam"
+        },
+        {
+          "text": "Pakistan's star batter and former captain across formats.",
+          "source": "https://en.wikipedia.org/wiki/Babar_Azam"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P039",
+    "name": "Shahid Afridi",
+    "country": "Pakistan",
+    "role": "All-rounder",
+    "careerStatus": "retired",
+    "clues": {
+      "hard": [
+        {
+          "text": "Hit the fastest ODI century off 37 balls against Sri Lanka in Nairobi in 1996.",
+          "source": "https://en.wikipedia.org/wiki/Shahid_Afridi"
+        },
+        {
+          "text": "Finished his ODI career with 395 wickets.",
+          "source": "https://en.wikipedia.org/wiki/Shahid_Afridi"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Was the Player of the Final at the 2009 T20 World Cup at Lord's.",
+          "source": "https://en.wikipedia.org/wiki/Shahid_Afridi"
+        },
+        {
+          "text": "Captained Pakistan to the semi-final of the 2011 World Cup.",
+          "source": "https://en.wikipedia.org/wiki/Shahid_Afridi"
+        }
+      ],
+      "easy": [
+        {
+          "text": "Leg-spinner who became a big-hitting all-rounder.",
+          "source": "https://en.wikipedia.org/wiki/Shahid_Afridi"
+        },
+        {
+          "text": "Played over 8,000 ODI runs for Pakistan.",
+          "source": "https://en.wikipedia.org/wiki/Shahid_Afridi"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "Nicknamed Boom Boom.",
+          "source": "https://en.wikipedia.org/wiki/Shahid_Afridi"
+        },
+        {
+          "text": "Also called Lala by fans.",
+          "source": "https://en.wikipedia.org/wiki/Shahid_Afridi"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P040",
+    "name": "Shoaib Akhtar",
+    "country": "Pakistan",
+    "role": "Bowler",
+    "careerStatus": "retired",
+    "clues": {
+      "hard": [
+        {
+          "text": "Bowled the fastest recorded delivery at 161.3 km/h to Nick Knight at the 2003 World Cup.",
+          "source": "https://en.wikipedia.org/wiki/Shoaib_Akhtar"
+        },
+        {
+          "text": "Bowled Sachin Tendulkar first ball in a Test at Eden Gardens in 1999.",
+          "source": "https://en.wikipedia.org/wiki/Shoaib_Akhtar"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Took 178 wickets in Test cricket.",
+          "source": "https://en.wikipedia.org/wiki/Shoaib_Akhtar"
+        },
+        {
+          "text": "Played IPL for Kolkata Knight Riders in 2008.",
+          "source": "https://en.wikipedia.org/wiki/Shoaib_Akhtar"
+        }
+      ],
+      "easy": [
+        {
+          "text": "Famous for his long run-up and wild celebrations.",
+          "source": "https://en.wikipedia.org/wiki/Shoaib_Akhtar"
+        },
+        {
+          "text": "Retired from international cricket after the 2011 World Cup.",
+          "source": "https://en.wikipedia.org/wiki/Shoaib_Akhtar"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "Nicknamed the Rawalpindi Express.",
+          "source": "https://en.wikipedia.org/wiki/Shoaib_Akhtar"
+        },
+        {
+          "text": "Famous for celebrating wickets with arms spread like an aeroplane.",
+          "source": "https://en.wikipedia.org/wiki/Shoaib_Akhtar"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P041",
+    "name": "Wasim Akram",
+    "country": "Pakistan",
+    "role": "Bowler",
+    "careerStatus": "retired",
+    "clues": {
+      "hard": [
+        {
+          "text": "Took hat-tricks in successive Tests against Sri Lanka in 1999.",
+          "source": "https://en.wikipedia.org/wiki/Wasim_Akram"
+        },
+        {
+          "text": "Took 502 wickets in ODI cricket.",
+          "source": "https://en.wikipedia.org/wiki/Wasim_Akram"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Was the Player of the Match in the 1992 World Cup final.",
+          "source": "https://en.wikipedia.org/wiki/Wasim_Akram"
+        },
+        {
+          "text": "Served as KKR's bowling coach for several IPL seasons.",
+          "source": "https://en.wikipedia.org/wiki/Wasim_Akram"
+        }
+      ],
+      "easy": [
+        {
+          "text": "Master of reverse swing who formed a famous pair with Waqar Younis.",
+          "source": "https://en.wikipedia.org/wiki/Wasim_Akram"
+        },
+        {
+          "text": "Left-arm fast bowler from Lahore who took 414 Test wickets.",
+          "source": "https://en.wikipedia.org/wiki/Wasim_Akram"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "Nicknamed the Sultan of Swing.",
+          "source": "https://en.wikipedia.org/wiki/Wasim_Akram"
+        },
+        {
+          "text": "Pakistani left-arm fast-bowling legend and former captain.",
+          "source": "https://en.wikipedia.org/wiki/Wasim_Akram"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P068",
+    "name": "Imran Khan",
+    "country": "Pakistan",
+    "role": "All-rounder",
+    "careerStatus": "retired",
+    "clues": {
+      "hard": [
+        {
+          "text": "Finished with 362 Test wickets and 3,807 Test runs.",
+          "source": "https://en.wikipedia.org/wiki/Imran_Khan"
+        },
+        {
+          "text": "Was named a Wisden Cricketer of the Year in 1983.",
+          "source": "https://en.wikipedia.org/wiki/Imran_Khan"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Captained Pakistan to the 1992 World Cup title.",
+          "source": "https://en.wikipedia.org/wiki/Imran_Khan"
+        },
+        {
+          "text": "Founded a cancer hospital and later became Prime Minister of Pakistan.",
+          "source": "https://en.wikipedia.org/wiki/Imran_Khan"
+        }
+      ],
+      "easy": [
+        {
+          "text": "Swing bowler and hard-hitting all-rounder from Lahore.",
+          "source": "https://en.wikipedia.org/wiki/Imran_Khan"
+        },
+        {
+          "text": "Played county cricket for Sussex and Worcestershire.",
+          "source": "https://en.wikipedia.org/wiki/Imran_Khan"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "Nicknamed Kaptaan.",
+          "source": "https://en.wikipedia.org/wiki/Imran_Khan"
+        },
+        {
+          "text": "Legendary Pakistani all-rounder who became the country's Prime Minister.",
+          "source": "https://en.wikipedia.org/wiki/Imran_Khan"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P069",
+    "name": "Javed Miandad",
+    "country": "Pakistan",
+    "role": "Batter",
+    "careerStatus": "retired",
+    "clues": {
+      "hard": [
+        {
+          "text": "Scored 280 not out against India at Hyderabad in 1983.",
+          "source": "https://en.wikipedia.org/wiki/Javed_Miandad"
+        },
+        {
+          "text": "Hit a last-ball six off Chetan Sharma to win the 1986 Austral-Asia Cup final.",
+          "source": "https://en.wikipedia.org/wiki/Javed_Miandad"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Played in six World Cups, a record at the time.",
+          "source": "https://en.wikipedia.org/wiki/Javed_Miandad"
+        },
+        {
+          "text": "Averaged over 52 in Test cricket, one of the highest for Pakistan.",
+          "source": "https://en.wikipedia.org/wiki/Javed_Miandad"
+        }
+      ],
+      "easy": [
+        {
+          "text": "Right-handed middle-order batter with an unorthodox crouch.",
+          "source": "https://en.wikipedia.org/wiki/Javed_Miandad"
+        },
+        {
+          "text": "Known for his street-fighter competitiveness.",
+          "source": "https://en.wikipedia.org/wiki/Javed_Miandad"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "One of Pakistan's greatest batters, known for his combative spirit.",
+          "source": "https://en.wikipedia.org/wiki/Javed_Miandad"
+        },
+        {
+          "text": "Famous for a match-winning six at Sharjah in 1986.",
+          "source": "https://en.wikipedia.org/wiki/Javed_Miandad"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P070",
+    "name": "Misbah-ul-Haq",
+    "country": "Pakistan",
+    "role": "Batter",
+    "careerStatus": "retired",
+    "clues": {
+      "hard": [
+        {
+          "text": "Held the records for the fastest Test fifty (21 balls) and Test century (56 balls) after his 2014 innings against Australia.",
+          "source": "https://en.wikipedia.org/wiki/Misbah-ul-Haq"
+        },
+        {
+          "text": "Led Pakistan to the number one Test ranking in 2016.",
+          "source": "https://en.wikipedia.org/wiki/Misbah-ul-Haq"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Captained Pakistan at the 2011 World Cup semi-final.",
+          "source": "https://en.wikipedia.org/wiki/Misbah-ul-Haq"
+        },
+        {
+          "text": "Captained Islamabad United to the first PSL title in 2016.",
+          "source": "https://en.wikipedia.org/wiki/Misbah-ul-Haq"
+        }
+      ],
+      "easy": [
+        {
+          "text": "Right-handed middle-order batter known for his calm temperament.",
+          "source": "https://en.wikipedia.org/wiki/Misbah-ul-Haq"
+        },
+        {
+          "text": "Became a coach and selector after retiring.",
+          "source": "https://en.wikipedia.org/wiki/Misbah-ul-Haq"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "Known for his push-ups celebration after a hundred.",
+          "source": "https://en.wikipedia.org/wiki/Misbah-ul-Haq"
+        },
+        {
+          "text": "A calm, steadying presence in Pakistan's middle order.",
+          "source": "https://en.wikipedia.org/wiki/Misbah-ul-Haq"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P071",
+    "name": "Shaheen Afridi",
+    "country": "Pakistan",
+    "role": "Bowler",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Took 6 for 35 against Bangladesh at the 2019 World Cup as a teenager.",
+          "source": "https://en.wikipedia.org/wiki/Shaheen_Afridi"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Captained Pakistan in T20 internationals in the early 2020s.",
+          "source": "https://en.wikipedia.org/wiki/Shaheen_Afridi"
+        },
+        {
+          "text": "Won PSL titles with Lahore Qalandars as captain.",
+          "source": "https://en.wikipedia.org/wiki/Shaheen_Afridi"
+        }
+      ],
+      "easy": [
+        {
+          "text": "Left-arm fast bowler famous for his swinging yorkers.",
+          "source": "https://en.wikipedia.org/wiki/Shaheen_Afridi"
+        },
+        {
+          "text": "Plays for Lahore Qalandars in the PSL.",
+          "source": "https://en.wikipedia.org/wiki/Shaheen_Afridi"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "Known for his toe-crushing yorkers and inswing to right-handers.",
+          "source": "https://en.wikipedia.org/wiki/Shaheen_Afridi"
+        },
+        {
+          "text": "Pakistan's tall left-arm pace spearhead.",
+          "source": "https://en.wikipedia.org/wiki/Shaheen_Afridi"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P141",
+    "name": "Khushdil Shah",
+    "country": "Pakistan",
+    "role": "All-rounder",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Made his international debut for Pakistan in November 2019.",
+          "source": "https://en.wikipedia.org/wiki/Khushdil_Shah"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Played for Multan Sultans in the PSL.",
+          "source": "https://en.wikipedia.org/wiki/Khushdil_Shah"
+        },
+        {
+          "text": "Has bowled useful left-arm spin for Pakistan.",
+          "source": "https://en.wikipedia.org/wiki/Khushdil_Shah"
+        }
+      ],
+      "easy": [
+        {
+          "text": "A hard-hitting middle-order batter.",
+          "source": "https://en.wikipedia.org/wiki/Khushdil_Shah"
+        },
+        {
+          "text": "Represented Federally Administered Tribal Areas in domestic cricket.",
+          "source": "https://en.wikipedia.org/wiki/Khushdil_Shah"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "A Pakistani finisher known for his six-hitting in the PSL.",
+          "source": "https://en.wikipedia.org/wiki/Khushdil_Shah"
+        },
+        {
+          "text": "A left-handed power-hitter from the PSL circuit.",
+          "source": "https://en.wikipedia.org/wiki/Khushdil_Shah"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P142",
+    "name": "Kamran Ghulam",
+    "country": "Pakistan",
+    "role": "Batter",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Scored a century on Test debut against England in 2024.",
+          "source": "https://en.wikipedia.org/wiki/Kamran_Ghulam"
+        },
+        {
+          "text": "Was part of Pakistan's squad for the 2014 Under-19 World Cup.",
+          "source": "https://en.wikipedia.org/wiki/Kamran_Ghulam"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Played for Khyber Pakhtunkhwa in the Quaid-e-Azam Trophy.",
+          "source": "https://en.wikipedia.org/wiki/Kamran_Ghulam"
+        },
+        {
+          "text": "Considered Ravindra Jadeja his role model.",
+          "source": "https://en.wikipedia.org/wiki/Kamran_Ghulam"
+        }
+      ],
+      "easy": [
+        {
+          "text": "A right-handed top-order batter.",
+          "source": "https://en.wikipedia.org/wiki/Kamran_Ghulam"
+        },
+        {
+          "text": "A Pakistani batter who made his mark in first-class cricket.",
+          "source": "https://en.wikipedia.org/wiki/Kamran_Ghulam"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "A Pakistani batter who cites Ravindra Jadeja as his role model.",
+          "source": "https://en.wikipedia.org/wiki/Kamran_Ghulam"
+        },
+        {
+          "text": "A middle-order batter who scored a debut Test hundred.",
+          "source": "https://en.wikipedia.org/wiki/Kamran_Ghulam"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P146",
+    "name": "Asif Ali",
+    "country": "Pakistan",
+    "role": "Batter",
+    "careerStatus": "retired",
+    "clues": {
+      "hard": [
+        {
+          "text": "Announced his retirement from international cricket on 1 September 2025.",
+          "source": "https://en.wikipedia.org/wiki/Asif_Ali_(cricketer)"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Played for Lahore Qalandars in the PSL.",
+          "source": "https://en.wikipedia.org/wiki/Asif_Ali_(cricketer)"
+        },
+        {
+          "text": "Was part of Pakistan's 2021 T20 World Cup squad.",
+          "source": "https://en.wikipedia.org/wiki/Asif_Ali_(cricketer)"
+        }
+      ],
+      "easy": [
+        {
+          "text": "A right-handed power hitter.",
+          "source": "https://en.wikipedia.org/wiki/Asif_Ali_(cricketer)"
+        },
+        {
+          "text": "Represented Northern in first-class cricket.",
+          "source": "https://en.wikipedia.org/wiki/Asif_Ali_(cricketer)"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "A Pakistani finisher famous for clearing the ropes.",
+          "source": "https://en.wikipedia.org/wiki/Asif_Ali_(cricketer)"
+        },
+        {
+          "text": "A muscular middle-order hitter in the PSL.",
+          "source": "https://en.wikipedia.org/wiki/Asif_Ali_(cricketer)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P150",
+    "name": "Abrar Ahmed",
+    "country": "Pakistan",
+    "role": "Bowler",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Became the first Pakistani bowler to claim a ten-wicket haul on Test debut since 1995.",
+          "source": "https://en.wikipedia.org/wiki/Abrar_Ahmed"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Took 7 for 114 in his first Test innings against England in 2022.",
+          "source": "https://en.wikipedia.org/wiki/Abrar_Ahmed"
+        },
+        {
+          "text": "Made his Test debut in Multan in December 2022.",
+          "source": "https://en.wikipedia.org/wiki/Abrar_Ahmed"
+        }
+      ],
+      "easy": [
+        {
+          "text": "A leg-spin bowler from Pakistan.",
+          "source": "https://en.wikipedia.org/wiki/Abrar_Ahmed"
+        },
+        {
+          "text": "Known for his mystery variations.",
+          "source": "https://en.wikipedia.org/wiki/Abrar_Ahmed"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "A Pakistani leg-spinner who starred on Test debut in Multan.",
+          "source": "https://en.wikipedia.org/wiki/Abrar_Ahmed"
+        },
+        {
+          "text": "A wrist-spinner with a bag of variations.",
+          "source": "https://en.wikipedia.org/wiki/Abrar_Ahmed"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P151",
+    "name": "Abdullah Shafique",
+    "country": "Pakistan",
+    "role": "Batter",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Scored 113 against Sri Lanka at the 2023 World Cup.",
+          "source": "https://en.wikipedia.org/wiki/Abdullah_Shafique"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Turns out for Lahore Qalandars in the PSL.",
+          "source": "https://en.wikipedia.org/wiki/Abdullah_Shafique"
+        },
+        {
+          "text": "Opened the batting for Pakistan in all formats.",
+          "source": "https://en.wikipedia.org/wiki/Abdullah_Shafique"
+        }
+      ],
+      "easy": [
+        {
+          "text": "A right-handed opener for Pakistan.",
+          "source": "https://en.wikipedia.org/wiki/Abdullah_Shafique"
+        },
+        {
+          "text": "Previously played for Central Punjab and Balochistan.",
+          "source": "https://en.wikipedia.org/wiki/Abdullah_Shafique"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "A Pakistani opener who emerged from Central Punjab.",
+          "source": "https://en.wikipedia.org/wiki/Abdullah_Shafique"
+        },
+        {
+          "text": "A compact right-hander at the top of the order.",
+          "source": "https://en.wikipedia.org/wiki/Abdullah_Shafique"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P153",
+    "name": "Naseem Shah",
+    "country": "Pakistan",
+    "role": "Bowler",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Became the youngest bowler to take a hat-trick in a Test match.",
+          "source": "https://en.wikipedia.org/wiki/Naseem_Shah"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Was the second-youngest bowler to take a five-wicket haul in Tests, and the youngest pacer to do so.",
+          "source": "https://en.wikipedia.org/wiki/Naseem_Shah"
+        },
+        {
+          "text": "Made his international debut in November 2019 against Australia.",
+          "source": "https://en.wikipedia.org/wiki/Naseem_Shah"
+        }
+      ],
+      "easy": [
+        {
+          "text": "A young Pakistani pace sensation.",
+          "source": "https://en.wikipedia.org/wiki/Naseem_Shah"
+        },
+        {
+          "text": "One of the youngest fast bowlers ever to debut for Pakistan.",
+          "source": "https://en.wikipedia.org/wiki/Naseem_Shah"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "A teenage Pakistani quick who took a Test hat-trick.",
+          "source": "https://en.wikipedia.org/wiki/Naseem_Shah"
+        },
+        {
+          "text": "A slender right-arm pacer with a whippy action.",
+          "source": "https://en.wikipedia.org/wiki/Naseem_Shah"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P154",
+    "name": "Aamir Jamal",
+    "country": "Pakistan",
+    "role": "All-rounder",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Bowls right-arm fast-medium for Pakistan.",
+          "source": "https://en.wikipedia.org/wiki/Aamir_Jamal"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Was part of Pakistan's Test squads in the mid-2020s.",
+          "source": "https://en.wikipedia.org/wiki/Aamir_Jamal"
+        }
+      ],
+      "easy": [
+        {
+          "text": "A Pakistani seam bowler.",
+          "source": "https://en.wikipedia.org/wiki/Aamir_Jamal"
+        },
+        {
+          "text": "Known for his lower-order hitting.",
+          "source": "https://en.wikipedia.org/wiki/Aamir_Jamal"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "A Pakistani fast-bowling all-rounder.",
+          "source": "https://en.wikipedia.org/wiki/Aamir_Jamal"
+        },
+        {
+          "text": "A right-arm seamer who bats usefully.",
+          "source": "https://en.wikipedia.org/wiki/Aamir_Jamal"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P155",
+    "name": "Mohammad Hasnain",
+    "country": "Pakistan",
+    "role": "Bowler",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Has been clocked at over 150 km/h, making him one of the fastest bowlers in world cricket.",
+          "source": "https://en.wikipedia.org/wiki/Mohammad_Hasnain"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Has played for Pakistan since 2019.",
+          "source": "https://en.wikipedia.org/wiki/Mohammad_Hasnain"
+        },
+        {
+          "text": "Made his name as a teenage express quick.",
+          "source": "https://en.wikipedia.org/wiki/Mohammad_Hasnain"
+        }
+      ],
+      "easy": [
+        {
+          "text": "A slingy Pakistani speedster.",
+          "source": "https://en.wikipedia.org/wiki/Mohammad_Hasnain"
+        },
+        {
+          "text": "Known for his slingy, rapid action.",
+          "source": "https://en.wikipedia.org/wiki/Mohammad_Hasnain"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "A young Pakistani express quick.",
+          "source": "https://en.wikipedia.org/wiki/Mohammad_Hasnain"
+        },
+        {
+          "text": "A bowler who regularly touches 150 km/h.",
+          "source": "https://en.wikipedia.org/wiki/Mohammad_Hasnain"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P157",
+    "name": "Haris Rauf",
+    "country": "Pakistan",
+    "role": "Bowler",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Rose to fame through tape-ball cricket before playing in the PSL.",
+          "source": "https://en.wikipedia.org/wiki/Haris_Rauf"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Made his international debut in January 2020 against Bangladesh.",
+          "source": "https://en.wikipedia.org/wiki/Haris_Rauf"
+        },
+        {
+          "text": "Made his Test debut against England in December 2022.",
+          "source": "https://en.wikipedia.org/wiki/Haris_Rauf"
+        }
+      ],
+      "easy": [
+        {
+          "text": "A PSL star for Lahore Qalandars.",
+          "source": "https://en.wikipedia.org/wiki/Haris_Rauf"
+        },
+        {
+          "text": "A tearaway quick with a slingy action.",
+          "source": "https://en.wikipedia.org/wiki/Haris_Rauf"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "A Pakistani express quick who came through tape-ball cricket.",
+          "source": "https://en.wikipedia.org/wiki/Haris_Rauf"
+        },
+        {
+          "text": "One of the fastest bowlers in the PSL.",
+          "source": "https://en.wikipedia.org/wiki/Haris_Rauf"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P158",
+    "name": "Mohammad Haris",
+    "country": "Pakistan",
+    "role": "Wicketkeeper-Batter",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Replaced Babar Azam as captain of Peshawar Zalmi in December 2025.",
+          "source": "https://en.wikipedia.org/wiki/Mohammad_Haris"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Was nicknamed Mr Google in his Under-19 days.",
+          "source": "https://en.wikipedia.org/wiki/Mohammad_Haris"
+        },
+        {
+          "text": "Has been compared to Mohammad Yousuf for his batting technique.",
+          "source": "https://en.wikipedia.org/wiki/Mohammad_Haris"
+        }
+      ],
+      "easy": [
+        {
+          "text": "A right-handed wicketkeeper-batter who plays for Peshawar Zalmi.",
+          "source": "https://en.wikipedia.org/wiki/Mohammad_Haris"
+        },
+        {
+          "text": "Known for his aggressive batting style.",
+          "source": "https://en.wikipedia.org/wiki/Mohammad_Haris"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "A Pakistani keeper-batter compared to Mohammad Yousuf.",
+          "source": "https://en.wikipedia.org/wiki/Mohammad_Haris"
+        },
+        {
+          "text": "An attacking wicketkeeper from Peshawar Zalmi.",
+          "source": "https://en.wikipedia.org/wiki/Mohammad_Haris"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P159",
+    "name": "Saim Ayub",
+    "country": "Pakistan",
+    "role": "All-rounder",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Made his Pakistan debut as a teenager in 2023.",
+          "source": "https://en.wikipedia.org/wiki/Saim_Ayub"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Represents Karachi Whites in domestic cricket.",
+          "source": "https://en.wikipedia.org/wiki/Saim_Ayub"
+        },
+        {
+          "text": "Plays for Peshawar Zalmi in the PSL.",
+          "source": "https://en.wikipedia.org/wiki/Saim_Ayub"
+        }
+      ],
+      "easy": [
+        {
+          "text": "A left-handed opener.",
+          "source": "https://en.wikipedia.org/wiki/Saim_Ayub"
+        },
+        {
+          "text": "Bats left-handed and bowls right-arm off-break.",
+          "source": "https://en.wikipedia.org/wiki/Saim_Ayub"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "A young Pakistani opener from Karachi.",
+          "source": "https://en.wikipedia.org/wiki/Saim_Ayub"
+        },
+        {
+          "text": "An all-rounder who bowls off-break.",
+          "source": "https://en.wikipedia.org/wiki/Saim_Ayub"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P221",
+    "name": "Usman Qadir",
+    "country": "Pakistan",
+    "role": "Bowler",
+    "careerStatus": "retired",
+    "clues": {
+      "hard": [
+        {
+          "text": "Was part of the bronze medal-winning team at the 2010 Asian Games.",
+          "source": "https://en.wikipedia.org/wiki/Usman_Qadir"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Made his international debut for Pakistan in November 2020.",
+          "source": "https://en.wikipedia.org/wiki/Usman_Qadir"
+        },
+        {
+          "text": "Announced his retirement on 3 October 2024 at the age of 31.",
+          "source": "https://en.wikipedia.org/wiki/Usman_Qadir"
+        }
+      ],
+      "easy": [
+        {
+          "text": "A leg-spinner.",
+          "source": "https://en.wikipedia.org/wiki/Usman_Qadir"
+        },
+        {
+          "text": "Played in the PSL for several seasons.",
+          "source": "https://en.wikipedia.org/wiki/Usman_Qadir"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "The son of legendary leg-spinner Abdul Qadir.",
+          "source": "https://en.wikipedia.org/wiki/Usman_Qadir"
+        },
+        {
+          "text": "A Pakistani wrist-spinner.",
+          "source": "https://en.wikipedia.org/wiki/Usman_Qadir"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P223",
+    "name": "Saud Shakeel",
+    "country": "Pakistan",
+    "role": "Batter",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Became the first Pakistani batsman to score a Test double century in Sri Lanka, in July 2023.",
+          "source": "https://en.wikipedia.org/wiki/Saud_Shakeel"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Made his international and ODI debut for Pakistan in July 2021.",
+          "source": "https://en.wikipedia.org/wiki/Saud_Shakeel"
+        },
+        {
+          "text": "Was the captain of Pakistan at the 2014 Under-19 World Cup.",
+          "source": "https://en.wikipedia.org/wiki/Saud_Shakeel"
+        }
+      ],
+      "easy": [
+        {
+          "text": "Is the current vice-captain of the Pakistan Test team.",
+          "source": "https://en.wikipedia.org/wiki/Saud_Shakeel"
+        },
+        {
+          "text": "A left-handed Test middle-order batter.",
+          "source": "https://en.wikipedia.org/wiki/Saud_Shakeel"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "A Pakistani Test batter who made a double century in Sri Lanka.",
+          "source": "https://en.wikipedia.org/wiki/Saud_Shakeel"
+        },
+        {
+          "text": "A compact left-hander in the middle order.",
+          "source": "https://en.wikipedia.org/wiki/Saud_Shakeel"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P224",
+    "name": "Salman Ali Agha",
+    "country": "Pakistan",
+    "role": "All-rounder",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Captained Pakistan in T20I cricket.",
+          "source": "https://en.wikipedia.org/wiki/Salman_Ali_Agha"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Is the vice-captain of the Pakistan ODI team.",
+          "source": "https://en.wikipedia.org/wiki/Salman_Ali_Agha"
+        },
+        {
+          "text": "Made his international debut for Pakistan in July 2022.",
+          "source": "https://en.wikipedia.org/wiki/Salman_Ali_Agha"
+        }
+      ],
+      "easy": [
+        {
+          "text": "A right-handed middle-order batter and off-break bowler.",
+          "source": "https://en.wikipedia.org/wiki/Salman_Ali_Agha"
+        },
+        {
+          "text": "Plays for Karachi Kings in the PSL.",
+          "source": "https://en.wikipedia.org/wiki/Salman_Ali_Agha"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "A Pakistani off-spinning all-rounder.",
+          "source": "https://en.wikipedia.org/wiki/Salman_Ali_Agha"
+        },
+        {
+          "text": "Has led Pakistan in T20Is.",
+          "source": "https://en.wikipedia.org/wiki/Salman_Ali_Agha"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P245",
+    "name": "Sajid Khan",
+    "country": "Pakistan",
+    "role": "Bowler",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Made his international debut for Pakistan in April 2021.",
+          "source": "https://en.wikipedia.org/wiki/Sajid_Khan_(cricketer)"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Plays for Peshawar in domestic cricket.",
+          "source": "https://en.wikipedia.org/wiki/Sajid_Khan_(cricketer)"
+        },
+        {
+          "text": "A right-arm off-spinner.",
+          "source": "https://en.wikipedia.org/wiki/Sajid_Khan_(cricketer)"
+        }
+      ],
+      "easy": [
+        {
+          "text": "A Pakistani off-spinner.",
+          "source": "https://en.wikipedia.org/wiki/Sajid_Khan_(cricketer)"
+        },
+        {
+          "text": "Known for his drift and turn.",
+          "source": "https://en.wikipedia.org/wiki/Sajid_Khan_(cricketer)"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "A Peshawar spinner.",
+          "source": "https://en.wikipedia.org/wiki/Sajid_Khan_(cricketer)"
+        },
+        {
+          "text": "An off-spinner in the Pakistan Test setup.",
+          "source": "https://en.wikipedia.org/wiki/Sajid_Khan_(cricketer)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P255",
+    "name": "Haseebullah Khan",
+    "country": "Pakistan",
+    "role": "Wicketkeeper-Batter",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Plays for Balochistan in domestic cricket and Peshawar Zalmi in the PSL.",
+          "source": "https://en.wikipedia.org/wiki/Haseebullah_Khan"
+        }
+      ],
+      "medium": [
+        {
+          "text": "A left-handed wicketkeeper-batter.",
+          "source": "https://en.wikipedia.org/wiki/Haseebullah_Khan"
+        },
+        {
+          "text": "Represented Pakistan at Under-19 level.",
+          "source": "https://en.wikipedia.org/wiki/Haseebullah_Khan"
+        }
+      ],
+      "easy": [
+        {
+          "text": "One of Pakistan's young keeper-batters.",
+          "source": "https://en.wikipedia.org/wiki/Haseebullah_Khan"
+        },
+        {
+          "text": "Turns out for Peshawar Zalmi in the PSL.",
+          "source": "https://en.wikipedia.org/wiki/Haseebullah_Khan"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "A young Pakistani keeper from Balochistan.",
+          "source": "https://en.wikipedia.org/wiki/Haseebullah_Khan"
+        },
+        {
+          "text": "A Peshawar Zalmi wicketkeeper.",
+          "source": "https://en.wikipedia.org/wiki/Haseebullah_Khan"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P257",
+    "name": "Zaman Khan",
+    "country": "Pakistan",
+    "role": "Bowler",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Plays in the PSL for the Lahore Qalandars.",
+          "source": "https://en.wikipedia.org/wiki/Zaman_Khan"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Has a slingy, low-arm action.",
+          "source": "https://en.wikipedia.org/wiki/Zaman_Khan"
+        },
+        {
+          "text": "Has played for Pakistan in T20Is.",
+          "source": "https://en.wikipedia.org/wiki/Zaman_Khan"
+        }
+      ],
+      "easy": [
+        {
+          "text": "A right-arm quick from Pakistan.",
+          "source": "https://en.wikipedia.org/wiki/Zaman_Khan"
+        },
+        {
+          "text": "Known for his slingy yorkers.",
+          "source": "https://en.wikipedia.org/wiki/Zaman_Khan"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "Was part of Lahore Qalandars' PSL title wins.",
+          "source": "https://en.wikipedia.org/wiki/Zaman_Khan"
+        },
+        {
+          "text": "A Pakistani quick known for his yorkers.",
+          "source": "https://en.wikipedia.org/wiki/Zaman_Khan"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P335",
+    "name": "Saeed Ajmal",
+    "country": "Pakistan",
+    "role": "Bowler",
+    "careerStatus": "retired",
+    "clues": {
+      "hard": [
+        {
+          "text": "Was reported for a suspect bowling action in 2009 and later cleared.",
+          "source": "https://en.wikipedia.org/wiki/Saeed_Ajmal"
+        },
+        {
+          "text": "Represented Faisalabad and Khan Research Laboratories domestically.",
+          "source": "https://en.wikipedia.org/wiki/Saeed_Ajmal"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Made his ODI debut in July 2008 at age 30 and played his first Test a year later.",
+          "source": "https://en.wikipedia.org/wiki/Saeed_Ajmal"
+        },
+        {
+          "text": "Was ranked the number one ODI bowler in the world at his peak.",
+          "source": "https://en.wikipedia.org/wiki/Saeed_Ajmal"
+        }
+      ],
+      "easy": [
+        {
+          "text": "Pakistan's right-arm off-spinner.",
+          "source": "https://en.wikipedia.org/wiki/Saeed_Ajmal"
+        },
+        {
+          "text": "One of Pakistan's leading spinners of the 2010s.",
+          "source": "https://en.wikipedia.org/wiki/Saeed_Ajmal"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "Known for his doosra.",
+          "source": "https://en.wikipedia.org/wiki/Saeed_Ajmal"
+        },
+        {
+          "text": "A Pakistani off-spinner whose action was heavily scrutinised.",
+          "source": "https://en.wikipedia.org/wiki/Saeed_Ajmal"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P336",
+    "name": "Mohammad Amir",
+    "country": "Pakistan",
+    "role": "Bowler",
+    "careerStatus": "retired",
+    "clues": {
+      "hard": [
+        {
+          "text": "Was a member of the Pakistan teams that won the 2009 T20 World Cup and 2017 Champions Trophy.",
+          "source": "https://en.wikipedia.org/wiki/Mohammad_Amir"
+        },
+        {
+          "text": "Was pivotal in the 2017 Champions Trophy final.",
+          "source": "https://en.wikipedia.org/wiki/Mohammad_Amir"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Made his international debut at 17 during the 2009 T20 World Cup.",
+          "source": "https://en.wikipedia.org/wiki/Mohammad_Amir"
+        },
+        {
+          "text": "Was banned for five years for spot-fixing in 2010.",
+          "source": "https://en.wikipedia.org/wiki/Mohammad_Amir"
+        }
+      ],
+      "easy": [
+        {
+          "text": "A left-arm fast bowler from Lahore.",
+          "source": "https://en.wikipedia.org/wiki/Mohammad_Amir"
+        },
+        {
+          "text": "Known for his late swing.",
+          "source": "https://en.wikipedia.org/wiki/Mohammad_Amir"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "Returned to international cricket after a five-year spot-fixing ban.",
+          "source": "https://en.wikipedia.org/wiki/Mohammad_Amir"
+        },
+        {
+          "text": "A Pakistani left-arm quick who won the 2017 Champions Trophy.",
+          "source": "https://en.wikipedia.org/wiki/Mohammad_Amir"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P337",
+    "name": "Wahab Riaz",
+    "country": "Pakistan",
+    "role": "Bowler",
+    "careerStatus": "retired",
+    "clues": {
+      "hard": [
+        {
+          "text": "Was chief selector of Pakistan from November 2023 to July 2024.",
+          "source": "https://en.wikipedia.org/wiki/Wahab_Riaz"
+        },
+        {
+          "text": "Reached 154 km/h with the ball.",
+          "source": "https://en.wikipedia.org/wiki/Wahab_Riaz"
+        }
+      ],
+      "medium": [
+        {
+          "text": "His all-round performance at the 2015 World Cup earned him worldwide recognition.",
+          "source": "https://en.wikipedia.org/wiki/Wahab_Riaz"
+        },
+        {
+          "text": "Took 5 for 46 in the 2011 World Cup semi-final against India.",
+          "source": "https://en.wikipedia.org/wiki/Wahab_Riaz"
+        }
+      ],
+      "easy": [
+        {
+          "text": "A left-arm enforcer from Pakistan.",
+          "source": "https://en.wikipedia.org/wiki/Wahab_Riaz"
+        },
+        {
+          "text": "A right-handed batsman.",
+          "source": "https://en.wikipedia.org/wiki/Wahab_Riaz"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "A Pakistani left-arm enforcer with a famous spell to Shane Watson in 2015.",
+          "source": "https://en.wikipedia.org/wiki/Wahab_Riaz"
+        },
+        {
+          "text": "A fiery fast bowler from Lahore.",
+          "source": "https://en.wikipedia.org/wiki/Wahab_Riaz"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P338",
+    "name": "Azhar Ali",
+    "country": "Pakistan",
+    "role": "Batter",
+    "careerStatus": "retired",
+    "clues": {
+      "hard": [
+        {
+          "text": "Became the first centurion, double centurion and triple centurion in a day-night Test when he scored 302 against West Indies.",
+          "source": "https://en.wikipedia.org/wiki/Azhar_Ali"
+        },
+        {
+          "text": "Is part of the PCB's men's selection panel.",
+          "source": "https://en.wikipedia.org/wiki/Azhar_Ali"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Made his Test debut against Australia at Lord's in July 2010.",
+          "source": "https://en.wikipedia.org/wiki/Azhar_Ali"
+        },
+        {
+          "text": "Captained Pakistan in ODIs and Tests.",
+          "source": "https://en.wikipedia.org/wiki/Azhar_Ali"
+        }
+      ],
+      "easy": [
+        {
+          "text": "A right-handed Test top-order batter for Pakistan.",
+          "source": "https://en.wikipedia.org/wiki/Azhar_Ali"
+        },
+        {
+          "text": "A part-time leg-break bowler.",
+          "source": "https://en.wikipedia.org/wiki/Azhar_Ali"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "A Pakistani top-order batter who scored a 302 in a day-night Test.",
+          "source": "https://en.wikipedia.org/wiki/Azhar_Ali"
+        },
+        {
+          "text": "One of Pakistan's most experienced Test batters.",
+          "source": "https://en.wikipedia.org/wiki/Azhar_Ali"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P339",
+    "name": "Asad Shafiq",
+    "country": "Pakistan",
+    "role": "Batter",
+    "careerStatus": "retired",
+    "clues": {
+      "hard": [
+        {
+          "text": "Was named to the PCB's national selection committee.",
+          "source": "https://en.wikipedia.org/wiki/Asad_Shafiq"
+        },
+        {
+          "text": "Was among 33 Pakistan players given a central contract in August 2018.",
+          "source": "https://en.wikipedia.org/wiki/Asad_Shafiq"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Played for Pakistan between 2010 and 2020.",
+          "source": "https://en.wikipedia.org/wiki/Asad_Shafiq"
+        },
+        {
+          "text": "Was named in Sindh's squad for the 2019-20 Quaid-e-Azam Trophy.",
+          "source": "https://en.wikipedia.org/wiki/Asad_Shafiq"
+        }
+      ],
+      "easy": [
+        {
+          "text": "A right-handed batter for Pakistan.",
+          "source": "https://en.wikipedia.org/wiki/Asad_Shafiq"
+        },
+        {
+          "text": "Played for Karachi Kings in the PSL.",
+          "source": "https://en.wikipedia.org/wiki/Asad_Shafiq"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "A Pakistani Test middle-order batter of the 2010s.",
+          "source": "https://en.wikipedia.org/wiki/Asad_Shafiq"
+        },
+        {
+          "text": "A compact right-hander from Karachi.",
+          "source": "https://en.wikipedia.org/wiki/Asad_Shafiq"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P340",
+    "name": "Umar Akmal",
+    "country": "Pakistan",
+    "role": "Wicketkeeper-Batter",
+    "careerStatus": "retired",
+    "clues": {
+      "hard": [
+        {
+          "text": "Was banned by the PCB for eighteen months for not disclosing spot-fixing offers, until August 2021.",
+          "source": "https://en.wikipedia.org/wiki/Umar_Akmal"
+        },
+        {
+          "text": "Played for Pakistan between 2009 and 2019.",
+          "source": "https://en.wikipedia.org/wiki/Umar_Akmal"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Made his ODI debut on 1 August 2009 against Sri Lanka.",
+          "source": "https://en.wikipedia.org/wiki/Umar_Akmal"
+        },
+        {
+          "text": "Made his T20I debut on 12 August 2009 against Sri Lanka.",
+          "source": "https://en.wikipedia.org/wiki/Umar_Akmal"
+        }
+      ],
+      "easy": [
+        {
+          "text": "A right-handed batsman and part-time spinner.",
+          "source": "https://en.wikipedia.org/wiki/Umar_Akmal"
+        },
+        {
+          "text": "The younger brother of Kamran and Adnan Akmal.",
+          "source": "https://en.wikipedia.org/wiki/Umar_Akmal"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "A Pakistani middle-order batter banned for a spot-fixing disclosure offence.",
+          "source": "https://en.wikipedia.org/wiki/Umar_Akmal"
+        },
+        {
+          "text": "One of the Akmal brothers.",
+          "source": "https://en.wikipedia.org/wiki/Umar_Akmal"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P341",
+    "name": "Sarfaraz Ahmed",
+    "country": "Pakistan",
+    "role": "Wicketkeeper-Batter",
+    "careerStatus": "retired",
+    "clues": {
+      "hard": [
+        {
+          "text": "Captained Pakistan at Under-19 level to victory in the 2006 U19 World Cup.",
+          "source": "https://en.wikipedia.org/wiki/Sarfaraz_Ahmed"
+        },
+        {
+          "text": "Captained Pakistan across all three formats from 2016 to 2019.",
+          "source": "https://en.wikipedia.org/wiki/Sarfaraz_Ahmed"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Was part of Pakistan's squad that won the 2012 Asia Cup.",
+          "source": "https://en.wikipedia.org/wiki/Sarfaraz_Ahmed"
+        },
+        {
+          "text": "Captained Pakistan to the 2017 Champions Trophy title.",
+          "source": "https://en.wikipedia.org/wiki/Sarfaraz_Ahmed"
+        }
+      ],
+      "easy": [
+        {
+          "text": "A wicket-keeper batsman.",
+          "source": "https://en.wikipedia.org/wiki/Sarfaraz_Ahmed"
+        },
+        {
+          "text": "From Karachi.",
+          "source": "https://en.wikipedia.org/wiki/Sarfaraz_Ahmed"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "A Pakistani captain who lifted the 2017 Champions Trophy.",
+          "source": "https://en.wikipedia.org/wiki/Sarfaraz_Ahmed"
+        },
+        {
+          "text": "A short, vocal wicketkeeper from Karachi.",
+          "source": "https://en.wikipedia.org/wiki/Sarfaraz_Ahmed"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P342",
+    "name": "Imad Wasim",
+    "country": "Pakistan",
+    "role": "All-rounder",
+    "careerStatus": "retired",
+    "clues": {
+      "hard": [
+        {
+          "text": "Was a key member of the Pakistan team that won the 2017 Champions Trophy.",
+          "source": "https://en.wikipedia.org/wiki/Imad_Wasim"
+        },
+        {
+          "text": "Earned a PCB central contract for 2018-19.",
+          "source": "https://en.wikipedia.org/wiki/Imad_Wasim"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Played for Pakistan from 2015 to 2024.",
+          "source": "https://en.wikipedia.org/wiki/Imad_Wasim"
+        },
+        {
+          "text": "A T20 specialist who played for many franchises around the world.",
+          "source": "https://en.wikipedia.org/wiki/Imad_Wasim"
+        }
+      ],
+      "easy": [
+        {
+          "text": "A left-handed all-rounder.",
+          "source": "https://en.wikipedia.org/wiki/Imad_Wasim"
+        },
+        {
+          "text": "Bowls left-arm orthodox spin.",
+          "source": "https://en.wikipedia.org/wiki/Imad_Wasim"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "A Pakistani spin-bowling all-rounder.",
+          "source": "https://en.wikipedia.org/wiki/Imad_Wasim"
+        },
+        {
+          "text": "A T20 globetrotter from Pakistan.",
+          "source": "https://en.wikipedia.org/wiki/Imad_Wasim"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P343",
+    "name": "Shadab Khan",
+    "country": "Pakistan",
+    "role": "All-rounder",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Captains Islamabad United in the PSL.",
+          "source": "https://en.wikipedia.org/wiki/Shadab_Khan"
+        },
+        {
+          "text": "Is the vice-captain of Pakistan in T20Is.",
+          "source": "https://en.wikipedia.org/wiki/Shadab_Khan"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Was a member of the Pakistan squad that won the 2017 Champions Trophy.",
+          "source": "https://en.wikipedia.org/wiki/Shadab_Khan"
+        },
+        {
+          "text": "An all-rounder who bats right-handed and bowls leg-break.",
+          "source": "https://en.wikipedia.org/wiki/Shadab_Khan"
+        }
+      ],
+      "easy": [
+        {
+          "text": "A Pakistani leg-spinning all-rounder.",
+          "source": "https://en.wikipedia.org/wiki/Shadab_Khan"
+        },
+        {
+          "text": "Known for his leg-breaks and googlies.",
+          "source": "https://en.wikipedia.org/wiki/Shadab_Khan"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "A Pakistani leg-spinner and middle-order hitter.",
+          "source": "https://en.wikipedia.org/wiki/Shadab_Khan"
+        },
+        {
+          "text": "An Islamabad United captain.",
+          "source": "https://en.wikipedia.org/wiki/Shadab_Khan"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P344",
+    "name": "Imam-ul-Haq",
+    "country": "Pakistan",
+    "role": "Batter",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Became the second Pakistan batter and thirteenth overall to score a century on ODI debut.",
+          "source": "https://en.wikipedia.org/wiki/Imam-ul-Haq"
+        },
+        {
+          "text": "Was central-contracted by the PCB in 2018.",
+          "source": "https://en.wikipedia.org/wiki/Imam-ul-Haq"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Made his ODI debut against Sri Lanka.",
+          "source": "https://en.wikipedia.org/wiki/Imam-ul-Haq"
+        },
+        {
+          "text": "Is the nephew of former Pakistan captain Inzamam-ul-Haq.",
+          "source": "https://en.wikipedia.org/wiki/Imam-ul-Haq"
+        }
+      ],
+      "easy": [
+        {
+          "text": "A left-handed opener for the Pakistan ODI side.",
+          "source": "https://en.wikipedia.org/wiki/Imam-ul-Haq"
+        },
+        {
+          "text": "Opens for Peshawar Zalmi in the PSL.",
+          "source": "https://en.wikipedia.org/wiki/Imam-ul-Haq"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "A Pakistani opener who scored a century on ODI debut.",
+          "source": "https://en.wikipedia.org/wiki/Imam-ul-Haq"
+        },
+        {
+          "text": "Inzamam-ul-Haq's nephew.",
+          "source": "https://en.wikipedia.org/wiki/Imam-ul-Haq"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P345",
+    "name": "Mohammad Rizwan",
+    "country": "Pakistan",
+    "role": "Wicketkeeper-Batter",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Captains Rawalpindiz in the PSL and Khyber Pakhtunkhwa domestically.",
+          "source": "https://en.wikipedia.org/wiki/Mohammad_Rizwan"
+        },
+        {
+          "text": "Was previously captain of Pakistan in ODIs and vice-captain in Tests and T20Is.",
+          "source": "https://en.wikipedia.org/wiki/Mohammad_Rizwan"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Played for Lahore Qalandars in 2016-17 and Karachi Kings in 2018-20.",
+          "source": "https://en.wikipedia.org/wiki/Mohammad_Rizwan"
+        },
+        {
+          "text": "Captained Multan Sultans from 2021.",
+          "source": "https://en.wikipedia.org/wiki/Mohammad_Rizwan"
+        }
+      ],
+      "easy": [
+        {
+          "text": "A wicketkeeper-batter for Pakistan.",
+          "source": "https://en.wikipedia.org/wiki/Mohammad_Rizwan"
+        },
+        {
+          "text": "Known for his fitness and intensity.",
+          "source": "https://en.wikipedia.org/wiki/Mohammad_Rizwan"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "A Pakistani keeper who became captain in white-ball cricket.",
+          "source": "https://en.wikipedia.org/wiki/Mohammad_Rizwan"
+        },
+        {
+          "text": "A Multan Sultans leader in the PSL.",
+          "source": "https://en.wikipedia.org/wiki/Mohammad_Rizwan"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P346",
+    "name": "Sohail Tanvir",
+    "country": "Pakistan",
+    "role": "Bowler",
+    "careerStatus": "retired",
+    "clues": {
+      "hard": [
+        {
+          "text": "Was the first Purple Cap winner in the inaugural IPL.",
+          "source": "https://en.wikipedia.org/wiki/Sohail_Tanvir"
+        },
+        {
+          "text": "His best IPL figures of 6 for 14 lasted as a record for over a decade.",
+          "source": "https://en.wikipedia.org/wiki/Sohail_Tanvir"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Was a member of the Pakistan team that won the 2009 T20 World Cup.",
+          "source": "https://en.wikipedia.org/wiki/Sohail_Tanvir"
+        },
+        {
+          "text": "Known for his unorthodox left-arm action.",
+          "source": "https://en.wikipedia.org/wiki/Sohail_Tanvir"
+        }
+      ],
+      "easy": [
+        {
+          "text": "Played for the Rajasthan Royals in the IPL.",
+          "source": "https://en.wikipedia.org/wiki/Sohail_Tanvir"
+        },
+        {
+          "text": "A left-arm seamer.",
+          "source": "https://en.wikipedia.org/wiki/Sohail_Tanvir"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "A Pakistani quick with a slingy action.",
+          "source": "https://en.wikipedia.org/wiki/Sohail_Tanvir"
+        },
+        {
+          "text": "The first IPL Purple Cap winner.",
+          "source": "https://en.wikipedia.org/wiki/Sohail_Tanvir"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P347",
+    "name": "Yasir Shah",
+    "country": "Pakistan",
+    "role": "Bowler",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Is the joint-second fastest bowler in Test history to 100 wickets and the fastest to 200.",
+          "source": "https://en.wikipedia.org/wiki/Yasir_Shah"
+        },
+        {
+          "text": "Was the fastest Pakistani bowler to 50 Test wickets.",
+          "source": "https://en.wikipedia.org/wiki/Yasir_Shah"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Made his Test debut against Australia in the UAE in October 2014.",
+          "source": "https://en.wikipedia.org/wiki/Yasir_Shah"
+        },
+        {
+          "text": "Broke Clarrie Grimmett's record for the fastest to 200 Test wickets.",
+          "source": "https://en.wikipedia.org/wiki/Yasir_Shah"
+        }
+      ],
+      "easy": [
+        {
+          "text": "A right-arm leg-spinner.",
+          "source": "https://en.wikipedia.org/wiki/Yasir_Shah"
+        },
+        {
+          "text": "A Lahore Qalandars leg-spinner in the PSL.",
+          "source": "https://en.wikipedia.org/wiki/Yasir_Shah"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "A Pakistani leg-spinner who was briefly world number one.",
+          "source": "https://en.wikipedia.org/wiki/Yasir_Shah"
+        },
+        {
+          "text": "The fastest to 200 Test wickets at the time.",
+          "source": "https://en.wikipedia.org/wiki/Yasir_Shah"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P348",
+    "name": "Haris Sohail",
+    "country": "Pakistan",
+    "role": "Batter",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Received a PCB central contract in August 2018.",
+          "source": "https://en.wikipedia.org/wiki/Haris_Sohail"
+        },
+        {
+          "text": "Made his international debut for Pakistan in July 2013.",
+          "source": "https://en.wikipedia.org/wiki/Haris_Sohail"
+        }
+      ],
+      "medium": [
+        {
+          "text": "A left-handed batsman who occasionally bowls left-arm orthodox.",
+          "source": "https://en.wikipedia.org/wiki/Haris_Sohail"
+        },
+        {
+          "text": "Known for his attacking batting in the middle order.",
+          "source": "https://en.wikipedia.org/wiki/Haris_Sohail"
+        }
+      ],
+      "easy": [
+        {
+          "text": "A Pakistani middle-order batter.",
+          "source": "https://en.wikipedia.org/wiki/Haris_Sohail"
+        },
+        {
+          "text": "A left-handed batter for Pakistan.",
+          "source": "https://en.wikipedia.org/wiki/Haris_Sohail"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "A Pakistani left-hander in the white-ball middle order.",
+          "source": "https://en.wikipedia.org/wiki/Haris_Sohail"
+        },
+        {
+          "text": "An occasional left-arm spinner.",
+          "source": "https://en.wikipedia.org/wiki/Haris_Sohail"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P349",
+    "name": "Shan Masood",
+    "country": "Pakistan",
+    "role": "Batter",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Captained Pakistan in Test matches from 2023 to 2026.",
+          "source": "https://en.wikipedia.org/wiki/Shan_Masood"
+        },
+        {
+          "text": "Has captained Karachi Kings, Multan Sultans, Southern Punjab and Yorkshire.",
+          "source": "https://en.wikipedia.org/wiki/Shan_Masood"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Has played for Pakistan since 2013.",
+          "source": "https://en.wikipedia.org/wiki/Shan_Masood"
+        },
+        {
+          "text": "Was included among the PCB's centrally contracted players in 2018.",
+          "source": "https://en.wikipedia.org/wiki/Shan_Masood"
+        }
+      ],
+      "easy": [
+        {
+          "text": "A left-handed opener for the Pakistan Test side.",
+          "source": "https://en.wikipedia.org/wiki/Shan_Masood"
+        },
+        {
+          "text": "An opening batter for Pakistan.",
+          "source": "https://en.wikipedia.org/wiki/Shan_Masood"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "A Pakistani Test captain of the mid-2020s.",
+          "source": "https://en.wikipedia.org/wiki/Shan_Masood"
+        },
+        {
+          "text": "A left-handed opener who has played county cricket for Yorkshire.",
+          "source": "https://en.wikipedia.org/wiki/Shan_Masood"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P350",
+    "name": "Usman Shinwari",
+    "country": "Pakistan",
+    "role": "Bowler",
+    "careerStatus": "retired",
+    "clues": {
+      "hard": [
+        {
+          "text": "Took 5 for 9 in four overs to win the national T20 final for ZTBL in December 2013.",
+          "source": "https://en.wikipedia.org/wiki/Usman_Shinwari"
+        },
+        {
+          "text": "Played for ZTBL and Khan Research Laboratories in first-class cricket.",
+          "source": "https://en.wikipedia.org/wiki/Usman_Shinwari"
+        }
+      ],
+      "medium": [
+        {
+          "text": "A left-arm quick for Pakistan.",
+          "source": "https://en.wikipedia.org/wiki/Usman_Shinwari"
+        },
+        {
+          "text": "Was picked for the T20 series against Sri Lanka in the UAE.",
+          "source": "https://en.wikipedia.org/wiki/Usman_Shinwari"
+        }
+      ],
+      "easy": [
+        {
+          "text": "A Pakistani former international cricketer.",
+          "source": "https://en.wikipedia.org/wiki/Usman_Shinwari"
+        },
+        {
+          "text": "Known for his genuine pace.",
+          "source": "https://en.wikipedia.org/wiki/Usman_Shinwari"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "A Pakistani left-arm quick.",
+          "source": "https://en.wikipedia.org/wiki/Usman_Shinwari"
+        },
+        {
+          "text": "A ZTBL bowler in domestic cricket.",
+          "source": "https://en.wikipedia.org/wiki/Usman_Shinwari"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P351",
+    "name": "Rumman Raees",
+    "country": "Pakistan",
+    "role": "Bowler",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Plays for United Bank Limited and the Pakistan cricket team.",
+          "source": "https://en.wikipedia.org/wiki/Rumman_Raees"
+        },
+        {
+          "text": "Held a PCB central contract in 2018-19.",
+          "source": "https://en.wikipedia.org/wiki/Rumman_Raees"
+        }
+      ],
+      "medium": [
+        {
+          "text": "A left-arm seamer for Pakistan.",
+          "source": "https://en.wikipedia.org/wiki/Rumman_Raees"
+        },
+        {
+          "text": "Was part of the 2017 Champions Trophy-winning squad.",
+          "source": "https://en.wikipedia.org/wiki/Rumman_Raees"
+        }
+      ],
+      "easy": [
+        {
+          "text": "A Pakistani seamer.",
+          "source": "https://en.wikipedia.org/wiki/Rumman_Raees"
+        },
+        {
+          "text": "Known for his cutters.",
+          "source": "https://en.wikipedia.org/wiki/Rumman_Raees"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "A Pakistani left-arm medium-pacer.",
+          "source": "https://en.wikipedia.org/wiki/Rumman_Raees"
+        },
+        {
+          "text": "A UBL cricketer in domestic cricket.",
+          "source": "https://en.wikipedia.org/wiki/Rumman_Raees"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P352",
+    "name": "Zulfiqar Babar",
+    "country": "Pakistan",
+    "role": "Bowler",
+    "careerStatus": "retired",
+    "clues": {
+      "hard": [
+        {
+          "text": "Played for Pakistan from 2013 to 2016.",
+          "source": "https://en.wikipedia.org/wiki/Zulfiqar_Babar"
+        },
+        {
+          "text": "Was a left-arm orthodox spinner.",
+          "source": "https://en.wikipedia.org/wiki/Zulfiqar_Babar"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Was a late bloomer who reached international cricket in his mid-thirties.",
+          "source": "https://en.wikipedia.org/wiki/Zulfiqar_Babar"
+        },
+        {
+          "text": "Played domestic cricket for Multan.",
+          "source": "https://en.wikipedia.org/wiki/Zulfiqar_Babar"
+        }
+      ],
+      "easy": [
+        {
+          "text": "A left-arm spinner from Pakistan.",
+          "source": "https://en.wikipedia.org/wiki/Zulfiqar_Babar"
+        },
+        {
+          "text": "Known for his accuracy.",
+          "source": "https://en.wikipedia.org/wiki/Zulfiqar_Babar"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "A Pakistani left-arm spinner.",
+          "source": "https://en.wikipedia.org/wiki/Zulfiqar_Babar"
+        },
+        {
+          "text": "A Multan domestic cricketer.",
+          "source": "https://en.wikipedia.org/wiki/Zulfiqar_Babar"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P353",
+    "name": "Ehsan Adil",
+    "country": "Pakistan",
+    "role": "Bowler",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Played for Pakistan from 2013 to 2015 before moving to the United States in July 2023.",
+          "source": "https://en.wikipedia.org/wiki/Ehsan_Adil"
+        },
+        {
+          "text": "Represented Faisalabad Wolves, Habib Bank Limited and Pakistan Under-19.",
+          "source": "https://en.wikipedia.org/wiki/Ehsan_Adil"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Now plays for the United States national cricket team.",
+          "source": "https://en.wikipedia.org/wiki/Ehsan_Adil"
+        },
+        {
+          "text": "A right-hand bat and right-arm fast bowler.",
+          "source": "https://en.wikipedia.org/wiki/Ehsan_Adil"
+        }
+      ],
+      "easy": [
+        {
+          "text": "A Pakistani-born cricketer.",
+          "source": "https://en.wikipedia.org/wiki/Ehsan_Adil"
+        },
+        {
+          "text": "A seam bowler.",
+          "source": "https://en.wikipedia.org/wiki/Ehsan_Adil"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "A Pakistani fast bowler who later played for the USA.",
+          "source": "https://en.wikipedia.org/wiki/Ehsan_Adil"
+        },
+        {
+          "text": "A Habib Bank Limited product.",
+          "source": "https://en.wikipedia.org/wiki/Ehsan_Adil"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P354",
+    "name": "Aamer Yamin",
+    "country": "Pakistan",
+    "role": "All-rounder",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Was named in Pakistan's T20I squad for the 2015 series against England in the UAE.",
+          "source": "https://en.wikipedia.org/wiki/Aamer_Yamin"
+        },
+        {
+          "text": "Represented Lahore Qalandars in the second PSL edition.",
+          "source": "https://en.wikipedia.org/wiki/Aamer_Yamin"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Made his ODI debut for Pakistan against Zimbabwe on 1 October 2015.",
+          "source": "https://en.wikipedia.org/wiki/Aamer_Yamin"
+        },
+        {
+          "text": "Made his T20I debut against England on 30 November 2015.",
+          "source": "https://en.wikipedia.org/wiki/Aamer_Yamin"
+        }
+      ],
+      "easy": [
+        {
+          "text": "A Pakistani batting all-rounder.",
+          "source": "https://en.wikipedia.org/wiki/Aamer_Yamin"
+        },
+        {
+          "text": "Bowls right-arm medium for Pakistan.",
+          "source": "https://en.wikipedia.org/wiki/Aamer_Yamin"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "A Pakistani all-rounder in the mid-2010s.",
+          "source": "https://en.wikipedia.org/wiki/Aamer_Yamin"
+        },
+        {
+          "text": "A Sindh domestic player.",
+          "source": "https://en.wikipedia.org/wiki/Aamer_Yamin"
+        }
+      ]
+    }
+  }
+]

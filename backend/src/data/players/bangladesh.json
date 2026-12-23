@@ -1,0 +1,1412 @@
+[
+  {
+    "id": "P078",
+    "name": "Shakib Al Hasan",
+    "country": "Bangladesh",
+    "role": "All-rounder",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Is Bangladesh's leading wicket-taker in Tests and ODIs.",
+          "source": "https://en.wikipedia.org/wiki/Shakib_Al_Hasan"
+        },
+        {
+          "text": "Was the first Bangladeshi to take 100 Test wickets.",
+          "source": "https://en.wikipedia.org/wiki/Shakib_Al_Hasan"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Was banned for two years in 2019, one of them suspended, for failing to report corrupt approaches.",
+          "source": "https://en.wikipedia.org/wiki/Shakib_Al_Hasan"
+        },
+        {
+          "text": "Played for Kolkata Knight Riders and Sunrisers Hyderabad in the IPL.",
+          "source": "https://en.wikipedia.org/wiki/Shakib_Al_Hasan"
+        }
+      ],
+      "easy": [
+        {
+          "text": "Left-arm spin all-rounder.",
+          "source": "https://en.wikipedia.org/wiki/Shakib_Al_Hasan"
+        },
+        {
+          "text": "Captained Bangladesh in all formats.",
+          "source": "https://en.wikipedia.org/wiki/Shakib_Al_Hasan"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "Bangladesh's greatest all-rounder.",
+          "source": "https://en.wikipedia.org/wiki/Shakib_Al_Hasan"
+        },
+        {
+          "text": "Known for his canny left-arm spin and useful middle-order runs.",
+          "source": "https://en.wikipedia.org/wiki/Shakib_Al_Hasan"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P079",
+    "name": "Tamim Iqbal",
+    "country": "Bangladesh",
+    "role": "Batter",
+    "careerStatus": "retired",
+    "clues": {
+      "hard": [
+        {
+          "text": "Is Bangladesh's leading run-scorer in ODI cricket.",
+          "source": "https://en.wikipedia.org/wiki/Tamim_Iqbal"
+        },
+        {
+          "text": "Has scored more ODI centuries than any other Bangladeshi.",
+          "source": "https://en.wikipedia.org/wiki/Tamim_Iqbal"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Captained Bangladesh in ODI cricket.",
+          "source": "https://en.wikipedia.org/wiki/Tamim_Iqbal"
+        },
+        {
+          "text": "Opened the batting for more than 15 years.",
+          "source": "https://en.wikipedia.org/wiki/Tamim_Iqbal"
+        }
+      ],
+      "easy": [
+        {
+          "text": "Left-handed opener from Chittagong.",
+          "source": "https://en.wikipedia.org/wiki/Tamim_Iqbal"
+        },
+        {
+          "text": "Known for his aggressive starts.",
+          "source": "https://en.wikipedia.org/wiki/Tamim_Iqbal"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "One of Bangladesh's most prolific batters.",
+          "source": "https://en.wikipedia.org/wiki/Tamim_Iqbal"
+        },
+        {
+          "text": "A left-handed opener who led the team in white-ball cricket.",
+          "source": "https://en.wikipedia.org/wiki/Tamim_Iqbal"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P186",
+    "name": "Mahedi Hasan",
+    "country": "Bangladesh",
+    "role": "All-rounder",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Made his international debut for Bangladesh in February 2018.",
+          "source": "https://en.wikipedia.org/wiki/Mahedi_Hasan"
+        }
+      ],
+      "medium": [
+        {
+          "text": "An off-spinning all-rounder.",
+          "source": "https://en.wikipedia.org/wiki/Mahedi_Hasan"
+        }
+      ],
+      "easy": [
+        {
+          "text": "Plays for Khulna Division.",
+          "source": "https://en.wikipedia.org/wiki/Mahedi_Hasan"
+        },
+        {
+          "text": "Has played in the Bangladesh Premier League.",
+          "source": "https://en.wikipedia.org/wiki/Mahedi_Hasan"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "A Bangladeshi off-spinner who bats lower down.",
+          "source": "https://en.wikipedia.org/wiki/Mahedi_Hasan"
+        },
+        {
+          "text": "A Khulna Division product.",
+          "source": "https://en.wikipedia.org/wiki/Mahedi_Hasan"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P187",
+    "name": "Afif Hossain",
+    "country": "Bangladesh",
+    "role": "All-rounder",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Made his T20I debut against Sri Lanka on 15 February 2018.",
+          "source": "https://en.wikipedia.org/wiki/Afif_Hossain"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Was named in Bangladesh's T20I squad in February 2018.",
+          "source": "https://en.wikipedia.org/wiki/Afif_Hossain"
+        }
+      ],
+      "easy": [
+        {
+          "text": "A left-handed all-rounder for Bangladesh.",
+          "source": "https://en.wikipedia.org/wiki/Afif_Hossain"
+        },
+        {
+          "text": "Known for his aggressive middle-order batting.",
+          "source": "https://en.wikipedia.org/wiki/Afif_Hossain"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "A Bangladeshi middle-order hitter.",
+          "source": "https://en.wikipedia.org/wiki/Afif_Hossain"
+        },
+        {
+          "text": "A young left-hander with quick hands.",
+          "source": "https://en.wikipedia.org/wiki/Afif_Hossain"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P188",
+    "name": "Jaker Ali",
+    "country": "Bangladesh",
+    "role": "Wicketkeeper-Batter",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Is the current vice-captain of Bangladesh in T20I cricket.",
+          "source": "https://en.wikipedia.org/wiki/Jaker_Ali"
+        }
+      ],
+      "medium": [
+        {
+          "text": "A right-handed batter and wicket-keeper.",
+          "source": "https://en.wikipedia.org/wiki/Jaker_Ali"
+        },
+        {
+          "text": "Has been a regular in the Bangladesh T20I side.",
+          "source": "https://en.wikipedia.org/wiki/Jaker_Ali"
+        }
+      ],
+      "easy": [
+        {
+          "text": "Known for his finishing skills.",
+          "source": "https://en.wikipedia.org/wiki/Jaker_Ali"
+        },
+        {
+          "text": "Bats in the middle order for Bangladesh.",
+          "source": "https://en.wikipedia.org/wiki/Jaker_Ali"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "A Bangladeshi keeper-batter.",
+          "source": "https://en.wikipedia.org/wiki/Jaker_Ali"
+        },
+        {
+          "text": "A compact right-hander who keeps wicket.",
+          "source": "https://en.wikipedia.org/wiki/Jaker_Ali"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P196",
+    "name": "Mahmudul Hasan Joy",
+    "country": "Bangladesh",
+    "role": "Batter",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Made his List A debut for Bangladesh Krira Shikkha Protishtan in the 2018-19 Dhaka Premier Division Cricket League.",
+          "source": "https://en.wikipedia.org/wiki/Mahmudul_Hasan_Joy"
+        }
+      ],
+      "medium": [
+        {
+          "text": "A right-handed opener for Bangladesh.",
+          "source": "https://en.wikipedia.org/wiki/Mahmudul_Hasan_Joy"
+        },
+        {
+          "text": "Played for Bangladesh in Tests.",
+          "source": "https://en.wikipedia.org/wiki/Mahmudul_Hasan_Joy"
+        }
+      ],
+      "easy": [
+        {
+          "text": "Known for his patient batting.",
+          "source": "https://en.wikipedia.org/wiki/Mahmudul_Hasan_Joy"
+        },
+        {
+          "text": "A Bangladeshi opener.",
+          "source": "https://en.wikipedia.org/wiki/Mahmudul_Hasan_Joy"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "A compact right-hander from the BKSP pathway.",
+          "source": "https://en.wikipedia.org/wiki/Mahmudul_Hasan_Joy"
+        },
+        {
+          "text": "A Bangladesh Test opener.",
+          "source": "https://en.wikipedia.org/wiki/Mahmudul_Hasan_Joy"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P200",
+    "name": "Nahid Rana",
+    "country": "Bangladesh",
+    "role": "Bowler",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Has played for Rangpur Riders in the BPL since 2024.",
+          "source": "https://en.wikipedia.org/wiki/Nahid_Rana"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Has represented Bangladesh as a right-arm fast bowler since 2024.",
+          "source": "https://en.wikipedia.org/wiki/Nahid_Rana"
+        }
+      ],
+      "easy": [
+        {
+          "text": "One of the fastest bowlers to emerge from Bangladesh.",
+          "source": "https://en.wikipedia.org/wiki/Nahid_Rana"
+        },
+        {
+          "text": "Known for his pace and raw ability.",
+          "source": "https://en.wikipedia.org/wiki/Nahid_Rana"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "A young Bangladeshi express quick.",
+          "source": "https://en.wikipedia.org/wiki/Nahid_Rana"
+        },
+        {
+          "text": "A right-arm fast bowler from Bangladesh.",
+          "source": "https://en.wikipedia.org/wiki/Nahid_Rana"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P219",
+    "name": "Rishad Hossain",
+    "country": "Bangladesh",
+    "role": "Bowler",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Was the joint highest spin-bowling wicket-taker at the 2024 T20 World Cup.",
+          "source": "https://en.wikipedia.org/wiki/Rishad_Hossain"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Is from Nilphamari district.",
+          "source": "https://en.wikipedia.org/wiki/Rishad_Hossain"
+        },
+        {
+          "text": "Plays for Bangladesh in white-ball cricket.",
+          "source": "https://en.wikipedia.org/wiki/Rishad_Hossain"
+        }
+      ],
+      "easy": [
+        {
+          "text": "A right-handed batter and leg spinner.",
+          "source": "https://en.wikipedia.org/wiki/Rishad_Hossain"
+        },
+        {
+          "text": "Born in 2002.",
+          "source": "https://en.wikipedia.org/wiki/Rishad_Hossain"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "A young Bangladeshi leg-spinner.",
+          "source": "https://en.wikipedia.org/wiki/Rishad_Hossain"
+        },
+        {
+          "text": "A leg-spinner who impressed at the 2024 T20 World Cup.",
+          "source": "https://en.wikipedia.org/wiki/Rishad_Hossain"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P229",
+    "name": "Shoriful Islam",
+    "country": "Bangladesh",
+    "role": "Bowler",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Made his international debut for Bangladesh in March 2021.",
+          "source": "https://en.wikipedia.org/wiki/Shoriful_Islam"
+        }
+      ],
+      "medium": [
+        {
+          "text": "A left-arm fast-medium bowler.",
+          "source": "https://en.wikipedia.org/wiki/Shoriful_Islam"
+        },
+        {
+          "text": "Plays for Bangladesh in all formats.",
+          "source": "https://en.wikipedia.org/wiki/Shoriful_Islam"
+        }
+      ],
+      "easy": [
+        {
+          "text": "Known for his variations at the death.",
+          "source": "https://en.wikipedia.org/wiki/Shoriful_Islam"
+        },
+        {
+          "text": "One of Bangladesh's young pace options.",
+          "source": "https://en.wikipedia.org/wiki/Shoriful_Islam"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "A Bangladeshi left-arm seamer.",
+          "source": "https://en.wikipedia.org/wiki/Shoriful_Islam"
+        },
+        {
+          "text": "A young pace bowler in the Bangladesh side.",
+          "source": "https://en.wikipedia.org/wiki/Shoriful_Islam"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P230",
+    "name": "Towhid Hridoy",
+    "country": "Bangladesh",
+    "role": "Batter",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Was named vice-captain of Bangladesh's 2020 Under-19 World Cup squad.",
+          "source": "https://en.wikipedia.org/wiki/Towhid_Hridoy"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Made his first-class debut for Rajshahi Division in 2017.",
+          "source": "https://en.wikipedia.org/wiki/Towhid_Hridoy"
+        },
+        {
+          "text": "Made his T20 debut for Sylhet Sixers in the 2018-19 BPL.",
+          "source": "https://en.wikipedia.org/wiki/Towhid_Hridoy"
+        }
+      ],
+      "easy": [
+        {
+          "text": "A right-handed batter for Bangladesh.",
+          "source": "https://en.wikipedia.org/wiki/Towhid_Hridoy"
+        },
+        {
+          "text": "Came through Bangladesh's Under-19 system.",
+          "source": "https://en.wikipedia.org/wiki/Towhid_Hridoy"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "A young Bangladeshi batter from the BPL.",
+          "source": "https://en.wikipedia.org/wiki/Towhid_Hridoy"
+        },
+        {
+          "text": "A compact right-hander in the national white-ball setup.",
+          "source": "https://en.wikipedia.org/wiki/Towhid_Hridoy"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P265",
+    "name": "Tanzid Hasan",
+    "country": "Bangladesh",
+    "role": "Batter",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Has played for Bangladesh since 2023.",
+          "source": "https://en.wikipedia.org/wiki/Tanzid_Hasan"
+        }
+      ],
+      "medium": [
+        {
+          "text": "A left-handed opener for Bangladesh.",
+          "source": "https://en.wikipedia.org/wiki/Tanzid_Hasan"
+        },
+        {
+          "text": "An opener for Bangladesh.",
+          "source": "https://en.wikipedia.org/wiki/Tanzid_Hasan"
+        }
+      ],
+      "easy": [
+        {
+          "text": "Played for Bangladesh at the 2020 Under-19 World Cup.",
+          "source": "https://en.wikipedia.org/wiki/Tanzid_Hasan"
+        },
+        {
+          "text": "Came through the Bangladesh age-group system.",
+          "source": "https://en.wikipedia.org/wiki/Tanzid_Hasan"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "A Bangladeshi left-handed opener.",
+          "source": "https://en.wikipedia.org/wiki/Tanzid_Hasan"
+        },
+        {
+          "text": "A young top-order batter in the national side.",
+          "source": "https://en.wikipedia.org/wiki/Tanzid_Hasan"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P266",
+    "name": "Tanzim Hasan Sakib",
+    "country": "Bangladesh",
+    "role": "Bowler",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Plays for Sylhet Division in domestic cricket.",
+          "source": "https://en.wikipedia.org/wiki/Tanzim_Hasan_Sakib"
+        }
+      ],
+      "medium": [
+        {
+          "text": "A right-arm quick for Bangladesh.",
+          "source": "https://en.wikipedia.org/wiki/Tanzim_Hasan_Sakib"
+        },
+        {
+          "text": "Has featured for Bangladesh since 2023.",
+          "source": "https://en.wikipedia.org/wiki/Tanzim_Hasan_Sakib"
+        }
+      ],
+      "easy": [
+        {
+          "text": "A young fast bowler from Sylhet.",
+          "source": "https://en.wikipedia.org/wiki/Tanzim_Hasan_Sakib"
+        },
+        {
+          "text": "A right-arm quick.",
+          "source": "https://en.wikipedia.org/wiki/Tanzim_Hasan_Sakib"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "A Bangladeshi right-arm quick.",
+          "source": "https://en.wikipedia.org/wiki/Tanzim_Hasan_Sakib"
+        },
+        {
+          "text": "A fast bowler from Sylhet.",
+          "source": "https://en.wikipedia.org/wiki/Tanzim_Hasan_Sakib"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P408",
+    "name": "Mahmudullah",
+    "country": "Bangladesh",
+    "role": "All-rounder",
+    "careerStatus": "retired",
+    "clues": {
+      "hard": [
+        {
+          "text": "Captained the national team.",
+          "source": "https://en.wikipedia.org/wiki/Mahmudullah"
+        },
+        {
+          "text": "Has scored more than 10,000 runs and taken 150+ wickets in international cricket.",
+          "source": "https://en.wikipedia.org/wiki/Mahmudullah"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Plays for Dhaka Division domestically.",
+          "source": "https://en.wikipedia.org/wiki/Mahmudullah"
+        },
+        {
+          "text": "An all-rounder who bats in the lower or middle order and bowls off-spin.",
+          "source": "https://en.wikipedia.org/wiki/Mahmudullah"
+        }
+      ],
+      "easy": [
+        {
+          "text": "Known as Riyad.",
+          "source": "https://en.wikipedia.org/wiki/Mahmudullah"
+        },
+        {
+          "text": "Renowned for finishing close limited-overs games.",
+          "source": "https://en.wikipedia.org/wiki/Mahmudullah"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "A Bangladeshi all-rounder and former captain.",
+          "source": "https://en.wikipedia.org/wiki/Mahmudullah"
+        },
+        {
+          "text": "One of Bangladesh's most experienced players.",
+          "source": "https://en.wikipedia.org/wiki/Mahmudullah"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P409",
+    "name": "Mustafizur Rahman",
+    "country": "Bangladesh",
+    "role": "Bowler",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Has taken more wickets in the death overs of T20Is than any other bowler.",
+          "source": "https://en.wikipedia.org/wiki/Mustafizur_Rahman"
+        },
+        {
+          "text": "His career took off during the 2015 Bangladesh Premier League.",
+          "source": "https://en.wikipedia.org/wiki/Mustafizur_Rahman"
+        }
+      ],
+      "medium": [
+        {
+          "text": "A left-arm fast-medium bowler.",
+          "source": "https://en.wikipedia.org/wiki/Mustafizur_Rahman"
+        },
+        {
+          "text": "Recognised for his slower cutters.",
+          "source": "https://en.wikipedia.org/wiki/Mustafizur_Rahman"
+        }
+      ],
+      "easy": [
+        {
+          "text": "A Bangladeshi pace bowler.",
+          "source": "https://en.wikipedia.org/wiki/Mustafizur_Rahman"
+        },
+        {
+          "text": "Was part of the Sunrisers Hyderabad IPL-winning side in 2016.",
+          "source": "https://en.wikipedia.org/wiki/Mustafizur_Rahman"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "Known for his cutters.",
+          "source": "https://en.wikipedia.org/wiki/Mustafizur_Rahman"
+        },
+        {
+          "text": "A left-arm seamer from Bangladesh.",
+          "source": "https://en.wikipedia.org/wiki/Mustafizur_Rahman"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P410",
+    "name": "Mehidy Hasan Miraz",
+    "country": "Bangladesh",
+    "role": "All-rounder",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Took a five-wicket haul on Test debut against England in 2016.",
+          "source": "https://en.wikipedia.org/wiki/Mehidy_Hasan_Miraz"
+        }
+      ],
+      "medium": [
+        {
+          "text": "A bowling all-rounder, right-handed batter and right-arm off-break bowler.",
+          "source": "https://en.wikipedia.org/wiki/Mehidy_Hasan_Miraz"
+        }
+      ],
+      "easy": [
+        {
+          "text": "A Bangladeshi off-spin all-rounder.",
+          "source": "https://en.wikipedia.org/wiki/Mehidy_Hasan_Miraz"
+        },
+        {
+          "text": "Bats in the middle order.",
+          "source": "https://en.wikipedia.org/wiki/Mehidy_Hasan_Miraz"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "An off-spinner who bats in the middle order for Bangladesh.",
+          "source": "https://en.wikipedia.org/wiki/Mehidy_Hasan_Miraz"
+        },
+        {
+          "text": "One of Bangladesh's leading all-rounders.",
+          "source": "https://en.wikipedia.org/wiki/Mehidy_Hasan_Miraz"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P411",
+    "name": "Soumya Sarkar",
+    "country": "Bangladesh",
+    "role": "All-rounder",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Is the only batter to hit 2 sixes in the first over of a T20 World Cup match.",
+          "source": "https://en.wikipedia.org/wiki/Soumya_Sarkar"
+        },
+        {
+          "text": "Is the inventor of the 'Periscope' shot.",
+          "source": "https://en.wikipedia.org/wiki/Soumya_Sarkar"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Is the second-highest individual run-scorer for Bangladesh in an ODI innings.",
+          "source": "https://en.wikipedia.org/wiki/Soumya_Sarkar"
+        },
+        {
+          "text": "Plays for the Rangpur Riders in the BPL and Khulna Division domestically.",
+          "source": "https://en.wikipedia.org/wiki/Soumya_Sarkar"
+        }
+      ],
+      "easy": [
+        {
+          "text": "A left-handed batter and right-arm medium-fast bowler.",
+          "source": "https://en.wikipedia.org/wiki/Soumya_Sarkar"
+        },
+        {
+          "text": "Mainly an opening batter.",
+          "source": "https://en.wikipedia.org/wiki/Soumya_Sarkar"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "A Bangladeshi opener known for the periscope shot.",
+          "source": "https://en.wikipedia.org/wiki/Soumya_Sarkar"
+        },
+        {
+          "text": "A left-handed top-order batter and part-time seamer.",
+          "source": "https://en.wikipedia.org/wiki/Soumya_Sarkar"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P412",
+    "name": "Taskin Ahmed",
+    "country": "Bangladesh",
+    "role": "Bowler",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Has represented Bangladesh since 2014 and Dhaka Metropolis since 2011.",
+          "source": "https://en.wikipedia.org/wiki/Taskin_Ahmed"
+        },
+        {
+          "text": "Is signed to Dhaka Capitals in the BPL and Jaffna Kings in the LPL as of 2026.",
+          "source": "https://en.wikipedia.org/wiki/Taskin_Ahmed"
+        }
+      ],
+      "medium": [
+        {
+          "text": "A right-arm fast bowler.",
+          "source": "https://en.wikipedia.org/wiki/Taskin_Ahmed"
+        },
+        {
+          "text": "One of Bangladesh's leading quicks.",
+          "source": "https://en.wikipedia.org/wiki/Taskin_Ahmed"
+        }
+      ],
+      "easy": [
+        {
+          "text": "From Dhaka Metropolis domestically.",
+          "source": "https://en.wikipedia.org/wiki/Taskin_Ahmed"
+        },
+        {
+          "text": "Known for his pace.",
+          "source": "https://en.wikipedia.org/wiki/Taskin_Ahmed"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "A Bangladeshi fast bowler.",
+          "source": "https://en.wikipedia.org/wiki/Taskin_Ahmed"
+        },
+        {
+          "text": "A Dhaka Capitals seamer.",
+          "source": "https://en.wikipedia.org/wiki/Taskin_Ahmed"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P413",
+    "name": "Rubel Hossain",
+    "country": "Bangladesh",
+    "role": "Bowler",
+    "careerStatus": "retired",
+    "clues": {
+      "hard": [
+        {
+          "text": "Has the highest bowling average of any pace bowler with at least 2,000 deliveries in Test cricket.",
+          "source": "https://en.wikipedia.org/wiki/Rubel_Hossain"
+        },
+        {
+          "text": "Announced his retirement from Test cricket on 19 September 2022 and international cricket on 16 April 2026.",
+          "source": "https://en.wikipedia.org/wiki/Rubel_Hossain"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Made his international debut in January 2009 aged 19.",
+          "source": "https://en.wikipedia.org/wiki/Rubel_Hossain"
+        },
+        {
+          "text": "Has a slingy action similar to Lasith Malinga's.",
+          "source": "https://en.wikipedia.org/wiki/Rubel_Hossain"
+        }
+      ],
+      "easy": [
+        {
+          "text": "A right-arm quick from Bangladesh.",
+          "source": "https://en.wikipedia.org/wiki/Rubel_Hossain"
+        },
+        {
+          "text": "Known for his pace and slingy action.",
+          "source": "https://en.wikipedia.org/wiki/Rubel_Hossain"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "A Bangladeshi fast bowler with a Malinga-like action.",
+          "source": "https://en.wikipedia.org/wiki/Rubel_Hossain"
+        },
+        {
+          "text": "Played for Bangladesh in the 2015 World Cup.",
+          "source": "https://en.wikipedia.org/wiki/Rubel_Hossain"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P414",
+    "name": "Nasir Hossain",
+    "country": "Bangladesh",
+    "role": "All-rounder",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Represents Rangpur Division at domestic level.",
+          "source": "https://en.wikipedia.org/wiki/Nasir_Hossain"
+        },
+        {
+          "text": "Made his international debut for Bangladesh in August 2011.",
+          "source": "https://en.wikipedia.org/wiki/Nasir_Hossain"
+        }
+      ],
+      "medium": [
+        {
+          "text": "A right-handed batting all-rounder.",
+          "source": "https://en.wikipedia.org/wiki/Nasir_Hossain"
+        },
+        {
+          "text": "Bowled off-spin for Bangladesh.",
+          "source": "https://en.wikipedia.org/wiki/Nasir_Hossain"
+        }
+      ],
+      "easy": [
+        {
+          "text": "A Bangladeshi international.",
+          "source": "https://en.wikipedia.org/wiki/Nasir_Hossain"
+        },
+        {
+          "text": "Known for his middle-order batting.",
+          "source": "https://en.wikipedia.org/wiki/Nasir_Hossain"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "A Rangpur Division cricketer.",
+          "source": "https://en.wikipedia.org/wiki/Nasir_Hossain"
+        },
+        {
+          "text": "A Bangladeshi all-rounder of the 2010s.",
+          "source": "https://en.wikipedia.org/wiki/Nasir_Hossain"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P415",
+    "name": "Mominul Haque",
+    "country": "Bangladesh",
+    "role": "Batter",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Has over 5,000 Test runs, the third-highest for Bangladesh as of May 2026.",
+          "source": "https://en.wikipedia.org/wiki/Mominul_Haque"
+        },
+        {
+          "text": "Served as Test captain from 2019 to 2022.",
+          "source": "https://en.wikipedia.org/wiki/Mominul_Haque"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Began his first-class career with Dhaka Division in the National Cricket League.",
+          "source": "https://en.wikipedia.org/wiki/Mominul_Haque"
+        },
+        {
+          "text": "Has represented the national team since 2012.",
+          "source": "https://en.wikipedia.org/wiki/Mominul_Haque"
+        }
+      ],
+      "easy": [
+        {
+          "text": "A left-handed batter.",
+          "source": "https://en.wikipedia.org/wiki/Mominul_Haque"
+        },
+        {
+          "text": "A specialist Test batter for Bangladesh.",
+          "source": "https://en.wikipedia.org/wiki/Mominul_Haque"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "A former Bangladesh Test captain.",
+          "source": "https://en.wikipedia.org/wiki/Mominul_Haque"
+        },
+        {
+          "text": "A compact left-hander in the middle order.",
+          "source": "https://en.wikipedia.org/wiki/Mominul_Haque"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P416",
+    "name": "Sabbir Rahman",
+    "country": "Bangladesh",
+    "role": "Batter",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Was the highest run scorer for a Test-playing nation at the 2016 Asia Cup and man of the tournament.",
+          "source": "https://en.wikipedia.org/wiki/Sabbir_Rahman"
+        },
+        {
+          "text": "Made his international debut in February 2014.",
+          "source": "https://en.wikipedia.org/wiki/Sabbir_Rahman"
+        }
+      ],
+      "medium": [
+        {
+          "text": "From Rajshahi and plays for Rajshahi Division.",
+          "source": "https://en.wikipedia.org/wiki/Sabbir_Rahman"
+        },
+        {
+          "text": "A batter who occasionally bowls leg spin.",
+          "source": "https://en.wikipedia.org/wiki/Sabbir_Rahman"
+        }
+      ],
+      "easy": [
+        {
+          "text": "A Bangladeshi middle-order batter.",
+          "source": "https://en.wikipedia.org/wiki/Sabbir_Rahman"
+        },
+        {
+          "text": "A handy leg-spinner.",
+          "source": "https://en.wikipedia.org/wiki/Sabbir_Rahman"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "A Rajshahi cricketer.",
+          "source": "https://en.wikipedia.org/wiki/Sabbir_Rahman"
+        },
+        {
+          "text": "An attacking Bangladeshi batter.",
+          "source": "https://en.wikipedia.org/wiki/Sabbir_Rahman"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P417",
+    "name": "Mosaddek Hossain",
+    "country": "Bangladesh",
+    "role": "All-rounder",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Made his international debut in January 2016.",
+          "source": "https://en.wikipedia.org/wiki/Mosaddek_Hossain"
+        },
+        {
+          "text": "Plays for Barisal Division in domestic cricket.",
+          "source": "https://en.wikipedia.org/wiki/Mosaddek_Hossain"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Has represented Bangladesh in all three formats.",
+          "source": "https://en.wikipedia.org/wiki/Mosaddek_Hossain"
+        },
+        {
+          "text": "A batting all-rounder who bowls off-spin.",
+          "source": "https://en.wikipedia.org/wiki/Mosaddek_Hossain"
+        }
+      ],
+      "easy": [
+        {
+          "text": "A Bangladeshi cricketer.",
+          "source": "https://en.wikipedia.org/wiki/Mosaddek_Hossain"
+        },
+        {
+          "text": "Known for his lower-order hitting.",
+          "source": "https://en.wikipedia.org/wiki/Mosaddek_Hossain"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "A Barisal Division player.",
+          "source": "https://en.wikipedia.org/wiki/Mosaddek_Hossain"
+        },
+        {
+          "text": "A Bangladesh all-rounder of the 2010s.",
+          "source": "https://en.wikipedia.org/wiki/Mosaddek_Hossain"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P418",
+    "name": "Anamul Haque",
+    "country": "Bangladesh",
+    "role": "Wicketkeeper-Batter",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Is the first player to score 1,000 runs and the most runs in a single List-A tournament.",
+          "source": "https://en.wikipedia.org/wiki/Anamul_Haque"
+        },
+        {
+          "text": "A wicket-keeper and right-handed batsman.",
+          "source": "https://en.wikipedia.org/wiki/Anamul_Haque"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Played for Khulna Division at domestic level.",
+          "source": "https://en.wikipedia.org/wiki/Anamul_Haque"
+        },
+        {
+          "text": "Played in the 2015 World Cup for Bangladesh.",
+          "source": "https://en.wikipedia.org/wiki/Anamul_Haque"
+        }
+      ],
+      "easy": [
+        {
+          "text": "A Bangladeshi keeper-batter.",
+          "source": "https://en.wikipedia.org/wiki/Anamul_Haque"
+        },
+        {
+          "text": "An opener in white-ball cricket.",
+          "source": "https://en.wikipedia.org/wiki/Anamul_Haque"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "A Bangladeshi wicketkeeper-batter.",
+          "source": "https://en.wikipedia.org/wiki/Anamul_Haque"
+        },
+        {
+          "text": "A right-handed top-order batter.",
+          "source": "https://en.wikipedia.org/wiki/Anamul_Haque"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P419",
+    "name": "Imrul Kayes",
+    "country": "Bangladesh",
+    "role": "Batter",
+    "careerStatus": "retired",
+    "clues": {
+      "hard": [
+        {
+          "text": "Was a former captain of Comilla Victorians.",
+          "source": "https://en.wikipedia.org/wiki/Imrul_Kayes"
+        },
+        {
+          "text": "Played for Khulna Division as a left-handed batsman and occasional wicket-keeper.",
+          "source": "https://en.wikipedia.org/wiki/Imrul_Kayes"
+        }
+      ],
+      "medium": [
+        {
+          "text": "A former Bangladeshi international.",
+          "source": "https://en.wikipedia.org/wiki/Imrul_Kayes"
+        },
+        {
+          "text": "Opened the batting for Bangladesh in Tests and ODIs.",
+          "source": "https://en.wikipedia.org/wiki/Imrul_Kayes"
+        }
+      ],
+      "easy": [
+        {
+          "text": "A left-handed batter.",
+          "source": "https://en.wikipedia.org/wiki/Imrul_Kayes"
+        },
+        {
+          "text": "An occasional wicketkeeper.",
+          "source": "https://en.wikipedia.org/wiki/Imrul_Kayes"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "A Khulna Division opener.",
+          "source": "https://en.wikipedia.org/wiki/Imrul_Kayes"
+        },
+        {
+          "text": "A Bangladeshi left-hander of the 2010s.",
+          "source": "https://en.wikipedia.org/wiki/Imrul_Kayes"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P420",
+    "name": "Junaid Siddique",
+    "country": "Bangladesh",
+    "role": "Batter",
+    "careerStatus": "retired",
+    "clues": {
+      "hard": [
+        {
+          "text": "Made his Test and ODI debuts during the 2007-08 tour of New Zealand.",
+          "source": "https://en.wikipedia.org/wiki/Junaid_Siddique"
+        },
+        {
+          "text": "Played for Rajshahi Division from 2003-04 through 2006-07.",
+          "source": "https://en.wikipedia.org/wiki/Junaid_Siddique"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Nicknamed Imrose.",
+          "source": "https://en.wikipedia.org/wiki/Junaid_Siddique"
+        },
+        {
+          "text": "A left-handed batsman and occasional right-arm off-break bowler.",
+          "source": "https://en.wikipedia.org/wiki/Junaid_Siddique"
+        }
+      ],
+      "easy": [
+        {
+          "text": "A Bangladeshi cricketer.",
+          "source": "https://en.wikipedia.org/wiki/Junaid_Siddique"
+        },
+        {
+          "text": "A top-order batter.",
+          "source": "https://en.wikipedia.org/wiki/Junaid_Siddique"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "A Rajshahi Division batter.",
+          "source": "https://en.wikipedia.org/wiki/Junaid_Siddique"
+        },
+        {
+          "text": "A Bangladeshi opener of the 2000s.",
+          "source": "https://en.wikipedia.org/wiki/Junaid_Siddique"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P421",
+    "name": "Shafiul Islam",
+    "country": "Bangladesh",
+    "role": "Bowler",
+    "careerStatus": "retired",
+    "clues": {
+      "hard": [
+        {
+          "text": "Has played for Rajshahi Division since 2006.",
+          "source": "https://en.wikipedia.org/wiki/Shafiul_Islam"
+        },
+        {
+          "text": "A right-arm fast-medium bowler.",
+          "source": "https://en.wikipedia.org/wiki/Shafiul_Islam"
+        }
+      ],
+      "medium": [
+        {
+          "text": "A Bangladeshi cricketer.",
+          "source": "https://en.wikipedia.org/wiki/Shafiul_Islam"
+        },
+        {
+          "text": "Played in the 2011 World Cup.",
+          "source": "https://en.wikipedia.org/wiki/Shafiul_Islam"
+        }
+      ],
+      "easy": [
+        {
+          "text": "A seam bowler.",
+          "source": "https://en.wikipedia.org/wiki/Shafiul_Islam"
+        },
+        {
+          "text": "Known for his swing.",
+          "source": "https://en.wikipedia.org/wiki/Shafiul_Islam"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "A Rajshahi Division seamer.",
+          "source": "https://en.wikipedia.org/wiki/Shafiul_Islam"
+        },
+        {
+          "text": "A Bangladeshi pace bowler of the 2010s.",
+          "source": "https://en.wikipedia.org/wiki/Shafiul_Islam"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P422",
+    "name": "Al-Amin Hossain",
+    "country": "Bangladesh",
+    "role": "Bowler",
+    "careerStatus": "retired",
+    "clues": {
+      "hard": [
+        {
+          "text": "Made his international debut for Bangladesh in February 2014.",
+          "source": "https://en.wikipedia.org/wiki/Al-Amin_Hossain"
+        },
+        {
+          "text": "Sometimes known mononymously as Al-Amin.",
+          "source": "https://en.wikipedia.org/wiki/Al-Amin_Hossain"
+        }
+      ],
+      "medium": [
+        {
+          "text": "A right-arm fast-medium bowler.",
+          "source": "https://en.wikipedia.org/wiki/Al-Amin_Hossain"
+        },
+        {
+          "text": "Played in the BPL for several teams.",
+          "source": "https://en.wikipedia.org/wiki/Al-Amin_Hossain"
+        }
+      ],
+      "easy": [
+        {
+          "text": "A Bangladeshi seamer.",
+          "source": "https://en.wikipedia.org/wiki/Al-Amin_Hossain"
+        },
+        {
+          "text": "Known for his pace.",
+          "source": "https://en.wikipedia.org/wiki/Al-Amin_Hossain"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "A Bangladeshi fast bowler.",
+          "source": "https://en.wikipedia.org/wiki/Al-Amin_Hossain"
+        },
+        {
+          "text": "A right-arm quick in the national setup.",
+          "source": "https://en.wikipedia.org/wiki/Al-Amin_Hossain"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P423",
+    "name": "Taijul Islam",
+    "country": "Bangladesh",
+    "role": "Bowler",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Has taken the most wickets in Test matches for Bangladesh.",
+          "source": "https://en.wikipedia.org/wiki/Taijul_Islam"
+        },
+        {
+          "text": "Took a hat-trick on ODI debut.",
+          "source": "https://en.wikipedia.org/wiki/Taijul_Islam"
+        }
+      ],
+      "medium": [
+        {
+          "text": "A left-arm orthodox spin bowler and left-handed batter.",
+          "source": "https://en.wikipedia.org/wiki/Taijul_Islam"
+        },
+        {
+          "text": "Plays for Rajshahi Division.",
+          "source": "https://en.wikipedia.org/wiki/Taijul_Islam"
+        }
+      ],
+      "easy": [
+        {
+          "text": "A Bangladeshi spinner.",
+          "source": "https://en.wikipedia.org/wiki/Taijul_Islam"
+        },
+        {
+          "text": "A specialist Test bowler.",
+          "source": "https://en.wikipedia.org/wiki/Taijul_Islam"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "Bangladesh's leading Test wicket-taker.",
+          "source": "https://en.wikipedia.org/wiki/Taijul_Islam"
+        },
+        {
+          "text": "A left-arm spinner from Bangladesh.",
+          "source": "https://en.wikipedia.org/wiki/Taijul_Islam"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P424",
+    "name": "Shuvagata Hom",
+    "country": "Bangladesh",
+    "role": "All-rounder",
+    "careerStatus": "retired",
+    "clues": {
+      "hard": [
+        {
+          "text": "Represents Mymensingh Division in first-class and List A cricket and Rajshahi Division in T20s.",
+          "source": "https://en.wikipedia.org/wiki/Shuvagata_Hom"
+        },
+        {
+          "text": "Made his ODI debut for Bangladesh in 2011 against Zimbabwe at Harare.",
+          "source": "https://en.wikipedia.org/wiki/Shuvagata_Hom"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Made his Test debut against West Indies in September 2014.",
+          "source": "https://en.wikipedia.org/wiki/Shuvagata_Hom"
+        },
+        {
+          "text": "Made his T20I debut against Zimbabwe on 15 January 2016.",
+          "source": "https://en.wikipedia.org/wiki/Shuvagata_Hom"
+        }
+      ],
+      "easy": [
+        {
+          "text": "A right-handed batsman.",
+          "source": "https://en.wikipedia.org/wiki/Shuvagata_Hom"
+        },
+        {
+          "text": "Bowls off-spin.",
+          "source": "https://en.wikipedia.org/wiki/Shuvagata_Hom"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "A Bangladeshi off-spinning all-rounder.",
+          "source": "https://en.wikipedia.org/wiki/Shuvagata_Hom"
+        },
+        {
+          "text": "From Mymensingh in domestic cricket.",
+          "source": "https://en.wikipedia.org/wiki/Shuvagata_Hom"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P425",
+    "name": "Arafat Sunny",
+    "country": "Bangladesh",
+    "role": "Bowler",
+    "careerStatus": "retired",
+    "clues": {
+      "hard": [
+        {
+          "text": "Was suspended from bowling in international cricket due to an illegal action.",
+          "source": "https://en.wikipedia.org/wiki/Arafat_Sunny"
+        },
+        {
+          "text": "Made his debut for Dhaka Division in the 2001-02 season.",
+          "source": "https://en.wikipedia.org/wiki/Arafat_Sunny"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Was selected in Bangladesh's squad for the 2016 World Twenty20.",
+          "source": "https://en.wikipedia.org/wiki/Arafat_Sunny"
+        },
+        {
+          "text": "A left-handed batsman and slow left-arm orthodox bowler.",
+          "source": "https://en.wikipedia.org/wiki/Arafat_Sunny"
+        }
+      ],
+      "easy": [
+        {
+          "text": "A Bangladeshi spinner.",
+          "source": "https://en.wikipedia.org/wiki/Arafat_Sunny"
+        },
+        {
+          "text": "Plays first-class cricket for Dhaka Metropolis.",
+          "source": "https://en.wikipedia.org/wiki/Arafat_Sunny"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "A left-arm spinner from Bangladesh.",
+          "source": "https://en.wikipedia.org/wiki/Arafat_Sunny"
+        },
+        {
+          "text": "Played for the Chittagong Kings in T20 cricket.",
+          "source": "https://en.wikipedia.org/wiki/Arafat_Sunny"
+        }
+      ]
+    }
+  }
+]

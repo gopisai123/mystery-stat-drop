@@ -4,7 +4,7 @@ Multiplayer cricket guessing game with a Next.js client and server-authoritative
 
 ## Project overview
 
-Mystery Stat-Drop lets friends join a four-letter room, split into two teams, and race to identify cricket players from progressively easier clues. The backend owns membership, teams, rounds, buzz arbitration, answers, scoring, timers, and match completion. The root `players.json` is the sole player and clue dataset.
+Mystery Stat-Drop lets friends join a four-letter room, split into two teams, and race to identify cricket players from progressively easier clues. The backend owns membership, teams, rounds, buzz arbitration, answers, scoring, timers, and match completion. The country-wise dataset in `backend/src/data/players/` is the sole player and clue source.
 
 ## Technology stack
 
@@ -19,7 +19,7 @@ Mystery Stat-Drop lets friends join a four-letter room, split into two teams, an
 
 - `frontend/` - Next.js user interface
 - `backend/` - Express and Socket.IO game server
-- `players.json` - read-only source of player names and clues
+- `backend/src/data/players/` - read-only player and clue dataset, split by country
 - `backend/src/game/` - clue, buzz, answer, and scoring logic
 - `backend/src/rooms/` - room membership and lifecycle
 - `backend/src/sockets/` - Socket.IO events and server authority
@@ -64,7 +64,7 @@ pnpm start:vinext # preview the built Worker locally
 
 The original Node/Express/Socket.IO server still runs with `pnpm dev` in `backend`, but the frontend now speaks the Cloudflare WebSocket protocol, so the two are not interchangeable.
 
-`players.json` remains at the repository root and is bundled read-only into the backend Worker. Do not expose it through the frontend or a public static route.
+The player dataset lives in `backend/src/data/players/` (one JSON file per country plus `others.json`) and is bundled read-only into the backend Worker by `backend/src/data/players.ts`. Do not expose it through the frontend or a public static route.
 
 ## How to play
 

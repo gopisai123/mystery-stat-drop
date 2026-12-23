@@ -1,0 +1,1587 @@
+[
+  {
+    "id": "P207",
+    "name": "Harry Tector",
+    "country": "Ireland",
+    "role": "Batter",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Was one of nineteen players awarded a central contract by Cricket Ireland in January 2020.",
+          "source": "https://en.wikipedia.org/wiki/Harry_Tector"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Made his full international debut for Ireland in September 2019.",
+          "source": "https://en.wikipedia.org/wiki/Harry_Tector"
+        },
+        {
+          "text": "Was part of Ireland's 2016 Under-19 World Cup squad.",
+          "source": "https://en.wikipedia.org/wiki/Harry_Tector"
+        }
+      ],
+      "easy": [
+        {
+          "text": "A right-handed middle-order batter.",
+          "source": "https://en.wikipedia.org/wiki/Harry_Tector"
+        },
+        {
+          "text": "One of Ireland's leading white-ball run-scorers.",
+          "source": "https://en.wikipedia.org/wiki/Harry_Tector"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "An Irish middle-order batter.",
+          "source": "https://en.wikipedia.org/wiki/Harry_Tector"
+        },
+        {
+          "text": "A key man in Ireland's batting line-up.",
+          "source": "https://en.wikipedia.org/wiki/Harry_Tector"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P208",
+    "name": "Mark Adair",
+    "country": "Ireland",
+    "role": "All-rounder",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "As of June 2026, ranks second among Ireland's Test wicket-takers and first in T20Is.",
+          "source": "https://en.wikipedia.org/wiki/Mark_Adair"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Has represented Ireland since 2019.",
+          "source": "https://en.wikipedia.org/wiki/Mark_Adair"
+        }
+      ],
+      "easy": [
+        {
+          "text": "A right-arm fast-medium bowler and right-handed batter.",
+          "source": "https://en.wikipedia.org/wiki/Mark_Adair"
+        },
+        {
+          "text": "Plays for Northern Knights.",
+          "source": "https://en.wikipedia.org/wiki/Mark_Adair"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "An Irish seam-bowling all-rounder.",
+          "source": "https://en.wikipedia.org/wiki/Mark_Adair"
+        },
+        {
+          "text": "One of Ireland's leading white-ball wicket-takers.",
+          "source": "https://en.wikipedia.org/wiki/Mark_Adair"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P209",
+    "name": "Gareth Delany",
+    "country": "Ireland",
+    "role": "All-rounder",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Made his international debut for Ireland in July 2019.",
+          "source": "https://en.wikipedia.org/wiki/Gareth_Delany"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Was one of nineteen players awarded a central contract in January 2020.",
+          "source": "https://en.wikipedia.org/wiki/Gareth_Delany"
+        }
+      ],
+      "easy": [
+        {
+          "text": "A right-handed batter and leg-spin bowler.",
+          "source": "https://en.wikipedia.org/wiki/Gareth_Delany"
+        },
+        {
+          "text": "Known for his powerful ball-striking.",
+          "source": "https://en.wikipedia.org/wiki/Gareth_Delany"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "An Irish all-rounder.",
+          "source": "https://en.wikipedia.org/wiki/Gareth_Delany"
+        },
+        {
+          "text": "A leg-spinning middle-order player.",
+          "source": "https://en.wikipedia.org/wiki/Gareth_Delany"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P210",
+    "name": "Curtis Campher",
+    "country": "Ireland",
+    "role": "All-rounder",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Became the first bowler for Ireland to take a T20I hat-trick, taking four wickets in four balls.",
+          "source": "https://en.wikipedia.org/wiki/Curtis_Campher"
+        },
+        {
+          "text": "Took five wickets in five balls in a professional match in 2025, the first male to do so.",
+          "source": "https://en.wikipedia.org/wiki/Curtis_Campher"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Was only the third bowler to take four wickets in four balls in T20Is.",
+          "source": "https://en.wikipedia.org/wiki/Curtis_Campher"
+        },
+        {
+          "text": "Made his international debut for Ireland in June 2020.",
+          "source": "https://en.wikipedia.org/wiki/Curtis_Campher"
+        }
+      ],
+      "easy": [
+        {
+          "text": "Was born in South Africa and plays for Munster Reds.",
+          "source": "https://en.wikipedia.org/wiki/Curtis_Campher"
+        },
+        {
+          "text": "A seam-bowling all-rounder for Ireland.",
+          "source": "https://en.wikipedia.org/wiki/Curtis_Campher"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "A South African-born Irish all-rounder.",
+          "source": "https://en.wikipedia.org/wiki/Curtis_Campher"
+        },
+        {
+          "text": "He took four wickets in four balls in a T20I.",
+          "source": "https://en.wikipedia.org/wiki/Curtis_Campher"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P211",
+    "name": "Milton Shumba",
+    "country": "Zimbabwe",
+    "role": "All-rounder",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Was part of Zimbabwe's squads for the 2018 and 2020 Under-19 World Cups.",
+          "source": "https://en.wikipedia.org/wiki/Milton_Shumba"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Made his T20 debut for Zimbabwe in the 2016 Africa T20 Cup.",
+          "source": "https://en.wikipedia.org/wiki/Milton_Shumba"
+        },
+        {
+          "text": "Made his first-class debut for Rising Stars in 2017.",
+          "source": "https://en.wikipedia.org/wiki/Milton_Shumba"
+        }
+      ],
+      "easy": [
+        {
+          "text": "A left-handed all-rounder from Zimbabwe.",
+          "source": "https://en.wikipedia.org/wiki/Milton_Shumba"
+        },
+        {
+          "text": "Bowls left-arm spin.",
+          "source": "https://en.wikipedia.org/wiki/Milton_Shumba"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "A Zimbabwean all-rounder.",
+          "source": "https://en.wikipedia.org/wiki/Milton_Shumba"
+        },
+        {
+          "text": "A left-arm spin option from Zimbabwe.",
+          "source": "https://en.wikipedia.org/wiki/Milton_Shumba"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P212",
+    "name": "Brian Bennett",
+    "country": "Zimbabwe",
+    "role": "Batter",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "His twin brother David is also a professional cricketer.",
+          "source": "https://en.wikipedia.org/wiki/Brian_Bennett_(cricketer)"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Plays for Zimbabwe in all formats.",
+          "source": "https://en.wikipedia.org/wiki/Brian_Bennett_(cricketer)"
+        }
+      ],
+      "easy": [
+        {
+          "text": "A right-handed batter for Zimbabwe.",
+          "source": "https://en.wikipedia.org/wiki/Brian_Bennett_(cricketer)"
+        },
+        {
+          "text": "Has been a regular in Zimbabwe's white-ball side.",
+          "source": "https://en.wikipedia.org/wiki/Brian_Bennett_(cricketer)"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "A Zimbabwean batter with a twin brother who also plays.",
+          "source": "https://en.wikipedia.org/wiki/Brian_Bennett_(cricketer)"
+        },
+        {
+          "text": "One of Zimbabwe's younger middle-order players.",
+          "source": "https://en.wikipedia.org/wiki/Brian_Bennett_(cricketer)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P213",
+    "name": "Clive Madande",
+    "country": "Zimbabwe",
+    "role": "Wicketkeeper-Batter",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Made his international debut for Zimbabwe in June 2022.",
+          "source": "https://en.wikipedia.org/wiki/Clive_Madande"
+        }
+      ],
+      "medium": [
+        {
+          "text": "A wicketkeeper-batter.",
+          "source": "https://en.wikipedia.org/wiki/Clive_Madande"
+        },
+        {
+          "text": "Has played for Zimbabwe in all formats.",
+          "source": "https://en.wikipedia.org/wiki/Clive_Madande"
+        }
+      ],
+      "easy": [
+        {
+          "text": "Known for his glovework.",
+          "source": "https://en.wikipedia.org/wiki/Clive_Madande"
+        },
+        {
+          "text": "A right-handed keeper who bats in the middle order.",
+          "source": "https://en.wikipedia.org/wiki/Clive_Madande"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "A Zimbabwean keeper-batter.",
+          "source": "https://en.wikipedia.org/wiki/Clive_Madande"
+        },
+        {
+          "text": "A young wicketkeeper in the national side.",
+          "source": "https://en.wikipedia.org/wiki/Clive_Madande"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P214",
+    "name": "Innocent Kaia",
+    "country": "Zimbabwe",
+    "role": "Batter",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Made his Twenty20 debut for Zimbabwe in the 2017 Africa T20 Cup.",
+          "source": "https://en.wikipedia.org/wiki/Innocent_Kaia"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Was selected to play for Southern Rocks in the 2020-21 Logan Cup.",
+          "source": "https://en.wikipedia.org/wiki/Innocent_Kaia"
+        }
+      ],
+      "easy": [
+        {
+          "text": "A right-handed batter.",
+          "source": "https://en.wikipedia.org/wiki/Innocent_Kaia"
+        },
+        {
+          "text": "Has been in and out of Zimbabwe's white-ball squads.",
+          "source": "https://en.wikipedia.org/wiki/Innocent_Kaia"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "A Zimbabwean top-order batter.",
+          "source": "https://en.wikipedia.org/wiki/Innocent_Kaia"
+        },
+        {
+          "text": "A player from the Southern Rocks setup.",
+          "source": "https://en.wikipedia.org/wiki/Innocent_Kaia"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P215",
+    "name": "Dion Myers",
+    "country": "Zimbabwe",
+    "role": "All-rounder",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Made his international debut for Zimbabwe in July 2021.",
+          "source": "https://en.wikipedia.org/wiki/Dion_Myers"
+        }
+      ],
+      "medium": [
+        {
+          "text": "An all-rounder who bowls medium pace.",
+          "source": "https://en.wikipedia.org/wiki/Dion_Myers"
+        },
+        {
+          "text": "Has featured for Zimbabwe across formats.",
+          "source": "https://en.wikipedia.org/wiki/Dion_Myers"
+        }
+      ],
+      "easy": [
+        {
+          "text": "Known for his attacking strokeplay.",
+          "source": "https://en.wikipedia.org/wiki/Dion_Myers"
+        },
+        {
+          "text": "A right-handed all-rounder for Zimbabwe.",
+          "source": "https://en.wikipedia.org/wiki/Dion_Myers"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "A young Zimbabwean all-rounder.",
+          "source": "https://en.wikipedia.org/wiki/Dion_Myers"
+        },
+        {
+          "text": "A right-hander with a seam-up option.",
+          "source": "https://en.wikipedia.org/wiki/Dion_Myers"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P216",
+    "name": "Ben Curran",
+    "country": "Zimbabwe",
+    "role": "Batter",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Made his international debut for Zimbabwe on 17 December 2024.",
+          "source": "https://en.wikipedia.org/wiki/Ben_Curran"
+        },
+        {
+          "text": "Is the second son of former Zimbabwean cricketer Kevin M. Curran.",
+          "source": "https://en.wikipedia.org/wiki/Ben_Curran"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Is the brother of England internationals Tom and Sam Curran.",
+          "source": "https://en.wikipedia.org/wiki/Ben_Curran"
+        },
+        {
+          "text": "Previously represented Northamptonshire.",
+          "source": "https://en.wikipedia.org/wiki/Ben_Curran"
+        }
+      ],
+      "easy": [
+        {
+          "text": "A left-handed batsman.",
+          "source": "https://en.wikipedia.org/wiki/Ben_Curran"
+        },
+        {
+          "text": "Has also played for the MCC Young Cricketers.",
+          "source": "https://en.wikipedia.org/wiki/Ben_Curran"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "A Zimbabwean international and brother of Tom and Sam Curran.",
+          "source": "https://en.wikipedia.org/wiki/Ben_Curran"
+        },
+        {
+          "text": "A left-handed batter from the Curran family.",
+          "source": "https://en.wikipedia.org/wiki/Ben_Curran"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P217",
+    "name": "Scott Edwards",
+    "country": "Netherlands",
+    "role": "Wicketkeeper-Batter",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Was named Netherlands captain in June 2022 after Pieter Seelaar retired.",
+          "source": "https://en.wikipedia.org/wiki/Scott_Edwards_(cricketer)"
+        },
+        {
+          "text": "Made his first-class debut for the Netherlands in November 2017.",
+          "source": "https://en.wikipedia.org/wiki/Scott_Edwards_(cricketer)"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Is the Netherlands' seventh ODI captain.",
+          "source": "https://en.wikipedia.org/wiki/Scott_Edwards_(cricketer)"
+        }
+      ],
+      "easy": [
+        {
+          "text": "A wicketkeeper-batter born in Tonga.",
+          "source": "https://en.wikipedia.org/wiki/Scott_Edwards_(cricketer)"
+        },
+        {
+          "text": "Known for his slog sweep against spinners.",
+          "source": "https://en.wikipedia.org/wiki/Scott_Edwards_(cricketer)"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "A Tongan-born Dutch captain and keeper.",
+          "source": "https://en.wikipedia.org/wiki/Scott_Edwards_(cricketer)"
+        },
+        {
+          "text": "The Netherlands' wicketkeeper-batter.",
+          "source": "https://en.wikipedia.org/wiki/Scott_Edwards_(cricketer)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P218",
+    "name": "Bas de Leede",
+    "country": "Netherlands",
+    "role": "All-rounder",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "His father Tim de Leede also played for the Netherlands in 29 ODIs.",
+          "source": "https://en.wikipedia.org/wiki/Bas_de_Leede"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Comes from a cricketing family.",
+          "source": "https://en.wikipedia.org/wiki/Bas_de_Leede"
+        }
+      ],
+      "easy": [
+        {
+          "text": "A Dutch all-rounder.",
+          "source": "https://en.wikipedia.org/wiki/Bas_de_Leede"
+        },
+        {
+          "text": "Known for his seam bowling and middle-order batting.",
+          "source": "https://en.wikipedia.org/wiki/Bas_de_Leede"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "A Netherlands all-rounder with a famous cricketing father.",
+          "source": "https://en.wikipedia.org/wiki/Bas_de_Leede"
+        },
+        {
+          "text": "One of the Netherlands' key players.",
+          "source": "https://en.wikipedia.org/wiki/Bas_de_Leede"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P225",
+    "name": "Aaron Jones",
+    "country": "United States",
+    "role": "Batter",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Also plays for Barbados and Combined Campuses and Colleges in West Indian domestic cricket.",
+          "source": "https://en.wikipedia.org/wiki/Aaron_Jones_(cricketer)"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Was part of the USA squad that beat Pakistan at the 2024 T20 World Cup.",
+          "source": "https://en.wikipedia.org/wiki/Aaron_Jones_(cricketer)"
+        }
+      ],
+      "easy": [
+        {
+          "text": "An American right-handed batter.",
+          "source": "https://en.wikipedia.org/wiki/Aaron_Jones_(cricketer)"
+        },
+        {
+          "text": "One of the USA's senior players.",
+          "source": "https://en.wikipedia.org/wiki/Aaron_Jones_(cricketer)"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "A USA middle-order batter.",
+          "source": "https://en.wikipedia.org/wiki/Aaron_Jones_(cricketer)"
+        },
+        {
+          "text": "An American player who also appears in Caribbean domestic cricket.",
+          "source": "https://en.wikipedia.org/wiki/Aaron_Jones_(cricketer)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P226",
+    "name": "Sandeep Lamichhane",
+    "country": "Nepal",
+    "role": "Bowler",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Has played for Delhi Capitals in the IPL, Hobart Hurricanes in the BBL and Lahore Qalandars in the PSL.",
+          "source": "https://en.wikipedia.org/wiki/Sandeep_Lamichhane"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Is Nepal's highest wicket-taker in ODIs and T20Is.",
+          "source": "https://en.wikipedia.org/wiki/Sandeep_Lamichhane"
+        },
+        {
+          "text": "Is the current ODI captain of Nepal.",
+          "source": "https://en.wikipedia.org/wiki/Sandeep_Lamichhane"
+        }
+      ],
+      "easy": [
+        {
+          "text": "A leg-spinner from Nepal.",
+          "source": "https://en.wikipedia.org/wiki/Sandeep_Lamichhane"
+        },
+        {
+          "text": "Nepal's best-known cricketer in global T20 leagues.",
+          "source": "https://en.wikipedia.org/wiki/Sandeep_Lamichhane"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "Nepal's star leg-spinner.",
+          "source": "https://en.wikipedia.org/wiki/Sandeep_Lamichhane"
+        },
+        {
+          "text": "A wrist-spinner who has played in the IPL, BBL and PSL.",
+          "source": "https://en.wikipedia.org/wiki/Sandeep_Lamichhane"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P228",
+    "name": "Dipendra Singh Airee",
+    "country": "Nepal",
+    "role": "All-rounder",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Scored the fastest fifty in T20Is, off 9 balls, against Mongolia at the 2023 Asian Games.",
+          "source": "https://en.wikipedia.org/wiki/Dipendra_Singh_Airee"
+        },
+        {
+          "text": "Became the first Nepali and third player overall to hit six consecutive sixes in a T20I over.",
+          "source": "https://en.wikipedia.org/wiki/Dipendra_Singh_Airee"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Was one of eleven cricketers to play in Nepal's first ODI in August 2018.",
+          "source": "https://en.wikipedia.org/wiki/Dipendra_Singh_Airee"
+        }
+      ],
+      "easy": [
+        {
+          "text": "Captains Nepal in T20I cricket.",
+          "source": "https://en.wikipedia.org/wiki/Dipendra_Singh_Airee"
+        },
+        {
+          "text": "A right-handed batting all-rounder.",
+          "source": "https://en.wikipedia.org/wiki/Dipendra_Singh_Airee"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "A Nepali all-rounder who hit six sixes in an over.",
+          "source": "https://en.wikipedia.org/wiki/Dipendra_Singh_Airee"
+        },
+        {
+          "text": "Nepal's T20I captain.",
+          "source": "https://en.wikipedia.org/wiki/Dipendra_Singh_Airee"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P231",
+    "name": "Ruben Trumpelmann",
+    "country": "Namibia",
+    "role": "Bowler",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Was born in South Africa.",
+          "source": "https://en.wikipedia.org/wiki/Ruben_Trumpelmann"
+        }
+      ],
+      "medium": [
+        {
+          "text": "A left-arm fast bowler for Namibia.",
+          "source": "https://en.wikipedia.org/wiki/Ruben_Trumpelmann"
+        },
+        {
+          "text": "Plays for Namibia in international cricket.",
+          "source": "https://en.wikipedia.org/wiki/Ruben_Trumpelmann"
+        }
+      ],
+      "easy": [
+        {
+          "text": "Known for his new-ball swing.",
+          "source": "https://en.wikipedia.org/wiki/Ruben_Trumpelmann"
+        },
+        {
+          "text": "One of Namibia's leading seamers.",
+          "source": "https://en.wikipedia.org/wiki/Ruben_Trumpelmann"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "A Namibian left-arm quick.",
+          "source": "https://en.wikipedia.org/wiki/Ruben_Trumpelmann"
+        },
+        {
+          "text": "A South African-born seamer who plays for Namibia.",
+          "source": "https://en.wikipedia.org/wiki/Ruben_Trumpelmann"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P232",
+    "name": "Saurabh Netravalkar",
+    "country": "United States",
+    "role": "Bowler",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Represented India at Under-19 level and made his first-class debut for Mumbai in 2013.",
+          "source": "https://en.wikipedia.org/wiki/Saurabh_Netravalkar"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Works as a principal member of technical staff at Oracle.",
+          "source": "https://en.wikipedia.org/wiki/Saurabh_Netravalkar"
+        },
+        {
+          "text": "Plays for Washington Freedom in Major League Cricket.",
+          "source": "https://en.wikipedia.org/wiki/Saurabh_Netravalkar"
+        }
+      ],
+      "easy": [
+        {
+          "text": "A left-arm medium-fast bowler for the United States.",
+          "source": "https://en.wikipedia.org/wiki/Saurabh_Netravalkar"
+        },
+        {
+          "text": "Known for his new-ball accuracy.",
+          "source": "https://en.wikipedia.org/wiki/Saurabh_Netravalkar"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "A USA seamer who is also a software engineer at Oracle.",
+          "source": "https://en.wikipedia.org/wiki/Saurabh_Netravalkar"
+        },
+        {
+          "text": "A left-arm quick who played for Mumbai domestically.",
+          "source": "https://en.wikipedia.org/wiki/Saurabh_Netravalkar"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P233",
+    "name": "Rohit Paudel",
+    "country": "Nepal",
+    "role": "Batter",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Was the youngest male cricketer to score an international half-century in January 2019, a record later broken by Kushal Malla.",
+          "source": "https://en.wikipedia.org/wiki/Rohit_Paudel"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Is the all-time highest run-scorer for Nepal in ODIs.",
+          "source": "https://en.wikipedia.org/wiki/Rohit_Paudel"
+        },
+        {
+          "text": "Was named captain of Nepal in November 2022.",
+          "source": "https://en.wikipedia.org/wiki/Rohit_Paudel"
+        }
+      ],
+      "easy": [
+        {
+          "text": "Made his List A debut for Nepal in February 2018.",
+          "source": "https://en.wikipedia.org/wiki/Rohit_Paudel"
+        },
+        {
+          "text": "A right-handed batter for Nepal.",
+          "source": "https://en.wikipedia.org/wiki/Rohit_Paudel"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "Nepal's leading ODI run-scorer.",
+          "source": "https://en.wikipedia.org/wiki/Rohit_Paudel"
+        },
+        {
+          "text": "A Nepali batter who captained the national side.",
+          "source": "https://en.wikipedia.org/wiki/Rohit_Paudel"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P234",
+    "name": "Monank Patel",
+    "country": "United States",
+    "role": "Wicketkeeper-Batter",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Has been a central figure in American cricket since his debut in 2019.",
+          "source": "https://en.wikipedia.org/wiki/Monank_Patel"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Captained the USA to a group-stage win over Pakistan at the 2024 T20 World Cup.",
+          "source": "https://en.wikipedia.org/wiki/Monank_Patel"
+        },
+        {
+          "text": "Represents MI New York in Major League Cricket.",
+          "source": "https://en.wikipedia.org/wiki/Monank_Patel"
+        }
+      ],
+      "easy": [
+        {
+          "text": "A USA batter who keeps wicket.",
+          "source": "https://en.wikipedia.org/wiki/Monank_Patel"
+        },
+        {
+          "text": "The captain of the USA men's team.",
+          "source": "https://en.wikipedia.org/wiki/Monank_Patel"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "A wicketkeeper-batter who led the USA at the 2024 T20 World Cup.",
+          "source": "https://en.wikipedia.org/wiki/Monank_Patel"
+        },
+        {
+          "text": "The USA captain.",
+          "source": "https://en.wikipedia.org/wiki/Monank_Patel"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P235",
+    "name": "Kushal Malla",
+    "country": "Nepal",
+    "role": "All-rounder",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Scored the fastest century in T20Is off 34 balls at the 2022 Asian Games, then a record.",
+          "source": "https://en.wikipedia.org/wiki/Kushal_Malla"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Was the youngest male cricketer to score an international half-century in February 2020, breaking Rohit Paudel's record.",
+          "source": "https://en.wikipedia.org/wiki/Kushal_Malla"
+        }
+      ],
+      "easy": [
+        {
+          "text": "A left-handed batsman and left-arm off-spinner.",
+          "source": "https://en.wikipedia.org/wiki/Kushal_Malla"
+        },
+        {
+          "text": "One of Nepal's brightest young talents.",
+          "source": "https://en.wikipedia.org/wiki/Kushal_Malla"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "A Nepali teenager who smashed a 34-ball T20I hundred.",
+          "source": "https://en.wikipedia.org/wiki/Kushal_Malla"
+        },
+        {
+          "text": "Nepal's record-breaking young left-hander.",
+          "source": "https://en.wikipedia.org/wiki/Kushal_Malla"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P237",
+    "name": "Brandon McMullen",
+    "country": "Scotland",
+    "role": "All-rounder",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Was born in South Africa and moved to Scotland.",
+          "source": "https://en.wikipedia.org/wiki/Brandon_McMullen"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Made his international debut for Scotland in 2022.",
+          "source": "https://en.wikipedia.org/wiki/Brandon_McMullen"
+        }
+      ],
+      "easy": [
+        {
+          "text": "A right-handed batter who bowls right-arm medium pace.",
+          "source": "https://en.wikipedia.org/wiki/Brandon_McMullen"
+        },
+        {
+          "text": "Plays for Scotland in international cricket.",
+          "source": "https://en.wikipedia.org/wiki/Brandon_McMullen"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "A Scottish all-rounder born in South Africa.",
+          "source": "https://en.wikipedia.org/wiki/Brandon_McMullen"
+        },
+        {
+          "text": "A seam-bowling all-rounder for Scotland.",
+          "source": "https://en.wikipedia.org/wiki/Brandon_McMullen"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P253",
+    "name": "Ben White",
+    "country": "Ireland",
+    "role": "Bowler",
+    "careerStatus": "retired",
+    "clues": {
+      "hard": [
+        {
+          "text": "Was part of Ireland's squad for the 2016 Under-19 World Cup.",
+          "source": "https://en.wikipedia.org/wiki/Ben_White_(cricketer)"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Made his international debut for Ireland in July 2021.",
+          "source": "https://en.wikipedia.org/wiki/Ben_White_(cricketer)"
+        }
+      ],
+      "easy": [
+        {
+          "text": "A wrist-spinner from Ireland.",
+          "source": "https://en.wikipedia.org/wiki/Ben_White_(cricketer)"
+        },
+        {
+          "text": "A former Irish cricketer.",
+          "source": "https://en.wikipedia.org/wiki/Ben_White_(cricketer)"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "An Irish leg-spinner.",
+          "source": "https://en.wikipedia.org/wiki/Ben_White_(cricketer)"
+        },
+        {
+          "text": "An Irish wrist-spinner.",
+          "source": "https://en.wikipedia.org/wiki/Ben_White_(cricketer)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P254",
+    "name": "Gavin Hoey",
+    "country": "Ireland",
+    "role": "All-rounder",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Is the son of former Irish cricketer Conor Hoey.",
+          "source": "https://en.wikipedia.org/wiki/Gavin_Hoey"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Plays for the Leinster Lightning in the Inter-Provincial Trophy.",
+          "source": "https://en.wikipedia.org/wiki/Gavin_Hoey"
+        }
+      ],
+      "easy": [
+        {
+          "text": "A right-handed batter who bowls leg breaks.",
+          "source": "https://en.wikipedia.org/wiki/Gavin_Hoey"
+        },
+        {
+          "text": "Plays for Pembroke Cricket Club in the Irish Senior Cup.",
+          "source": "https://en.wikipedia.org/wiki/Gavin_Hoey"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "An Irish leg-spinning all-rounder.",
+          "source": "https://en.wikipedia.org/wiki/Gavin_Hoey"
+        },
+        {
+          "text": "A Leinster Lightning player.",
+          "source": "https://en.wikipedia.org/wiki/Gavin_Hoey"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P259",
+    "name": "Graham Hume",
+    "country": "Ireland",
+    "role": "Bowler",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Was born in South Africa and moved to Ireland.",
+          "source": "https://en.wikipedia.org/wiki/Graham_Hume"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Made his international debut for Ireland in July 2022.",
+          "source": "https://en.wikipedia.org/wiki/Graham_Hume"
+        }
+      ],
+      "easy": [
+        {
+          "text": "A right-arm seamer for Ireland.",
+          "source": "https://en.wikipedia.org/wiki/Graham_Hume"
+        },
+        {
+          "text": "An Irish seamer.",
+          "source": "https://en.wikipedia.org/wiki/Graham_Hume"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "A South African-born Irish bowler.",
+          "source": "https://en.wikipedia.org/wiki/Graham_Hume"
+        },
+        {
+          "text": "A seam bowler in Ireland's white-ball setup.",
+          "source": "https://en.wikipedia.org/wiki/Graham_Hume"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P260",
+    "name": "Stephen Doheny",
+    "country": "Ireland",
+    "role": "Wicketkeeper-Batter",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Made his T20 debut for Leinster Lightning in the 2017 Inter-Provincial Trophy.",
+          "source": "https://en.wikipedia.org/wiki/Stephen_Doheny"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Played in Ireland's 2016 Under-19 World Cup squad.",
+          "source": "https://en.wikipedia.org/wiki/Stephen_Doheny"
+        }
+      ],
+      "easy": [
+        {
+          "text": "An Irish wicketkeeper-batter.",
+          "source": "https://en.wikipedia.org/wiki/Stephen_Doheny"
+        },
+        {
+          "text": "Has played for Ireland in white-ball cricket.",
+          "source": "https://en.wikipedia.org/wiki/Stephen_Doheny"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "An Irish keeper-batter.",
+          "source": "https://en.wikipedia.org/wiki/Stephen_Doheny"
+        },
+        {
+          "text": "Turned out for Leinster Lightning.",
+          "source": "https://en.wikipedia.org/wiki/Stephen_Doheny"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P261",
+    "name": "Takudzwanashe Kaitano",
+    "country": "Zimbabwe",
+    "role": "Batter",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Was capped by Zimbabwe in July 2021.",
+          "source": "https://en.wikipedia.org/wiki/Takudzwanashe_Kaitano"
+        }
+      ],
+      "medium": [
+        {
+          "text": "A right-handed opener for Zimbabwe.",
+          "source": "https://en.wikipedia.org/wiki/Takudzwanashe_Kaitano"
+        },
+        {
+          "text": "Has played in all formats for Zimbabwe.",
+          "source": "https://en.wikipedia.org/wiki/Takudzwanashe_Kaitano"
+        }
+      ],
+      "easy": [
+        {
+          "text": "Known for his defensive resilience.",
+          "source": "https://en.wikipedia.org/wiki/Takudzwanashe_Kaitano"
+        },
+        {
+          "text": "A Zimbabwean opener.",
+          "source": "https://en.wikipedia.org/wiki/Takudzwanashe_Kaitano"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "A top-order batter from the Logan Cup scene.",
+          "source": "https://en.wikipedia.org/wiki/Takudzwanashe_Kaitano"
+        },
+        {
+          "text": "A right-handed top-order batter from Zimbabwe.",
+          "source": "https://en.wikipedia.org/wiki/Takudzwanashe_Kaitano"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P262",
+    "name": "Teja Nidamanuru",
+    "country": "Netherlands",
+    "role": "Batter",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Was born in India and has played for Auckland in New Zealand domestic cricket.",
+          "source": "https://en.wikipedia.org/wiki/Teja_Nidamanuru"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Plays for the Netherlands national team.",
+          "source": "https://en.wikipedia.org/wiki/Teja_Nidamanuru"
+        }
+      ],
+      "easy": [
+        {
+          "text": "A right-handed middle-order batter for the Netherlands.",
+          "source": "https://en.wikipedia.org/wiki/Teja_Nidamanuru"
+        },
+        {
+          "text": "One of the Netherlands' experienced white-ball players.",
+          "source": "https://en.wikipedia.org/wiki/Teja_Nidamanuru"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "An Indian-born Dutch batter.",
+          "source": "https://en.wikipedia.org/wiki/Teja_Nidamanuru"
+        },
+        {
+          "text": "A Netherlands middle-order player.",
+          "source": "https://en.wikipedia.org/wiki/Teja_Nidamanuru"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P263",
+    "name": "Brad Evans",
+    "country": "Zimbabwe",
+    "role": "Bowler",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Was capped by Zimbabwe in 2022.",
+          "source": "https://en.wikipedia.org/wiki/Brad_Evans_(cricketer)"
+        }
+      ],
+      "medium": [
+        {
+          "text": "A right-arm seamer from Zimbabwe.",
+          "source": "https://en.wikipedia.org/wiki/Brad_Evans_(cricketer)"
+        },
+        {
+          "text": "A Zimbabwean seamer.",
+          "source": "https://en.wikipedia.org/wiki/Brad_Evans_(cricketer)"
+        }
+      ],
+      "easy": [
+        {
+          "text": "Known for his handy lower-order runs.",
+          "source": "https://en.wikipedia.org/wiki/Brad_Evans_(cricketer)"
+        },
+        {
+          "text": "Played domestic cricket in Zimbabwe.",
+          "source": "https://en.wikipedia.org/wiki/Brad_Evans_(cricketer)"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "A Zimbabwean fast bowler.",
+          "source": "https://en.wikipedia.org/wiki/Brad_Evans_(cricketer)"
+        },
+        {
+          "text": "A seam-bowling option in Zimbabwe's setup.",
+          "source": "https://en.wikipedia.org/wiki/Brad_Evans_(cricketer)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P264",
+    "name": "Bhim Sharki",
+    "country": "Nepal",
+    "role": "Batter",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Made his ODI debut on 22 March 2022 against Papua New Guinea.",
+          "source": "https://en.wikipedia.org/wiki/Bhim_Sharki"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Was named in Nepal's squad for the 2023 ACC Men's Premier Cup.",
+          "source": "https://en.wikipedia.org/wiki/Bhim_Sharki"
+        }
+      ],
+      "easy": [
+        {
+          "text": "A right-handed batsman and right-arm orthodox bowler.",
+          "source": "https://en.wikipedia.org/wiki/Bhim_Sharki"
+        },
+        {
+          "text": "Plays for the Nepal national team.",
+          "source": "https://en.wikipedia.org/wiki/Bhim_Sharki"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "A Nepali top-order batter.",
+          "source": "https://en.wikipedia.org/wiki/Bhim_Sharki"
+        },
+        {
+          "text": "A right-handed batter from Nepal.",
+          "source": "https://en.wikipedia.org/wiki/Bhim_Sharki"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P267",
+    "name": "Vikramjit Singh",
+    "country": "Netherlands",
+    "role": "Batter",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Was born in India.",
+          "source": "https://en.wikipedia.org/wiki/Vikramjit_Singh"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Made his debut for the Netherlands in 2019.",
+          "source": "https://en.wikipedia.org/wiki/Vikramjit_Singh"
+        }
+      ],
+      "easy": [
+        {
+          "text": "A left-handed opening batsman.",
+          "source": "https://en.wikipedia.org/wiki/Vikramjit_Singh"
+        },
+        {
+          "text": "One of the Netherlands' young batters.",
+          "source": "https://en.wikipedia.org/wiki/Vikramjit_Singh"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "An Indian-born Dutch opener.",
+          "source": "https://en.wikipedia.org/wiki/Vikramjit_Singh"
+        },
+        {
+          "text": "A left-handed top-order batter for the Netherlands.",
+          "source": "https://en.wikipedia.org/wiki/Vikramjit_Singh"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P268",
+    "name": "Kushal Bhurtel",
+    "country": "Nepal",
+    "role": "All-rounder",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Scored half-centuries in his first three T20I matches, the first player to do so.",
+          "source": "https://en.wikipedia.org/wiki/Kushal_Bhurtel"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Was part of Nepal's squad for the 2024 and 2026 T20 World Cups.",
+          "source": "https://en.wikipedia.org/wiki/Kushal_Bhurtel"
+        }
+      ],
+      "easy": [
+        {
+          "text": "A right-handed opening batsman and leg-break bowler.",
+          "source": "https://en.wikipedia.org/wiki/Kushal_Bhurtel"
+        },
+        {
+          "text": "Has played international cricket for Nepal since 2021.",
+          "source": "https://en.wikipedia.org/wiki/Kushal_Bhurtel"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "A Nepali opener who started his T20I career with three fifties.",
+          "source": "https://en.wikipedia.org/wiki/Kushal_Bhurtel"
+        },
+        {
+          "text": "A right-handed opening batter from Nepal.",
+          "source": "https://en.wikipedia.org/wiki/Kushal_Bhurtel"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P269",
+    "name": "Ross Adair",
+    "country": "Ireland",
+    "role": "Batter",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Is a former rugby union player.",
+          "source": "https://en.wikipedia.org/wiki/Ross_Adair"
+        }
+      ],
+      "medium": [
+        {
+          "text": "His younger brother Mark Adair is also an Ireland cricketer.",
+          "source": "https://en.wikipedia.org/wiki/Ross_Adair"
+        }
+      ],
+      "easy": [
+        {
+          "text": "Plays for the Northern Knights in domestic cricket.",
+          "source": "https://en.wikipedia.org/wiki/Ross_Adair"
+        },
+        {
+          "text": "A right-handed batter for Ireland.",
+          "source": "https://en.wikipedia.org/wiki/Ross_Adair"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "A Northern Irish cricketer who used to play rugby.",
+          "source": "https://en.wikipedia.org/wiki/Ross_Adair"
+        },
+        {
+          "text": "The brother of Irish all-rounder Mark Adair.",
+          "source": "https://en.wikipedia.org/wiki/Ross_Adair"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P270",
+    "name": "Gulshan Jha",
+    "country": "Nepal",
+    "role": "All-rounder",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Became the youngest person to play for Nepal at 15 in 2021.",
+          "source": "https://en.wikipedia.org/wiki/Gulshan_Jha"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Was the third-youngest ODI cricketer of all time.",
+          "source": "https://en.wikipedia.org/wiki/Gulshan_Jha"
+        }
+      ],
+      "easy": [
+        {
+          "text": "An all-rounder for Nepal.",
+          "source": "https://en.wikipedia.org/wiki/Gulshan_Jha"
+        },
+        {
+          "text": "A right-handed batter and right-arm medium bowler.",
+          "source": "https://en.wikipedia.org/wiki/Gulshan_Jha"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "A teenage Nepali all-rounder.",
+          "source": "https://en.wikipedia.org/wiki/Gulshan_Jha"
+        },
+        {
+          "text": "Nepal's youngest debutant.",
+          "source": "https://en.wikipedia.org/wiki/Gulshan_Jha"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P271",
+    "name": "Matthew Humphreys",
+    "country": "Ireland",
+    "role": "Bowler",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Plays for the Northern Knights in Irish domestic cricket.",
+          "source": "https://en.wikipedia.org/wiki/Matthew_Humphreys_(cricketer)"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Represents Ireland in international cricket.",
+          "source": "https://en.wikipedia.org/wiki/Matthew_Humphreys_(cricketer)"
+        }
+      ],
+      "easy": [
+        {
+          "text": "A left-arm spinner.",
+          "source": "https://en.wikipedia.org/wiki/Matthew_Humphreys_(cricketer)"
+        },
+        {
+          "text": "A Northern Irish cricketer.",
+          "source": "https://en.wikipedia.org/wiki/Matthew_Humphreys_(cricketer)"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "An Irish left-arm spinner.",
+          "source": "https://en.wikipedia.org/wiki/Matthew_Humphreys_(cricketer)"
+        },
+        {
+          "text": "A Northern Knights player.",
+          "source": "https://en.wikipedia.org/wiki/Matthew_Humphreys_(cricketer)"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P272",
+    "name": "Arjun Saud",
+    "country": "Nepal",
+    "role": "Wicketkeeper-Batter",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Made his T20I debut on 28 August 2022 against Kenya.",
+          "source": "https://en.wikipedia.org/wiki/Arjun_Saud"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Was named in Nepal's T20I squad in August 2022.",
+          "source": "https://en.wikipedia.org/wiki/Arjun_Saud"
+        }
+      ],
+      "easy": [
+        {
+          "text": "A right-handed wicketkeeper-batsman.",
+          "source": "https://en.wikipedia.org/wiki/Arjun_Saud"
+        },
+        {
+          "text": "A Nepali keeper-batter.",
+          "source": "https://en.wikipedia.org/wiki/Arjun_Saud"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "A Nepali wicketkeeper.",
+          "source": "https://en.wikipedia.org/wiki/Arjun_Saud"
+        },
+        {
+          "text": "A right-handed keeper from Nepal.",
+          "source": "https://en.wikipedia.org/wiki/Arjun_Saud"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P273",
+    "name": "Charlie Tear",
+    "country": "Scotland",
+    "role": "Wicketkeeper-Batter",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Played for Scotland at the 2022 Under-19 Men's Cricket World Cup.",
+          "source": "https://en.wikipedia.org/wiki/Charlie_Tear"
+        }
+      ],
+      "medium": [
+        {
+          "text": "A wicketkeeper-batter for Scotland.",
+          "source": "https://en.wikipedia.org/wiki/Charlie_Tear"
+        }
+      ],
+      "easy": [
+        {
+          "text": "A Scottish cricketer born in 2004.",
+          "source": "https://en.wikipedia.org/wiki/Charlie_Tear"
+        },
+        {
+          "text": "A young keeper in the Scotland setup.",
+          "source": "https://en.wikipedia.org/wiki/Charlie_Tear"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "A Scottish wicketkeeper-batter.",
+          "source": "https://en.wikipedia.org/wiki/Charlie_Tear"
+        },
+        {
+          "text": "A young player from Scotland's pathway.",
+          "source": "https://en.wikipedia.org/wiki/Charlie_Tear"
+        }
+      ]
+    }
+  },
+  {
+    "id": "P274",
+    "name": "Michael van Lingen",
+    "country": "Namibia",
+    "role": "All-rounder",
+    "careerStatus": "active",
+    "clues": {
+      "hard": [
+        {
+          "text": "Was one of the most successful bowlers at the 2016 Under-19 World Cup.",
+          "source": "https://en.wikipedia.org/wiki/Michael_van_Lingen"
+        }
+      ],
+      "medium": [
+        {
+          "text": "Was in Namibia's squad for the 2021 T20 World Cup.",
+          "source": "https://en.wikipedia.org/wiki/Michael_van_Lingen"
+        }
+      ],
+      "easy": [
+        {
+          "text": "Made his first-class debut for Northerns in 2016.",
+          "source": "https://en.wikipedia.org/wiki/Michael_van_Lingen"
+        },
+        {
+          "text": "A Namibian all-rounder.",
+          "source": "https://en.wikipedia.org/wiki/Michael_van_Lingen"
+        }
+      ],
+      "giveaway": [
+        {
+          "text": "A Namibian all-rounder who played at the 2016 Under-19 World Cup.",
+          "source": "https://en.wikipedia.org/wiki/Michael_van_Lingen"
+        },
+        {
+          "text": "A Northerns cricketer in Namibia.",
+          "source": "https://en.wikipedia.org/wiki/Michael_van_Lingen"
+        }
+      ]
+    }
+  }
+]
